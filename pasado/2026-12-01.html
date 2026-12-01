@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)">
+<title>Noticias del pasado — Martes 1 de diciembre de 2026</title>
+<style>
+:root{
+  --paper:#f6f3ec; --card:#ffffff; --ink:#1c1a17; --ink-2:#3b3731; --muted:#6f695f;
+  --rule:#e3ddd1; --rule-strong:#1c1a17; --accent:#a3161b; --accent-soft:#f7e4e1;
+  --pill:#f3efe6; --pill-ink:#36322b; --pill-border:#e1dacb; --nav-bg:rgba(246,243,236,.92);
+  --shadow:0 1px 2px rgba(28,26,23,.05),0 6px 20px rgba(28,26,23,.05);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Georgia","Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#131211; --card:#1c1b19; --ink:#efebe3; --ink-2:#d6d0c5; --muted:#a39c90;
+    --rule:#2f2c28; --rule-strong:#efebe3; --accent:#ff7a6b; --accent-soft:#3a201d;
+    --pill:#262421; --pill-ink:#e6e0d5; --pill-border:#38342f; --nav-bg:rgba(19,18,17,.9);
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:17px;line-height:1.6;text-rendering:optimizeLegibility}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+/* masthead */
+.masthead{padding:34px 0 18px;text-align:center}
+.masthead .kicker{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 10px}
+.masthead h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.08;margin:0;
+  font-weight:700;letter-spacing:-.01em}
+.masthead .dek{max-width:720px;margin:14px auto 0;color:var(--ink-2);font-style:italic;font-size:1.06rem}
+.masthead .meta{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:12px;
+  letter-spacing:.02em}
+.masthead .meta span+span::before{content:"·";margin:0 .55em;color:var(--rule)}
+.rule-double{border:0;border-top:3px double var(--rule-strong);margin:0;opacity:.85}
+/* table of contents */
+.toc{position:sticky;top:0;z-index:10;background:var(--nav-bg);
+  -webkit-backdrop-filter:saturate(1.4) blur(8px);backdrop-filter:saturate(1.4) blur(8px);
+  border-bottom:1px solid var(--rule)}
+.toc .wrap{display:flex;align-items:center;gap:8px;padding-top:10px;padding-bottom:10px;
+  overflow-x:auto;scrollbar-width:none}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc .label{font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--muted);font-weight:700;margin-right:4px;white-space:nowrap}
+.toc a{font-family:var(--sans);font-size:.85rem;text-decoration:none;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+  border:1px solid var(--rule);background:var(--card);color:var(--ink-2);transition:border-color .15s,color .15s}
+.toc a:hover,.toc a:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.toc .count{font-size:.72rem;font-weight:700;min-width:1.5em;text-align:center;padding:1px 6px;
+  border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+@media (min-width:900px){.toc .wrap{flex-wrap:wrap;justify-content:center}}
+/* sections */
+main{padding:26px 0 10px}
+.section{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);
+  padding:22px 22px 24px;margin:0 0 26px;scroll-margin-top:70px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  border-bottom:2px solid var(--rule-strong);padding-bottom:10px;margin-bottom:18px}
+.section-head h2{margin:0;font-size:1.65rem;line-height:1.15;letter-spacing:-.005em;
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.section-head h2::before{content:"";display:inline-block;width:10px;height:10px;
+  background:var(--accent);border-radius:2px;transform:translateY(-2px)}
+.section-head .sub{font-family:var(--sans);font-size:.78rem;color:var(--muted);font-weight:500;letter-spacing:.02em}
+.section-head .top{font-family:var(--sans);font-size:.75rem;color:var(--muted);text-decoration:none;white-space:nowrap}
+.section-head .top:hover{color:var(--accent)}
+.stories{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:860px){
+  .stories{grid-template-columns:1fr 1fr}
+  .story.lead,.story.span{grid-column:1/-1}
+}
+.story{position:relative;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;
+  border:1px solid var(--rule);border-radius:10px;padding:16px 18px 16px 14px;
+  background:var(--card);scroll-margin-top:80px;transition:border-color .15s,box-shadow .15s}
+.story:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.story .num{font-size:2rem;line-height:1;font-weight:700;color:var(--accent);min-width:1.3em;
+  text-align:right;font-variant-numeric:lining-nums tabular-nums;padding-top:2px}
+.story .body{min-width:0}
+.story h3{margin:0 0 6px;font-size:1.16rem;line-height:1.3;font-weight:700}
+.story.lead{background:linear-gradient(180deg,var(--accent-soft),transparent 70%),var(--card)}
+.story.lead .num{font-size:2.8rem}
+.story.lead h3{font-size:1.5rem;line-height:1.22}
+.story p{margin:0 0 8px;color:var(--ink-2)}
+.story.lead p{font-size:1.04rem}
+.story p:last-child{margin-bottom:0}
+.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:0;list-style:none}
+.pill{font-family:var(--sans);font-size:.74rem;font-weight:600;line-height:1.2;text-decoration:none;
+  display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
+  background:var(--pill);color:var(--pill-ink);border:1px solid var(--pill-border);
+  transition:background .15s,color .15s,border-color .15s}
+.pill::after{content:"↗";font-size:.85em;opacity:.55}
+.pill:hover,.pill:focus-visible{background:var(--accent);color:#fff;border-color:var(--accent);outline:none}
+.pill:hover::after{opacity:.9}
+.inline-link{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+a.xref{color:var(--accent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--accent)}
+/* tracked / un-numbered items */
+.items{display:grid;gap:12px}
+.item{border-left:3px solid var(--accent);padding:6px 4px 6px 16px}
+.item h3{margin:0 0 4px;font-size:1.1rem;line-height:1.3}
+.item p{margin:0 0 6px;color:var(--ink-2)}
+.item p:last-child{margin-bottom:0}
+.section .note,.section .para{color:var(--ink-2);margin:0 0 12px}
+.section .note{font-style:italic;color:var(--muted)}
+.section h4.sub-h{font-size:1.05rem;margin:18px 0 10px;font-family:var(--sans);
+  text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.section blockquote{margin:0 0 12px;padding:4px 14px;border-left:3px solid var(--rule);color:var(--ink-2);font-style:italic}
+.section hr{border:0;border-top:1px solid var(--rule);margin:16px 0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.section table{border-collapse:collapse;margin:0 0 12px;font-family:var(--sans);font-size:.85rem;display:block;overflow-x:auto}
+.section th,.section td{border:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}
+.section th{background:var(--pill)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+  background:var(--pill);padding:1px 5px;border-radius:4px}
+/* footer */
+footer{border-top:1px solid var(--rule);margin-top:10px;padding:18px 0 34px;text-align:center;
+  font-family:var(--sans);font-size:.76rem;color:var(--muted);line-height:1.7}
+footer code{font-size:.95em}
+/* small screens */
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 12px}
+  .masthead{padding:24px 0 14px}
+  .section{padding:16px 14px 18px;border-radius:12px;margin-bottom:18px}
+  .section-head h2{font-size:1.4rem}
+  .story{padding:14px 14px 14px 10px;gap:2px 10px}
+  .story .num{font-size:1.6rem}
+  .story.lead .num{font-size:2.1rem}
+  .story.lead h3{font-size:1.28rem}
+}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:10px}
+.foot .sources{margin:0}
+@media print{
+  .toc,.section-head .top{display:none}
+  body{background:#fff;color:#000}
+  .section,.story{box-shadow:none;break-inside:avoid}
+  .pill::after{content:" (" attr(href) ")";opacity:1}
+}/* design-review: review.css applied */
+/* design-review: iPhone readability + tap targets */
+@media (max-width:560px){
+  .story{display:block;padding:14px}
+  .story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+  .story h3{font-size:1.12rem}
+  .story.lead h3{font-size:1.3rem}
+  .story p{font-size:1.02rem;line-height:1.55}
+  .masthead h1{font-size:1.9rem}
+  .masthead .dek{font-size:1rem}
+}
+@media (pointer:coarse){
+  .pill{min-height:44px;padding:10px 14px;font-size:.82rem}
+  .toc a{min-height:44px}
+  .section-head .top{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+  a.xref{padding:6px 0}
+}
+.toc{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+@media (min-width:900px){.toc{-webkit-mask-image:none;mask-image:none}}
+.story{scroll-margin-top:72px}
+
+/* past-news additions */
+.era{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.story .orig-date{display:block;font-family:var(--sans);font-size:.78rem;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
+.story .orig-date time{color:var(--accent)}
+.story h3{overflow-wrap:anywhere}
+.today{margin:12px 0 4px;padding:12px 14px;border-radius:10px;background:var(--accent-soft);border-left:4px solid var(--accent)}
+.today .today-label{display:flex;align-items:center;gap:6px;margin:0 0 4px;font-family:var(--sans);font-size:.72rem;
+  font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.today .today-label::before{content:"↻";font-size:1rem;letter-spacing:0}
+.today p{margin:0;color:var(--ink)}
+.story .today p.today-label{font-size:.72rem;line-height:1.3;margin:0 0 4px;color:var(--accent)}
+.story .orig-date{font-size:.78rem!important}
+.story p.summary-label,.story.lead p.summary-label{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.foot .src-label{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);width:100%}
+.placeholder{outline:2px dashed #c08a00;outline-offset:2px;background:repeating-linear-gradient(135deg,transparent 0 8px,rgba(192,138,0,.08) 8px 16px)}
+.ph-banner{font-family:var(--sans);font-size:.8rem;text-align:center;padding:8px 12px;background:#fff3cd;color:#5c4300;border-bottom:1px solid #e6cf7a}
+@media (prefers-color-scheme:dark){.ph-banner{background:#3a2f0f;color:#f5dd94;border-color:#5c4a18}}
+.empty{font-family:var(--sans);color:var(--muted);font-style:italic;margin:0}
+/* index */
+.days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media (min-width:860px){.days{grid-template-columns:1fr 1fr}}
+.day a{display:block;min-height:44px;text-decoration:none;border:1px solid var(--rule);border-radius:10px;padding:14px;background:var(--card);transition:border-color .15s}
+.day a:hover,.day a:focus-visible{border-color:var(--accent);outline:none}
+.day .d{display:block;font-weight:700;font-size:1.12rem;line-height:1.3}
+.day .lead{display:block;color:var(--ink-2);font-size:.98rem;margin-top:4px}
+.day .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.day .chip{font-family:var(--sans);font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--pill);border:1px solid var(--pill-border);color:var(--pill-ink)}
+.day.latest a{background:linear-gradient(180deg,var(--accent-soft),transparent 80%),var(--card)}
+.day .new{font-family:var(--sans);font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-left:6px}
+</style>
+<style>
+.videos{margin-top:12px;padding-top:10px;border-top:1px dashed var(--rule);font-family:var(--sans)}
+.videos-label{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.7rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.videos-label svg{width:14px;height:14px;flex:none;fill:currentColor}
+.videos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.videos li{min-width:0;max-width:100%}
+.vchip{display:flex;align-items:center;gap:10px;min-height:44pt;max-width:100%;padding:6px 14px 6px 8px;
+  border-radius:12px;text-decoration:none;background:var(--pill);color:var(--pill-ink);
+  border:1px solid var(--pill-border);transition:background .15s,color .15s,border-color .15s}
+.vchip .vplay{flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);
+  display:inline-flex;align-items:center;justify-content:center}
+.vchip .vplay svg{width:12px;height:12px;fill:#fff;margin-left:2px}
+.vchip .vtxt{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.vchip .vtitle{font-size:.86rem;font-weight:600;overflow-wrap:anywhere}
+.vchip .vhost{font-size:.7rem;color:var(--muted)}
+.vchip:hover,.vchip:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+@media (prefers-color-scheme:dark){.vchip .vplay svg{fill:var(--card)}}
+</style>
+<style>
+/* periodico: newspaper look */
+:root{--paper:#f2ebda;--nav-bg:rgba(242,235,218,.94);--np-rule:#c9bda4;--np-name:"Old English Text MT","Goudy Text MT",Didot,"Bodoni 72","Bodoni MT","Big Caslon",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--paper:#131211;--nav-bg:rgba(19,18,17,.94);--np-rule:#3b3732}}
+.masthead{padding:20px 0 0}
+.masthead .wrap{display:flex;flex-direction:column}
+.masthead .kicker{order:0;font:900 clamp(2.1rem,8.6vw,4.4rem)/1.05 var(--np-name);letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:0 0 12px}
+.masthead h1{order:1;font-size:1.05rem;line-height:1.3;font-weight:700;border-top:1px solid var(--ink);padding:8px 0 0}
+.masthead .dek+.meta{order:2;margin:4px 0 0;padding:0 0 8px;border-bottom:3px double var(--ink)}
+.masthead .dek{order:3;margin-top:10px;font-size:1rem}
+.masthead .meta+.meta{order:4;margin-top:4px}
+.rule-double{display:none}
+.toc{border-bottom:1px solid var(--np-rule)}
+.toc a,.pill,.today,.smap,.story,.section,.vchip{border-radius:3px}
+.toc a{background:none}
+main{padding-top:16px}
+.section{background:none;border:0;box-shadow:none;padding:0;margin:0 0 30px}
+.section-head{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin-bottom:14px}
+.section-head h2{text-transform:uppercase;letter-spacing:.06em;font-size:1.35rem}
+.section-head h2::before{display:none}
+.story{display:block;background:none;border:0;border-bottom:1px solid var(--np-rule);padding:0 0 14px}
+.story:last-child{border-bottom:0}
+.story.lead{background:none}
+.story:target{box-shadow:none;outline:2px solid var(--accent);outline-offset:4px}
+.story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+.story h3{font-weight:800;letter-spacing:-.005em}
+.story.lead h3{font-size:clamp(1.35rem,3.4vw,2.1rem);line-height:1.15}
+main>.section:first-child .lead h3+p:not([class])::first-letter,main>.section:first-child .lead .summary-label+p::first-letter{float:left;font-size:3.3em;line-height:.8;margin:.07em .07em 0 0;font-weight:700;color:var(--ink)}
+footer{border-top:3px double var(--ink)}
+@media (min-width:860px){
+.stories{display:block;columns:2;column-gap:34px;column-rule:1px solid var(--np-rule)}
+.story{break-inside:avoid;margin:0 0 14px}
+.story.lead,.story.span{column-span:all;border-bottom:1px solid var(--ink);padding-bottom:18px;margin-bottom:16px}
+.story.lead p:not([class]){columns:2 19em;column-gap:34px;column-rule:1px solid var(--np-rule)}
+}
+@media (min-width:1200px){.wrap{max-width:1240px}.stories{columns:3}.stories:not(:has(>:nth-child(3))){columns:2}}
+</style>
+</head>
+<body id="top">
+<header class="masthead">
+<div class="wrap">
+<p class="kicker">Noticias del pasado</p>
+<h1>Martes 1 de diciembre de 2026</h1>
+<p class="dek">Lo que importaba hace 1 mes, 1 año, 5 y 10 años, y cómo se conecta con hoy.</p>
+<p class="meta"><span>12 noticias</span><span>4 épocas</span><span>0 fuentes enlazadas</span></p>
+<p class="meta"><span><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px">← Volver al inicio</a></span></p>
+</div>
+</header>
+<hr class="rule-double">
+<nav class="toc" id="indice" aria-label="Índice de secciones">
+<div class="wrap"><span class="label">Índice</span><a href="#hace-1-mes">Hace 1 mes<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-1-ano">Hace 1 año<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-5-anos">Hace 5 años<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-10-anos">Hace 10 años<span class="count" aria-label="3 noticias">3</span></a></div>
+</nav>
+<main class="wrap">
+<section class="section" id="hace-1-mes" data-section="Hace 1 mes" aria-labelledby="h-hace-1-mes">
+<header class="section-head">
+<h2 id="h-hace-1-mes">Hace 1 mes<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-mes-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Lula comes back from behind to beat Flávio Bolsonaro</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>25 October 2026</strong>, Luiz Inácio Lula da Silva won Brazil&#x27;s presidential runoff with 51.79% of valid votes (64,256,232) against 48.21% (59,826,041) for Senator Flávio Bolsonaro, the son of jailed former president Jair Bolsonaro. Three weeks earlier, on 4 October, Flávio had come first with 47.03% to Lula&#x27;s 45.16%, the narrowest first-round gap since Brazil&#x27;s return to democracy. The BBC reported that Lula became the first president since 1985 to win after losing the first round. The night was tense. Supreme Court Justice Cristiano Zanin had extended voting nationwide by two hours after complaints about a lack of buses and heavy rain, and both campaigns had asked for extensions. On election night Flávio refused to recognise the result and said he would ask for it to be annulled, pointing to the extension. Electoral court president Kassio Nunes Marques, a Jair Bolsonaro appointee, said the extension did not change the outcome. Lula won by 4.4 million votes.</p>
+<p>Sources: <a class="inline-link" href="https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/presidente-do-tse-anuncia-reeleicao-de-lula-e-faz-balanco-do-2o-turno-das-eleicoes-2026" target="_blank" rel="noopener noreferrer">TSE: the court&#x27;s president announces Lula&#x27;s re-election (Portuguese)</a>, <a class="inline-link" href="https://www.bbc.com/news/articles/ckm23y3mg1yyo" target="_blank" rel="noopener noreferrer">BBC: Lula wins fourth term in dramatic comeback</a>, <a class="inline-link" href="https://english.elpais.com/international/2026-10-27/bolsonaro-backtracks-and-says-he-will-serve-as-lulas-opposition.html" target="_blank" rel="noopener noreferrer">El País English: Bolsonaro backtracks and says he will serve as Lula&#x27;s opposition</a>, <a class="inline-link" href="https://www.bbc.com/portuguese/articles/cm2kee89j7p1o" target="_blank" rel="noopener noreferrer">BBC News Brasil: the case that seeks to remove Lula and Alckmin (Portuguese)</a>, <a class="inline-link" href="https://www.poder360.com.br/poder-eleicoes-2026/lula-deve-ser-diplomado-pelo-tse-para-4o-mandato-em-10-de-dezembro/" target="_blank" rel="noopener noreferrer">Poder360: Lula to be certified on 10 December (Portuguese)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Flávio backed down within a day. He dropped the annulment idea and said he would act as Lula&#x27;s opposition and seek the disqualification of the Lula–Alckmin ticket for &quot;abuse of economic power&quot;. On 5 November, the electoral court&#x27;s inspector general, Ricardo Villas Bôas Cueva, allowed a separate case by the Novo party to proceed. It accuses the government of using 35 decrees and provisional measures in 2026, including a 15% increase in Bolsa Família, to win votes. Admitting the case is not a ruling on the merits. Electoral-law experts told BBC News Brasil that a conviction is unlikely because it would require proving that the measures changed how people voted, and no sitting Brazilian president has ever been removed this way. The court is due to review the campaign&#x27;s accounts on 3 December and to certify Lula and Alckmin on 10 December. Lula, who turned 81 in October, starts his fourth term on 5 January 2027.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=wiBSDYDK2Uc" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">BBC News: How Brazil&#x27;s President Lula beat Bolsonaro in a runoff election (Global News Podcast, 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=8I5rHt2O1PA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Democracy Now!: Lula wins stunning upset over Flávio Bolsonaro (interview and analysis, 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=cQky2Eirt6U" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CBC News: The National: Lula wins Brazil&#x27;s runoff (report, 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Democrats sweep the midterms and take both chambers of Congress</h3>
+<p class="summary-label">Qué pasó</p>
+<p>In the U.S. midterm elections on <strong>3 November 2026</strong>, Democrats won control of both the House and the Senate. Republicans had held majorities in both. According to Ballotpedia&#x27;s count, Democrats gained a net nine Senate seats, turning a 53–47 Republican majority into a 56–44 Democratic one (counting two independents who caucus with them). In the House they gained a net 45 seats, from 218–214 down to a 259–173 Democratic majority. AP called it the party&#x27;s best House result since 1990. AP said voters were frustrated over high prices, the Iran war and concerns about corruption. Democrats flipped states Trump had won by double digits, including Texas, where James Talarico won the Senate race. In Mississippi, the final count gave Democrat Scott Colom 49.3% to Senator Cindy Hyde-Smith&#x27;s 48.6%, a margin of 7,587 votes. Vice President JD Vance wrote that &quot;the reason we lost is the war&quot;, and Trump called that &quot;largely true&quot;.</p>
+<p>Sources: <a class="inline-link" href="https://ballotpedia.org/Election_results,_2026:_U.S._Congress" target="_blank" rel="noopener noreferrer">Ballotpedia: 2026 U.S. Congress results</a>, <a class="inline-link" href="https://apnews.com/article/midterm-election-house-senate-democrats-republicans-trump-f126e12e05b579a327b98481c0ae2226" target="_blank" rel="noopener noreferrer">AP: Democrats win the House and Senate</a>, <a class="inline-link" href="https://apnews.com/article/democrats-house-majority-election-2026-congress-07b3ccbe60db7c1d3d3f3087d8fca721" target="_blank" rel="noopener noreferrer">AP: Democrats clinch a House majority of at least 259 seats</a>, <a class="inline-link" href="https://www.nbcnews.com/politics/2026-elections/house-results" target="_blank" rel="noopener noreferrer">NBC News: House results and uncalled races</a>, <a class="inline-link" href="https://www.wlbt.com/2026/11/14/ms-secretary-state-releases-final-election-numbers/" target="_blank" rel="noopener noreferrer">WLBT: Mississippi&#x27;s final Senate numbers</a>, <a class="inline-link" href="https://www.timesofisrael.com/democrats-set-sights-on-hegseth-as-iran-war-fuels-post-election-pressure/" target="_blank" rel="noopener noreferrer">Times of Israel/AFP: Democrats set sights on Hegseth</a>, <a class="inline-link" href="https://www.upi.com/amp/Top_News/US/2026/11/18/house-democrats-letters-investigations/1061795013341" target="_blank" rel="noopener noreferrer">UPI: House Democrats prepare investigations</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Three House races are still open. In Minnesota&#x27;s 1st district, Republican Rep. Brad Finstad trails by 321 votes and has asked for a recount. Louisiana&#x27;s 5th and 6th districts go to runoffs on 12 December. The new Congress is sworn in on 3 January. Democrats are preparing investigations. Rep. Robert Garcia, the incoming chair of the House Oversight Committee, sent a dozen letters on 18 November telling officials, including Vance and Chief of Staff Stephen Miller, to preserve documents. Democrats on the Foreign Affairs Committee say they will look into the Iran war, the Caribbean boat strikes, a Venezuela oil deal and the dismantling of USAID. Defense Secretary Pete Hegseth is a main target. Adam Smith, the top Democrat on Armed Services, has promised &quot;vigorous oversight&quot;, and Republican Rep. Thomas Massie said he would reintroduce articles of impeachment against Hegseth.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=HKi6B_zvZ_E" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">PBS NewsHour: Midterm voters rebuke Trump, handing Democrats both chambers of Congress (report, 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=i2wEcBq3M9U" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Bloomberg Television: Democrats win control of Congress in election landslide (report, 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>A bank collapse brings down Paraguay&#x27;s president</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On Tuesday <strong>3 November 2026</strong>, Paraguay&#x27;s central bank seized the digital lender Ueno Bank after it fell below legal solvency standards. Reuters said the move froze nearly 3 million user accounts in a country of about 6 million people. Long queues formed outside branches in Asunción, and thousands protested. The bank was linked to President Santiago Peña, who had held shares in its parent company until 2025. The impeachment charges accused him of conflicts of interest, manipulating oversight, diverting pension funds and helping the central bank cover up the problem. On <strong>6 November</strong>, Peña offered to resign. Instead, the Senate removed him unanimously, with 44 of 44 senators present voting yes, which also stripped him of the immunity he would otherwise have had as a former president. He was placed under house arrest the same night. AP said he was the second Paraguayan president removed by impeachment since Alfredo Stroessner&#x27;s dictatorship ended in 1989. Vice President Pedro Alliana was sworn in to serve until 2028 and promised that depositors would be &quot;fully compensated&quot;.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/articles/c68jzzvjgdy9o" target="_blank" rel="noopener noreferrer">BBC: Peña impeached and under house arrest</a>, <a class="inline-link" href="https://apnews.com/article/paraguay-santiago-pena-bank-failure-ueno-impeachment-trial-resign-crisis-e84f5ada84e8c747329ec82fabb46e4d" target="_blank" rel="noopener noreferrer">AP: ousted president placed under house arrest</a>, <a class="inline-link" href="https://www.aljazeera.com/news/2026/11/7/paraguays-santiago-pena-under-arrest-new-president-pedro-alliana-sworn-in" target="_blank" rel="noopener noreferrer">Al Jazeera: Peña under arrest, Alliana sworn in</a>, <a class="inline-link" href="https://www.abc.com.py/nacionales/2026/11/24/caso-ueno-imputan-a-santiago-pena-ahora-por-lavado-de-activos-y-cohecho-pasivo/" target="_blank" rel="noopener noreferrer">ABC Color: Peña charged with money laundering and bribery (Spanish, 24 Nov 2026)</a>, <a class="inline-link" href="https://pulsoparaguayo.com/ahorristas-de-ueno-el-bcp-extendio-hasta-el-2-de-diciembre-el-plazo-para-pagar-la-garantia-de-depositos-los-bonos-no-estan-cubiertos/" target="_blank" rel="noopener noreferrer">Pulso Paraguayo: deposit-guarantee deadline extended to 2 December (Spanish)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The criminal case has grown. Prosecutors first charged Peña on 7 November with breach of trust and administration for personal gain. On 13 November they added criminal association, and on 24 November money laundering and aggravated passive bribery. His brother Francisco and sister-in-law Rocío Caballero have also been charged, bringing the total in the case to nine, including former central bank chief Carlos Carvallo. Peña denies wrongdoing, and AP reports he could face up to 20 years in prison. About 1.8 million depositors have received an advance of up to 40 monthly minimum wages. The central bank extended to <strong>2 December</strong> the deadline to pay the rest, up to 75 minimum wages. Deposits and savings certificates are covered, but the bank&#x27;s bonds, including $350 million issued under New York law, are not.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=B7lA3UqllZY" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Bloomberg Television: How one bank plunged Paraguay into crisis (explainer, 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=NWr8H3yz6tY" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">BBC News Mundo: Ueno Bank, the bank that grew during Peña&#x27;s presidency and collapsed in a day (explainer, Spanish, 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=M6naWTP3hDM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">FRANCE 24 Español: &quot;In Paraguay impunity is extraordinarily high&quot; (analysis interview, Spanish, 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-1-ano" data-section="Hace 1 año" aria-labelledby="h-hace-1-ano">
+<header class="section-head">
+<h2 id="h-hace-1-ano">Hace 1 año<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-ano-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Cyclone Senyar unleashes floods and landslides across Sumatra</h3>
+<p class="summary-label">Qué pasó</p>
+<p>In late <strong>November 2025</strong>, a rare cyclone, Senyar, formed over the Strait of Malacca. Its torrential rain caused floods, flash floods and landslides across Aceh, North Sumatra and West Sumatra. By 7 December, the BBC reported more than 900 dead, hundreds missing and more than 100,000 homes destroyed. Whole villages in Aceh Tamiang were swept away. Some areas could be reached only by air or sea, and Aceh&#x27;s governor said people were dying &quot;not from the flood, but from starvation&quot;. The same weeks brought deadly weather to Sri Lanka, Thailand, Malaysia and Vietnam, where the combined toll was approaching 2,000. Environmental groups and many Indonesians blamed decades of deforestation for making the floods worse.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/articles/cqjgydnwxrpo" target="_blank" rel="noopener noreferrer">BBC: Indonesia floods death toll passes 900 (Dec 2025)</a>, <a class="inline-link" href="https://www.amnesty.org/en/latest/news/2026/11/indonesia-one-year-after-aceh-floods-communities-face-flood-risk-as-recovery-stalls/" target="_blank" rel="noopener noreferrer">Amnesty International: one year after the Aceh floods, recovery stalls (26 Nov 2026)</a>, <a class="inline-link" href="https://www.thejakartapost.com/indonesia/2026/11/27/recovery-remains-a-distant-promise-for-thousands-in-aceh" target="_blank" rel="noopener noreferrer">The Jakarta Post: recovery remains a distant promise in Aceh (27 Nov 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The final toll was 1,204 dead and more than 880,000 displaced across 53 districts and cities. Recovery has been slow. In a report published on 26 November 2026, Amnesty International said only <strong>649 of the 34,777</strong> permanent homes needed in Aceh had been finished by September 2026. Its researchers visited more than 40 villages and did not find a single family whose replacement home was complete. Many survivors still live in overcrowded temporary shelters. Floods hit Aceh again this month. Amnesty also points to budget cuts at disaster agencies and to allegations that disaster funds were misused. The Jakarta Post reports that recovery remains &quot;a distant promise&quot; for thousands of people.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=49CFaObfow4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">DW News: How decades of excessive deforestation made the Sumatra floods worse (explainer, 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=RQ41UmRix6w" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Al Jazeera English: Sumatra reels after deadly floods; survivors search for the missing (report, 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=IcwcKZNMrlo" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">ABC News (Australia): Empty promises leave Aceh villages destroyed three months on (follow-up report, 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Trump pardons Honduras&#x27;s ex-president, serving 45 years for drug trafficking</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On Friday <strong>28 November 2025</strong>, two days before Honduras&#x27;s general election, Donald Trump announced a pardon for former president Juan Orlando Hernández. Hernández led Honduras from 2014 to 2022 for the National Party. He was extradited to the U.S. in April 2022, convicted in New York in March 2024 of conspiring to import cocaine and of weapons charges, and sentenced to 45 years in prison and an $8 million fine. Prosecutors said he ran Honduras like a &quot;narco-state&quot; and took millions in bribes to protect traffickers. Trump said Hernández had been &quot;treated very harshly and unfairly&quot; and called the case a &quot;Biden administration set up&quot;. Hernández walked out of USP Hazelton in West Virginia on <strong>1 December 2025</strong>. The pardon drew criticism because it came while the administration was justifying its military build-up in the Caribbean as an anti-drug campaign.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/articles/cpvdr8k7xjro" target="_blank" rel="noopener noreferrer">BBC: Hernández released from US prison after Trump pardon (Dec 2025)</a>, <a class="inline-link" href="https://cnnespanol.cnn.com/2026/09/01/latinoamerica/tribunal-honduras-fraude-lavado-juan-orlando-hernandez-trump-orix" target="_blank" rel="noopener noreferrer">CNN en Español: Honduran court drops fraud and laundering charges (Spanish, Sept 2026)</a>, <a class="inline-link" href="https://www.elheraldo.hn/honduras/suspenden-alerta-migratoria-juan-orlando-hernandez-ya-puede-salir-de-honduras-AF32620365" target="_blank" rel="noopener noreferrer">El Heraldo: migration alert against Hernández lifted (Spanish, Nov 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Nasry Asfura, the National Party candidate Trump had endorsed, won the presidency. Hernández returned to Honduras on 26 July 2026. He still faced a domestic fraud and money-laundering case, known as Pandora II, over about $12 million allegedly channelled through foundations into his 2013 campaign. On 1 September 2026 a judge issued a final dismissal, ruling there was no evidence for the charges. On 12 November 2026 the courts lifted the migration alert that had stopped him leaving the country since 2022. He maintains his innocence. In a June interview with CNN he ruled out returning to politics.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=17g0_EZi-80" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">The Wall Street Journal: Why two presidents accused of drug trafficking face different fates under Trump (explainer, 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=6LYWgQB5Duo" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CNN: Tapper: Why did Trump pardon the former Honduran president? (analysis, 2025)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>&quot;Kill everybody&quot;: the second strike on a Caribbean boat</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>28 November 2025</strong>, The Washington Post reported that Defense Secretary Pete Hegseth had given a spoken order to &quot;kill everybody&quot; before the first U.S. strike on an alleged drug boat in the Caribbean on 2 September. After the first missile hit, two survivors were seen clinging to the burning wreck, and a second strike killed them. The report started the biggest fight yet over the campaign&#x27;s legality, because killing shipwrecked people who are out of the fight can be a war crime. Hegseth called the story &quot;patently ridiculous&quot;. He said he had left the room before the second strike but &quot;would have made the same call&quot;. Adm. Frank &quot;Mitch&quot; Bradley, who ordered the second strike, told lawmakers he had received no &quot;no quarter&quot; order and would not have followed one. NBC reported that he described an order to kill all 11 people on board because they were on a target list. Lawmakers watched the video in a classified briefing. By 18 December, the Republican chairs of both Armed Services committees said they were satisfied the attack was lawful and signalled an end to their inquiries.</p>
+<p>Sources: <a class="inline-link" href="https://www.washingtonpost.com/national-security/2025/11/28/hegseth-kill-them-all-survivors-boat-strike/" target="_blank" rel="noopener noreferrer">Washington Post: Hegseth&#x27;s order on the first boat strike: kill them all (Nov 2025)</a>, <a class="inline-link" href="https://www.nbcnews.com/politics/national-security/hegseth-says-would-have-made-same-call-second-sept-2-boat-strike-rcna247795" target="_blank" rel="noopener noreferrer">NBC News: Hegseth says he &quot;would have made the same call&quot; (Dec 2025)</a>, <a class="inline-link" href="https://www.washingtonpost.com/national-security/2025/12/18/boat-strike-survivors-congress-inquiries/" target="_blank" rel="noopener noreferrer">Washington Post: GOP signals an end to the probes (Dec 2025)</a>, <a class="inline-link" href="https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike" target="_blank" rel="noopener noreferrer">Guardian: US military kills six in latest Caribbean boat strike (30 Nov 2026)</a>, <a class="inline-link" href="https://www.timesofisrael.com/democrats-set-sights-on-hegseth-as-iran-war-fuels-post-election-pressure/" target="_blank" rel="noopener noreferrer">Times of Israel/AFP: Democrats set sights on Hegseth</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The strikes have continued. On 30 November 2026, Southern Command announced another one in the Caribbean that killed six people. The Guardian counts more than 240 people killed by the strikes under Trump, without public evidence about who was on board or what they carried. Seventeen Ecuadorian fishermen sued the administration this month, saying a drone destroyed their boat and survivors were detained in El Salvador. The midterms have changed the oversight picture. Democrats take control of Congress on 3 January, and Adam Smith, set to chair the House Armed Services Committee, says the boat strikes are &quot;high on the list&quot; of issues to investigate.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=igGYzVDKi2k" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CBS News: Sept. 2 strike footage shows survivors waving before second attack, sources say (report, 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=xBJ24wT_KdE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CBS News: Lawmakers shown video of the second strike on survivors (report, 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=76YTY9_2lVA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Bloomberg Podcasts: Boat strike reported by the Washington Post &quot;looks like a war crime,&quot; says retired general (interview, 2025)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-5-anos" data-section="Hace 5 años" aria-labelledby="h-hace-5-anos">
+<header class="section-head">
+<h2 id="h-hace-5-anos">Hace 5 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-5-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>The Supreme Court hears the case that ends Roe v. Wade</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>1 December 2021</strong>, the U.S. Supreme Court heard nearly two hours of argument in <em>Dobbs v. Jackson Women&#x27;s Health Organization</em>. The case was over Mississippi&#x27;s Gestational Age Act, which banned most abortions after 15 weeks of pregnancy. Under <em>Roe v. Wade</em> (1973) and <em>Planned Parenthood v. Casey</em> (1992), states could not ban abortion before fetal viability. Mississippi asked the Court to overrule both decisions. During the argument, several conservative justices seemed open to doing that, not just to upholding the 15-week law. The 6–3 conservative majority built by Trump&#x27;s three appointments made this the most serious challenge to Roe in decades.</p>
+<p>Sources: <a class="inline-link" href="https://www.supremecourt.gov/oral_arguments/argument_transcripts/2021/19-1392_bq7d.pdf" target="_blank" rel="noopener noreferrer">Supreme Court: Dobbs oral argument transcript (PDF)</a>, <a class="inline-link" href="https://www.supremecourt.gov/opinions/21pdf/19-1392_6j37.pdf" target="_blank" rel="noopener noreferrer">Supreme Court: Dobbs opinion, 24 June 2022 (PDF)</a>, <a class="inline-link" href="https://www.kff.org/womens-health-policy/abortion-in-the-u-s-dashboard/" target="_blank" rel="noopener noreferrer">KFF: abortion in the U.S. dashboard</a>, <a class="inline-link" href="https://news.ballotpedia.org/2026/11/04/voters-approved-abortion-rights-measures-in-two-states-nevada-and-virginia-rejected-a-rights-measure-in-idaho-and-a-repeal-in-missouri/" target="_blank" rel="noopener noreferrer">Ballotpedia News: 2026 abortion ballot measure results</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The reporting proved right. On <strong>24 June 2022</strong> the Court upheld the Mississippi law and overruled Roe and Casey, returning abortion policy to the states. As of 16 November 2026, KFF counts <strong>13 states</strong> with near-total bans and seven more with limits between six and 12 weeks. Voters keep pushing back at the ballot box. On 3 November 2026, Nevada and Virginia wrote abortion rights into their constitutions, and Missouri voters defeated an attempt to repeal the abortion-rights amendment they approved in 2024. Idaho voters rejected a statutory abortion right, leaving its ban in place.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=MRe4mYcEqBM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">C-SPAN: Full oral argument in Dobbs v. Jackson (original audio, 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=YHsCXJo1Ctw" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">FRONTLINE PBS: The Last Abortion Clinic (full documentary)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=LDafHP4pjD0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">VICE News: How the anti-abortion rights movement took down Roe (documentary, 2022)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Xiomara Castro wins and becomes Honduras&#x27;s first woman president</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>28 November 2021</strong>, Xiomara Castro of the left-wing Libre party won Honduras&#x27;s presidential election with 51.12% of the vote, more than 1.7 million votes. The National Party&#x27;s Nasry Asfura got 36.93%. The National Party had governed for 12 years, the last eight under Juan Orlando Hernández, whom U.S. prosecutors were already linking to drug traffickers. Castro is the wife of Manuel Zelaya, the president removed in a 2009 coup. She was sworn in on <strong>27 January 2022</strong> as Honduras&#x27;s first woman president.</p>
+<p>Sources: <a class="inline-link" href="https://www.electionguide.org/elections/id/3645/" target="_blank" rel="noopener noreferrer">IFES ElectionGuide: Honduras 2021 results</a>, <a class="inline-link" href="https://www.cnn.com/2022/01/27/americas/xiomara-castro-honduras-inauguration-intl" target="_blank" rel="noopener noreferrer">CNN: Xiomara Castro becomes Honduras&#x27; first female president (Jan 2022)</a>, <a class="inline-link" href="https://republica.com/politica/sin-pausa-tras-dejar-el-poder-expresidenta-xiomara-castro-asume-como-diputada-del-parlacen-202612715340" target="_blank" rel="noopener noreferrer">República: Castro sworn in to PARLACEN (Spanish, Jan 2026)</a>, <a class="inline-link" href="https://www.elheraldo.hn/fotogalerias/honduras/xiomara-castro-reaparece-tras-dejar-presidencia-honduras-a-que-se-dedica-ahora-GI31829708" target="_blank" rel="noopener noreferrer">El Heraldo: what Xiomara Castro does now (Spanish, Aug 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Her four-year term ended in January 2026, and the man she beat, Nasry Asfura, succeeded her after winning the November 2025 election with Trump&#x27;s backing. Days before that vote, Trump pardoned Hernández (see &quot;About 1 year ago&quot;). Under regional rules, Castro became a member of the Central American Parliament (PARLACEN) as soon as she left office. That move drew criticism because the seat carries regional immunity. El Heraldo reports that she earns about $4,400 a month there and has moved back to Olancho with Zelaya, where she works the family&#x27;s land. She has kept a low profile and has not commented on Asfura&#x27;s government.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=IbWv8daPmM4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">BBC News: Honduras on course for first female president (report, 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=h7VqbGmuOmI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Bloomberg: Leftist candidate in Honduras vote claims win with wide lead (report, 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=v_c_Uo_QFrI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">FRANCE 24 English: Castro inaugurated as first woman president (original footage, 2022)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Jack Dorsey steps down as Twitter&#x27;s CEO</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>29 November 2021</strong>, Twitter co-founder Jack Dorsey resigned as chief executive, and the board unanimously named Chief Technology Officer Parag Agrawal to replace him with immediate effect. Dorsey had been running both Twitter and the payments company Square. He stayed on Twitter&#x27;s board until his term ended at the 2022 shareholder meeting. Two days later, on <strong>1 December 2021</strong>, Square announced it would rename itself Block, a nod to blockchain, and made clear that Dorsey&#x27;s attention had moved there.</p>
+<p>Sources: <a class="inline-link" href="https://www.prnewswire.com/news-releases/jack-dorsey-steps-down-as-twitter-ceo-board-unanimously-appoints-cto-parag-agrawal-as-successor-301432989.html" target="_blank" rel="noopener noreferrer">Twitter/PR Newswire: Dorsey steps down, Agrawal appointed (2021)</a>, <a class="inline-link" href="https://squareup.com/us/en/press/square-changes-name-to-block" target="_blank" rel="noopener noreferrer">Square: Square, Inc. changes name to Block (2021)</a>, <a class="inline-link" href="https://www.cnn.com/2022/10/27/tech/elon-musk-twitter" target="_blank" rel="noopener noreferrer">CNN: Musk takes control of Twitter and fires top executives (2022)</a>, <a class="inline-link" href="https://www.cnbc.com/2026/02/02/elon-musk-spacex-xai-ipo.html" target="_blank" rel="noopener noreferrer">CNBC: SpaceX acquires xAI (Feb 2026)</a>, <a class="inline-link" href="https://www.businessinsider.com/jack-dorsey-block-layoffs-second-round-job-cuts-cash-app-2026-11" target="_blank" rel="noopener noreferrer">Business Insider: Block&#x27;s second round of job cuts this year (Nov 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Agrawal&#x27;s tenure was short. Elon Musk completed his $44 billion purchase of Twitter in October 2022 and fired Agrawal and other top executives on the first day. Musk renamed the platform X and merged it into his AI startup xAI in 2025. In February 2026, SpaceX acquired xAI, so X is now part of SpaceX. Dorsey still runs Block. In February 2026 he cut its workforce by more than 40%, from over 10,000 people to just under 6,000, and said AI had changed what it means to run a company. A second round of cuts hit Cash App and Square staff in November 2026. The company reported 22% gross profit growth in the third quarter.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=Hpz2FxF8e6c" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Bloomberg Tech: Jack Dorsey is leaving Twitter (analysis, 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=vipSMGYZ_dc" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">NBC News: Twitter founder Jack Dorsey steps down as CEO (report, 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=JGDL4-_U1rM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">DW Español: Jack Dorsey leaves Twitter. What future for the network without its founder? (explainer, Spanish, 2021)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-10-anos" data-section="Hace 10 años" aria-labelledby="h-hace-10-anos">
+<header class="section-head">
+<h2 id="h-hace-10-anos">Hace 10 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-10-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Italians reject Renzi&#x27;s constitutional reform, and he resigns</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>4 December 2016</strong>, 59.1% of Italian voters rejected Prime Minister Matteo Renzi&#x27;s constitutional reform, on a turnout of 65%. The reform would have greatly reduced the Senate&#x27;s powers, given more power to the prime minister and abolished the economic council CNEL. Renzi had tied his future to the vote, and it became a referendum on him. The Five Star Movement and the Northern League led the No campaign. Coming after Brexit and Trump&#x27;s election, the result was widely seen as another blow from anti-establishment parties. That night Renzi said: &quot;My experience in government ends here.&quot; He formally resigned on 7 December, after parliament passed the budget.</p>
+<p>Sources: <a class="inline-link" href="https://www.theguardian.com/world/2016/dec/04/matteo-renzis-future-in-the-balance-amid-high-turnout-in-italy-referendum" target="_blank" rel="noopener noreferrer">Guardian: Renzi resigns after referendum defeat (2016)</a>, <a class="inline-link" href="https://www.bbc.com/news/world-europe-38235254" target="_blank" rel="noopener noreferrer">BBC: Renzi hands in his resignation (2016)</a>, <a class="inline-link" href="https://milano.repubblica.it/cronaca/2026/11/21/news/matteo_renzi_assemblea_italia_viva_campo_largo_tasse_listino_bloccato-425740194/" target="_blank" rel="noopener noreferrer">la Repubblica: Renzi&#x27;s warning to the centre-left (Italian, 21 Nov 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Renzi, now 51, is still in politics, but on a much smaller scale. He leads the small centrist party Italia Viva, which he founded after leaving the Democratic Party. At its assembly in Milan on 21 November 2026, he backed a centre-left coalition against Giorgia Meloni at the next general election and rejected any separate centrist bloc. He urged his allies to promise tax cuts rather than new taxes, and said he would not take a guaranteed list seat. He also brought up 2016 himself: CNEL, which his reform would have abolished, still exists and is now headed by Renato Brunetta.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=jkO_MRFXKio" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">FRANCE 24 English: Renzi to resign after crushing referendum defeat (report, 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=1qT9C5ALe6Q" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Rai, Porta a Porta: &quot;Ho perso. Mi dimetto&quot; (Renzi&#x27;s concession, original footage, Italian, 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=OLzmPYVKZG4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">TRT World: Renzi resigns after referendum defeat (report with analysis, 2016)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Austria rejects the far right&#x27;s Norbert Hofer in a rerun</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>4 December 2016</strong>, former Green leader Alexander Van der Bellen won the rerun of Austria&#x27;s presidential runoff with 53.8% against the Freedom Party&#x27;s Norbert Hofer. The vote had to be repeated because on 1 July the Constitutional Court annulled the May runoff, which Van der Bellen had won with 50.3%. It was the first time the court had cancelled a federal election in its entirety. The court found that the rules for counting postal votes had been broken in 14 districts, affecting about 77,000 votes, while the margin was about 30,000. The first rerun date, in October, was postponed because of faulty glue on postal ballot envelopes.</p>
+<p>Sources: <a class="inline-link" href="https://www.vfgh.gv.at/timeline/2016__Bundespraesidentenstichwahl.en.html" target="_blank" rel="noopener noreferrer">Austrian Constitutional Court: the 2016 runoff and its annulment</a>, <a class="inline-link" href="https://www.ots.at/presseaussendung/OTS_20161215_OTS0206/bundespraesidentenwahl-2016-endgueltiges-ergebnis-des-2-wahlganges" target="_blank" rel="noopener noreferrer">OTS: official final result of the December 2016 runoff (German)</a>, <a class="inline-link" href="https://www.bundeswahlen.gv.at/2022/" target="_blank" rel="noopener noreferrer">Bundeswahlen: 2022 presidential election results (German)</a>, <a class="inline-link" href="https://www.news.at/politik/bundespraesidentenwahl-2028-herbert-kickl-fpoe" target="_blank" rel="noopener noreferrer">news.at: 2028 presidential election, will Kickl run? (German, Apr 2026)</a>, <a class="inline-link" href="https://www.sn.at/politik/innenpolitik/ein-jahr-danach-was-der-volkskanzler-kickl-mit-oesterreich-vorhatte-art-637515" target="_blank" rel="noopener noreferrer">Salzburger Nachrichten: one year of the three-party coalition (German, Feb 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Van der Bellen, now 82, is still president. He was re-elected in the first round in October 2022 with 56.7%, and his successor will be chosen in 2028. His most consequential decision came after the Freedom Party (FPÖ) came first in the 2024 national election. Breaking with custom, he did not automatically ask its leader, Herbert Kickl, to form a government. Kickl got a chance later, but his coalition talks with the ÖVP collapsed in February 2025. Austria has since been governed by a three-party coalition without the FPÖ. Austrian media now speculate that Kickl may run for president himself in 2028.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=R16Kq-Kl2rw" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CNN: Far-right rejected in Austria&#x27;s election (report, 4 Dec 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=0RQrBJr1JIs" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">euronews: Van der Bellen and Hofer neck and neck ahead of the rerun (preview report, Nov 2016)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>&quot;Pizzagate&quot; brings a rifle into a Washington pizzeria</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>4 December 2016</strong>, Edgar Maddison Welch, a 28-year-old from North Carolina, walked into the Comet Ping Pong pizzeria in Washington, D.C., with a rifle. He said he wanted to &quot;self-investigate&quot; the &quot;Pizzagate&quot; theory. The false theory started on 4chan and spread on Reddit, based on Democratic emails hacked and published by WikiLeaks. It claimed that words like &quot;pizza&quot; and &quot;cheese&quot; were code for a child sex ring tied to Hillary Clinton&#x27;s circle and run from the restaurant, whose owner, James Alefantis, was a Democratic donor. Welch pointed the rifle at an employee and fired inside the restaurant. No one was hurt, and he found nothing. The incident became a defining example of how online &quot;fake news&quot; could lead to real-world violence weeks after the election. In June 2017 Welch was sentenced to four years in prison.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/world-us-canada-40372407" target="_blank" rel="noopener noreferrer">BBC: &quot;Pizzagate&quot; gunman sentenced to four years (2017)</a>, <a class="inline-link" href="https://www.bbc.com/news/articles/ce8y007lj68o" target="_blank" rel="noopener noreferrer">BBC: &quot;Pizzagate&quot; gunman fatally shot by police (Jan 2025)</a>, <a class="inline-link" href="https://abcnews.com/US/hillary-clinton-set-deposed-house-oversight-committees-epstein/story?id=130503283" target="_blank" rel="noopener noreferrer">ABC News: Clinton says she was asked about UFOs and Pizzagate (Feb 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Welch was released in March 2020. On 4 January 2025, police in Kannapolis, North Carolina, shot him during a traffic stop. They said he pulled a handgun and ignored orders to drop it, and he died two days later, aged 36. The theory itself has resurfaced around the Epstein files. When Hillary Clinton testified to the House Oversight Committee&#x27;s Epstein investigation on 26 February 2026, Republicans asked her about Pizzagate, and she called it &quot;totally made up&quot;.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=oYMr02Bming" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CBS News: Gunman arrested in shooting motivated by a fake news story (report, 5 Dec 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=VNYBObV5R-0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">C-SPAN: Hillary Clinton: &quot;Pizzagate was totally made up&quot; (testimony footage, 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=yTJ6-Clzh6o" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">FRANCE 24 English: Epstein files: proof of Pizzagate, or not? (fact-check, 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+Fuente: <code>2026-12-01.md</code><br>
+Investigado por Past Minerva&#x27;s owl · Generado el 1 de diciembre de 2026, 09:18 (hora de Bogotá, UTC−5)
+</div>
+</footer>
+<script>
+(function(){
+  // Back-to-top: smooth scroll without leaving #top in the URL.
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a.top');
+    if(!a)return;
+    e.preventDefault();
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+    if(history.replaceState)history.replaceState(null,'',location.pathname+location.search);
+  });
+})();
+</script>
+</body>
+</html>
