@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)">
+<title>Noticias del pasado — Viernes 4 de diciembre de 2026</title>
+<style>
+:root{
+  --paper:#f6f3ec; --card:#ffffff; --ink:#1c1a17; --ink-2:#3b3731; --muted:#6f695f;
+  --rule:#e3ddd1; --rule-strong:#1c1a17; --accent:#a3161b; --accent-soft:#f7e4e1;
+  --pill:#f3efe6; --pill-ink:#36322b; --pill-border:#e1dacb; --nav-bg:rgba(246,243,236,.92);
+  --shadow:0 1px 2px rgba(28,26,23,.05),0 6px 20px rgba(28,26,23,.05);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Georgia","Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#131211; --card:#1c1b19; --ink:#efebe3; --ink-2:#d6d0c5; --muted:#a39c90;
+    --rule:#2f2c28; --rule-strong:#efebe3; --accent:#ff7a6b; --accent-soft:#3a201d;
+    --pill:#262421; --pill-ink:#e6e0d5; --pill-border:#38342f; --nav-bg:rgba(19,18,17,.9);
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:17px;line-height:1.6;text-rendering:optimizeLegibility}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+/* masthead */
+.masthead{padding:34px 0 18px;text-align:center}
+.masthead .kicker{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 10px}
+.masthead h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.08;margin:0;
+  font-weight:700;letter-spacing:-.01em}
+.masthead .dek{max-width:720px;margin:14px auto 0;color:var(--ink-2);font-style:italic;font-size:1.06rem}
+.masthead .meta{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:12px;
+  letter-spacing:.02em}
+.masthead .meta span+span::before{content:"·";margin:0 .55em;color:var(--rule)}
+.rule-double{border:0;border-top:3px double var(--rule-strong);margin:0;opacity:.85}
+/* table of contents */
+.toc{position:sticky;top:0;z-index:10;background:var(--nav-bg);
+  -webkit-backdrop-filter:saturate(1.4) blur(8px);backdrop-filter:saturate(1.4) blur(8px);
+  border-bottom:1px solid var(--rule)}
+.toc .wrap{display:flex;align-items:center;gap:8px;padding-top:10px;padding-bottom:10px;
+  overflow-x:auto;scrollbar-width:none}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc .label{font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--muted);font-weight:700;margin-right:4px;white-space:nowrap}
+.toc a{font-family:var(--sans);font-size:.85rem;text-decoration:none;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+  border:1px solid var(--rule);background:var(--card);color:var(--ink-2);transition:border-color .15s,color .15s}
+.toc a:hover,.toc a:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.toc .count{font-size:.72rem;font-weight:700;min-width:1.5em;text-align:center;padding:1px 6px;
+  border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+@media (min-width:900px){.toc .wrap{flex-wrap:wrap;justify-content:center}}
+/* sections */
+main{padding:26px 0 10px}
+.section{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);
+  padding:22px 22px 24px;margin:0 0 26px;scroll-margin-top:70px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  border-bottom:2px solid var(--rule-strong);padding-bottom:10px;margin-bottom:18px}
+.section-head h2{margin:0;font-size:1.65rem;line-height:1.15;letter-spacing:-.005em;
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.section-head h2::before{content:"";display:inline-block;width:10px;height:10px;
+  background:var(--accent);border-radius:2px;transform:translateY(-2px)}
+.section-head .sub{font-family:var(--sans);font-size:.78rem;color:var(--muted);font-weight:500;letter-spacing:.02em}
+.section-head .top{font-family:var(--sans);font-size:.75rem;color:var(--muted);text-decoration:none;white-space:nowrap}
+.section-head .top:hover{color:var(--accent)}
+.stories{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:860px){
+  .stories{grid-template-columns:1fr 1fr}
+  .story.lead,.story.span{grid-column:1/-1}
+}
+.story{position:relative;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;
+  border:1px solid var(--rule);border-radius:10px;padding:16px 18px 16px 14px;
+  background:var(--card);scroll-margin-top:80px;transition:border-color .15s,box-shadow .15s}
+.story:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.story .num{font-size:2rem;line-height:1;font-weight:700;color:var(--accent);min-width:1.3em;
+  text-align:right;font-variant-numeric:lining-nums tabular-nums;padding-top:2px}
+.story .body{min-width:0}
+.story h3{margin:0 0 6px;font-size:1.16rem;line-height:1.3;font-weight:700}
+.story.lead{background:linear-gradient(180deg,var(--accent-soft),transparent 70%),var(--card)}
+.story.lead .num{font-size:2.8rem}
+.story.lead h3{font-size:1.5rem;line-height:1.22}
+.story p{margin:0 0 8px;color:var(--ink-2)}
+.story.lead p{font-size:1.04rem}
+.story p:last-child{margin-bottom:0}
+.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:0;list-style:none}
+.pill{font-family:var(--sans);font-size:.74rem;font-weight:600;line-height:1.2;text-decoration:none;
+  display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
+  background:var(--pill);color:var(--pill-ink);border:1px solid var(--pill-border);
+  transition:background .15s,color .15s,border-color .15s}
+.pill::after{content:"↗";font-size:.85em;opacity:.55}
+.pill:hover,.pill:focus-visible{background:var(--accent);color:#fff;border-color:var(--accent);outline:none}
+.pill:hover::after{opacity:.9}
+.inline-link{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+a.xref{color:var(--accent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--accent)}
+/* tracked / un-numbered items */
+.items{display:grid;gap:12px}
+.item{border-left:3px solid var(--accent);padding:6px 4px 6px 16px}
+.item h3{margin:0 0 4px;font-size:1.1rem;line-height:1.3}
+.item p{margin:0 0 6px;color:var(--ink-2)}
+.item p:last-child{margin-bottom:0}
+.section .note,.section .para{color:var(--ink-2);margin:0 0 12px}
+.section .note{font-style:italic;color:var(--muted)}
+.section h4.sub-h{font-size:1.05rem;margin:18px 0 10px;font-family:var(--sans);
+  text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.section blockquote{margin:0 0 12px;padding:4px 14px;border-left:3px solid var(--rule);color:var(--ink-2);font-style:italic}
+.section hr{border:0;border-top:1px solid var(--rule);margin:16px 0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.section table{border-collapse:collapse;margin:0 0 12px;font-family:var(--sans);font-size:.85rem;display:block;overflow-x:auto}
+.section th,.section td{border:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}
+.section th{background:var(--pill)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+  background:var(--pill);padding:1px 5px;border-radius:4px}
+/* footer */
+footer{border-top:1px solid var(--rule);margin-top:10px;padding:18px 0 34px;text-align:center;
+  font-family:var(--sans);font-size:.76rem;color:var(--muted);line-height:1.7}
+footer code{font-size:.95em}
+/* small screens */
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 12px}
+  .masthead{padding:24px 0 14px}
+  .section{padding:16px 14px 18px;border-radius:12px;margin-bottom:18px}
+  .section-head h2{font-size:1.4rem}
+  .story{padding:14px 14px 14px 10px;gap:2px 10px}
+  .story .num{font-size:1.6rem}
+  .story.lead .num{font-size:2.1rem}
+  .story.lead h3{font-size:1.28rem}
+}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:10px}
+.foot .sources{margin:0}
+@media print{
+  .toc,.section-head .top{display:none}
+  body{background:#fff;color:#000}
+  .section,.story{box-shadow:none;break-inside:avoid}
+  .pill::after{content:" (" attr(href) ")";opacity:1}
+}/* design-review: review.css applied */
+/* design-review: iPhone readability + tap targets */
+@media (max-width:560px){
+  .story{display:block;padding:14px}
+  .story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+  .story h3{font-size:1.12rem}
+  .story.lead h3{font-size:1.3rem}
+  .story p{font-size:1.02rem;line-height:1.55}
+  .masthead h1{font-size:1.9rem}
+  .masthead .dek{font-size:1rem}
+}
+@media (pointer:coarse){
+  .pill{min-height:44px;padding:10px 14px;font-size:.82rem}
+  .toc a{min-height:44px}
+  .section-head .top{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+  a.xref{padding:6px 0}
+}
+.toc{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+@media (min-width:900px){.toc{-webkit-mask-image:none;mask-image:none}}
+.story{scroll-margin-top:72px}
+
+/* past-news additions */
+.era{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.story .orig-date{display:block;font-family:var(--sans);font-size:.78rem;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
+.story .orig-date time{color:var(--accent)}
+.story h3{overflow-wrap:anywhere}
+.today{margin:12px 0 4px;padding:12px 14px;border-radius:10px;background:var(--accent-soft);border-left:4px solid var(--accent)}
+.today .today-label{display:flex;align-items:center;gap:6px;margin:0 0 4px;font-family:var(--sans);font-size:.72rem;
+  font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.today .today-label::before{content:"↻";font-size:1rem;letter-spacing:0}
+.today p{margin:0;color:var(--ink)}
+.story .today p.today-label{font-size:.72rem;line-height:1.3;margin:0 0 4px;color:var(--accent)}
+.story .orig-date{font-size:.78rem!important}
+.story p.summary-label,.story.lead p.summary-label{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.foot .src-label{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);width:100%}
+.placeholder{outline:2px dashed #c08a00;outline-offset:2px;background:repeating-linear-gradient(135deg,transparent 0 8px,rgba(192,138,0,.08) 8px 16px)}
+.ph-banner{font-family:var(--sans);font-size:.8rem;text-align:center;padding:8px 12px;background:#fff3cd;color:#5c4300;border-bottom:1px solid #e6cf7a}
+@media (prefers-color-scheme:dark){.ph-banner{background:#3a2f0f;color:#f5dd94;border-color:#5c4a18}}
+.empty{font-family:var(--sans);color:var(--muted);font-style:italic;margin:0}
+/* index */
+.days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media (min-width:860px){.days{grid-template-columns:1fr 1fr}}
+.day a{display:block;min-height:44px;text-decoration:none;border:1px solid var(--rule);border-radius:10px;padding:14px;background:var(--card);transition:border-color .15s}
+.day a:hover,.day a:focus-visible{border-color:var(--accent);outline:none}
+.day .d{display:block;font-weight:700;font-size:1.12rem;line-height:1.3}
+.day .lead{display:block;color:var(--ink-2);font-size:.98rem;margin-top:4px}
+.day .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.day .chip{font-family:var(--sans);font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--pill);border:1px solid var(--pill-border);color:var(--pill-ink)}
+.day.latest a{background:linear-gradient(180deg,var(--accent-soft),transparent 80%),var(--card)}
+.day .new{font-family:var(--sans);font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-left:6px}
+</style>
+<style>
+.videos{margin-top:12px;padding-top:10px;border-top:1px dashed var(--rule);font-family:var(--sans)}
+.videos-label{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.7rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.videos-label svg{width:14px;height:14px;flex:none;fill:currentColor}
+.videos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.videos li{min-width:0;max-width:100%}
+.vchip{display:flex;align-items:center;gap:10px;min-height:44pt;max-width:100%;padding:6px 14px 6px 8px;
+  border-radius:12px;text-decoration:none;background:var(--pill);color:var(--pill-ink);
+  border:1px solid var(--pill-border);transition:background .15s,color .15s,border-color .15s}
+.vchip .vplay{flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);
+  display:inline-flex;align-items:center;justify-content:center}
+.vchip .vplay svg{width:12px;height:12px;fill:#fff;margin-left:2px}
+.vchip .vtxt{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.vchip .vtitle{font-size:.86rem;font-weight:600;overflow-wrap:anywhere}
+.vchip .vhost{font-size:.7rem;color:var(--muted)}
+.vchip:hover,.vchip:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+@media (prefers-color-scheme:dark){.vchip .vplay svg{fill:var(--card)}}
+</style>
+<style>
+/* periodico: newspaper look */
+:root{--paper:#f2ebda;--nav-bg:rgba(242,235,218,.94);--np-rule:#c9bda4;--np-name:"Old English Text MT","Goudy Text MT",Didot,"Bodoni 72","Bodoni MT","Big Caslon",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--paper:#131211;--nav-bg:rgba(19,18,17,.94);--np-rule:#3b3732}}
+.masthead{padding:20px 0 0}
+.masthead .wrap{display:flex;flex-direction:column}
+.masthead .kicker{order:0;font:900 clamp(2.1rem,8.6vw,4.4rem)/1.05 var(--np-name);letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:0 0 12px}
+.masthead h1{order:1;font-size:1.05rem;line-height:1.3;font-weight:700;border-top:1px solid var(--ink);padding:8px 0 0}
+.masthead .dek+.meta{order:2;margin:4px 0 0;padding:0 0 8px;border-bottom:3px double var(--ink)}
+.masthead .dek{order:3;margin-top:10px;font-size:1rem}
+.masthead .meta+.meta{order:4;margin-top:4px}
+.rule-double{display:none}
+.toc{border-bottom:1px solid var(--np-rule)}
+.toc a,.pill,.today,.smap,.story,.section,.vchip{border-radius:3px}
+.toc a{background:none}
+main{padding-top:16px}
+.section{background:none;border:0;box-shadow:none;padding:0;margin:0 0 30px}
+.section-head{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin-bottom:14px}
+.section-head h2{text-transform:uppercase;letter-spacing:.06em;font-size:1.35rem}
+.section-head h2::before{display:none}
+.story{display:block;background:none;border:0;border-bottom:1px solid var(--np-rule);padding:0 0 14px}
+.story:last-child{border-bottom:0}
+.story.lead{background:none}
+.story:target{box-shadow:none;outline:2px solid var(--accent);outline-offset:4px}
+.story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+.story h3{font-weight:800;letter-spacing:-.005em}
+.story.lead h3{font-size:clamp(1.35rem,3.4vw,2.1rem);line-height:1.15}
+main>.section:first-child .lead h3+p:not([class])::first-letter,main>.section:first-child .lead .summary-label+p::first-letter{float:left;font-size:3.3em;line-height:.8;margin:.07em .07em 0 0;font-weight:700;color:var(--ink)}
+footer{border-top:3px double var(--ink)}
+@media (min-width:860px){
+.stories{display:block;columns:2;column-gap:34px;column-rule:1px solid var(--np-rule)}
+.story{break-inside:avoid;margin:0 0 14px}
+.story.lead,.story.span{column-span:all;border-bottom:1px solid var(--ink);padding-bottom:18px;margin-bottom:16px}
+.story.lead p:not([class]){columns:2 19em;column-gap:34px;column-rule:1px solid var(--np-rule)}
+}
+@media (min-width:1200px){.wrap{max-width:1240px}.stories{columns:3}.stories:not(:has(>:nth-child(3))){columns:2}}
+</style>
+</head>
+<body id="top">
+<header class="masthead">
+<div class="wrap">
+<p class="kicker">Noticias del pasado</p>
+<h1>Viernes 4 de diciembre de 2026</h1>
+<p class="dek">Lo que importaba hace 1 mes, 1 año, 5 y 10 años, y cómo se conecta con hoy.</p>
+<p class="meta"><span>12 noticias</span><span>4 épocas</span><span>0 fuentes enlazadas</span></p>
+<p class="meta"><span><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px">← Volver al inicio</a></span></p>
+</div>
+</header>
+<hr class="rule-double">
+<nav class="toc" id="indice" aria-label="Índice de secciones">
+<div class="wrap"><span class="label">Índice</span><a href="#hace-1-mes">Hace 1 mes<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-1-ano">Hace 1 año<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-5-anos">Hace 5 años<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-10-anos">Hace 10 años<span class="count" aria-label="3 noticias">3</span></a></div>
+</nav>
+<main class="wrap">
+<section class="section" id="hace-1-mes" data-section="Hace 1 mes" aria-labelledby="h-hace-1-mes">
+<header class="section-head">
+<h2 id="h-hace-1-mes">Hace 1 mes<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-mes-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>A Russian &quot;double-tap&quot; bombing kills 72 at an aid point in Komyshuvakha</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>2 November 2026</strong>, Russian aircraft bombed a former school in Komyshuvakha, a village near the front line in Ukraine&#x27;s Zaporizhzhia region. Residents used the school every week to collect humanitarian aid. A local Telegram group had announced a handout between 10:00 and 12:00. According to Ukrainian authorities, a first strike at 09:45 hit buildings above ground and killed one woman. About an hour later, police radios warned of a second attack and people were told to run to the school&#x27;s underground shelter. President Volodymyr Zelenskyy said a &quot;double-tap&quot; strike of nine more bombs then hit the shelter itself. BBC Verify analysed police bodycam footage that shows people waiting in silence in the shelter before a large explosion and the picture going dark. Two weapons experts told the BBC that the crater and bomb fragments were consistent with a FAB-3000, a 3,000kg glide bomb that can destroy underground structures. The death toll rose for two weeks as rescuers dug through the rubble. Ukrainian officials said Russian forces hit the village 11 more times during the search and injured rescuers and police.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.co.uk/news/articles/c30rk8x5g80qo" target="_blank" rel="noopener noreferrer">BBC Verify: Ukraine accuses Russia of targeting rescue operation after &quot;double-tap&quot; strike kills 72</a>, <a class="inline-link" href="https://www.aljazeera.com/news/2026/11/6/ukraine-raises-zaporizhia-aid-strike-death-toll-to-at-least-50" target="_blank" rel="noopener noreferrer">Al Jazeera: Ukraine raises Zaporizhia aid strike death toll</a>, <a class="inline-link" href="https://www.pravda.com.ua/eng/news/2026/11/16/8063170/" target="_blank" rel="noopener noreferrer">Ukrainska Pravda: search ends with 72 dead</a>, <a class="inline-link" href="https://www.kyivpost.com/post/91731" target="_blank" rel="noopener noreferrer">Kyiv Post: war-crimes probe into the Russian pilots</a>, <a class="inline-link" href="https://www.arabnews.com/world/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-3015152" target="_blank" rel="noopener noreferrer">Arab News/Reuters: Rubio says Russia not serious about a peace deal</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The search ended on 16 November with <strong>72 people confirmed dead</strong>, including rescuers, police officers, school staff, municipal workers and medics. Four people were still missing. The Kyiv Post says it was the second-deadliest air attack on civilians of the war, after the 2022 bombing of the Mariupol theatre. Russia&#x27;s defence ministry said on the day only that it had hit infrastructure used by the Ukrainian military. It did not answer the BBC&#x27;s questions about this attack, and it says it never targets civilians. Ukraine&#x27;s military intelligence has named seven Russian officers it says planned or flew the mission. On 1 December the Kyiv Post reported that prosecutors are building war-crimes cases, but none of the airmen is a formal suspect yet. The attack came a week before U.S.-brokered talks in Abu Dhabi on 10–11 November, which produced a prisoner-swap deal but no breakthrough on territory. According to Reuters, Secretary of State Marco Rubio told NATO allies on 2 December that Moscow has not been serious about a settlement.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=2D4lKf4Tpy8" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Al Jazeera English: Russian air strikes kill at least 26 in Zaporizhzhia region (first-day report, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=XDUznGoifi0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">No Comment TV: police footage captures the strike on the Komyshuvakha shelter (original footage, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Russia&#x27;s veto ends the UN&#x27;s 35-year mission in Western Sahara</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>30 October 2026</strong>, the UN Security Council failed to renew MINURSO, the peacekeeping mission that had monitored the ceasefire in Western Sahara since 1991. Morocco controls most of the territory, and the Algerian-backed Polisario Front claims it. A U.S. draft would have extended the mission for a year and reaffirmed Morocco&#x27;s autonomy plan as the basis for talks. It also dropped the mission&#x27;s long-standing mandate to organise a referendum on independence. The vote was 11 in favour, with China, Pakistan and Somalia abstaining, but Russia vetoed it. Russia said the text betrayed the Sahrawis in the Tindouf refugee camps and called its vote &quot;a life-saving veto&quot;. A rival Russian draft, a plain one-year rollover, got only three votes. The U.S. delegate complained that the veto had been used to &quot;preserve the letter R&quot; in the mission&#x27;s name. The mandate expired at midnight on <strong>31 October</strong>. For the first time since 1991, no UN force was monitoring the ceasefire line.</p>
+<p>Sources: <a class="inline-link" href="https://press.un.org/en/2026/sc16498.doc.htm" target="_blank" rel="noopener noreferrer">UN press: Security Council fails to extend MINURSO (30 Oct)</a>, <a class="inline-link" href="https://peacekeeping.un.org/en/news/western-sahara-un-stands-ready-to-keep-supporting-peace-efforts-as-minurso" target="_blank" rel="noopener noreferrer">UN Peacekeeping: the UN &quot;stands ready&quot; as MINURSO ends</a>, <a class="inline-link" href="https://press.un.org/en/2026/ga12807.doc.htm" target="_blank" rel="noopener noreferrer">UN press: General Assembly scrutinises the veto (10 Nov)</a>, <a class="inline-link" href="https://media.un.org/unifeed/en/asset/d369/d3697570" target="_blank" rel="noopener noreferrer">UNifeed: observers leave east of the berm (2 Dec)</a>, <a class="inline-link" href="https://en.le360.ma/politics/minurso-withdrawal-ivanko-sets-january-31-deadline-and-outlines-the-stages-of-departure_VX45USGV3BCTVDL5AWCN6SLVKU/" target="_blank" rel="noopener noreferrer">Le360: Ivanko sets a 31 January deadline</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>MINURSO is being liquidated. On 1 December the last 30 military observers left the five team sites east of the berm, the sand wall that separates Moroccan-held land from the Polisario-held strip. That ended the UN&#x27;s presence on that side. Staff at four sites west of the berm are due to leave in the coming weeks. The official overseeing the closure, Alexander Ivanko, has set <strong>31 January 2027</strong> as the deadline. On 10 November the General Assembly held a debate on the veto. There, the EU warned that losing the only dedicated ceasefire monitor raises the risk of miscalculation. The UN says it will keep pursuing a political deal through its envoy, Staffan de Mistura. The referendum promised in 1991 has never taken place.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=AkPOWOgwW2s" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Al Jazeera English: What&#x27;s the future of the Western Sahara conflict? (Inside Story debate, 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=oymSFCtEmHw" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Dawn News English: UN winds down Western Sahara mission after mandate ends (report, 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>A gunman kills six in Kraków&#x27;s Main Market Square</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On the afternoon of <strong>7 November 2026</strong>, a 24-year-old man drove into Kraków&#x27;s Main Market Square, one of Europe&#x27;s largest medieval squares and a major tourist spot, and opened fire on people at random from his car. Police shot him within about three minutes. Two officers were wounded in the gunfight. Six people were killed: four Poles, a British man and an Austrian woman. Fifteen were injured, six of them foreigners. Prosecutors say he fired more than 100 shots. Later that day, police found his father, mother and 21-year-old sister shot dead at the family flat in Ostrowiec Świętokrzyski, about 200km away. Prime Minister Donald Tusk said Poland had never seen &quot;such drastic cases of terrorism&quot;. Prosecutors named the attacker as Michał Oksiński. He died in hospital on 9 November before he could be charged. In his car and on his body, police found two AR-15 rifles, two pistols and hundreds of rounds of ammunition.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/articles/cmd7q15drwgeo" target="_blank" rel="noopener noreferrer">BBC: What we know after the Kraków gun attack</a>, <a class="inline-link" href="https://www.gov.pl/web/prokuratura-krajowa/sledztwo-w-sprawie-zamachu-w-krakowie-i-zabojstw-w-ostrowcu-swietokrzyskim" target="_blank" rel="noopener noreferrer">Polish National Prosecutor&#x27;s Office: the investigation (Polish)</a>, <a class="inline-link" href="https://www.polskieradio.pl/395/7789/artykul/3755382,krakow-gunmans-body-collected-by-family-after-forensic-tests-polish-prosecutors-say" target="_blank" rel="noopener noreferrer">Polskie Radio: over 100 shots fired; family collects the body</a>, <a class="inline-link" href="https://www.rp.pl/przestepczosc/art45511261-zamachowiec-z-krakowa-pozytywnie-przeszedl-badania-psychologiczne-prokuratura-chce-wiedziec-jak" target="_blank" rel="noopener noreferrer">Rzeczpospolita: prosecutors to question the gunman&#x27;s doctors and psychologist (Polish)</a>, <a class="inline-link" href="https://aipkrakow.pl/zurek-symbole-i-czesciowe-odkodowanie-telefonu-moga-wskazywac-na-ideologiczne-tlo-zamachu-w-krakowie/" target="_blank" rel="noopener noreferrer">AIP Kraków: Żurek on a possible ideological motive (Polish, 4 Dec)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Prosecutors are treating the attack as terrorism, but they have not established a motive. Officials first said he had far-right views. On 3 December, Justice Minister Waldemar Żurek said symbols found in his work locker and a Gadsden flag in his room may point to an ideological motive. He added that an extremism expert&#x27;s opinion is still pending, that investigators are also examining mental-health explanations, and that the inquiry could take months. Oksiński&#x27;s phone has been partly unlocked. A second line of inquiry is how he got his guns legally. He received a sport-shooting permit in January 2026 that allowed up to 10 firearms, bought his first gun in March and had passed the required psychological and medical checks. Prosecutors plan to question the psychologist and doctors who cleared him, and police internal affairs are reviewing the permit. Concrete barriers now surround the square.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=NQ1_oUFD5Io" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">BBC News: Kraków shooting leaves six dead, including British citizen (report, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=3xgfejJ9X70" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">DW News: Deadly shooting in Kraków tourist spot (report, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=Rh2sNkMk8WA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">BBC News: Doctor who treated the victims and the suspect speaks (testimony, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-1-ano" data-section="Hace 1 año" aria-labelledby="h-hace-1-ano">
+<header class="section-head">
+<h2 id="h-hace-1-ano">Hace 1 año<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-ano-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Netflix wins Warner Bros., then loses it to Paramount</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>5 December 2025</strong>, Warner Bros. Discovery declared Netflix the winner of its auction. Netflix agreed to buy the Warner Bros. film and TV studios, HBO and HBO Max for $27.75 a share. That gave the deal an equity value of $72 billion and an enterprise value of $82.7 billion. The deal depended on first spinning off WBD&#x27;s cable networks, including CNN, into a separate company, Discovery Global. It would have put the world&#x27;s biggest streamer in charge of Harry Potter, DC and a century-old studio. On 8 December, David Ellison&#x27;s Paramount Skydance, which had lost the auction, made a hostile bid directly to shareholders: $30 a share in cash for the whole company, valued at $108.4 billion. President Trump said Netflix&#x27;s deal &quot;could be a problem&quot; because of its market share and that he would be involved in the decision. Paramount&#x27;s backers included the Ellison family and, according to its SEC filings, Trump&#x27;s son-in-law Jared Kushner.</p>
+<p>Sources: <a class="inline-link" href="https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2025/NETFLIX-TO-ACQUIRE-WARNER-BROS--FOLLOWING-THE-SEPARATION-OF-DISCOVERY-GLOBAL-FOR-A-TOTAL-ENTERPRISE-VALUE-OF-82-7-BILLION-Equity-Value-of-72-0-Billion/default.aspx" target="_blank" rel="noopener noreferrer">Netflix: deal announcement (Dec 2025)</a>, <a class="inline-link" href="https://www.bbc.com/news/articles/cj69xzpzrdyo" target="_blank" rel="noopener noreferrer">BBC: Paramount launches rival bid (Dec 2025)</a>, <a class="inline-link" href="https://deadline.com/2026/02/netflix-big-breakup-fee-paramount-wbd-deal-1236738178/" target="_blank" rel="noopener noreferrer">Deadline: Netflix walks with a $2.8bn breakup fee (Feb 2026)</a>, <a class="inline-link" href="https://ir.skydance.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating" target="_blank" rel="noopener noreferrer">Skydance: acquisition completed (Oct 2026)</a>, <a class="inline-link" href="https://www.latimes.com/entertainment-arts/business/story/2026-12-03/skydance-prepares-for-massive-layoffs-after-warner-bros-merger" target="_blank" rel="noopener noreferrer">Los Angeles Times: Skydance prepares for massive layoffs (3 Dec 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Paramount won. After several higher bids, WBD accepted Paramount&#x27;s offer of $31 a share in cash on 26 February 2026. Netflix declined to match it and walked away with a <strong>$2.8 billion breakup fee</strong> paid by Paramount. The deal closed on 6 October 2026, after a California settlement that commits the company to at least 30 films a year for five years. The combined company is called <strong>Skydance</strong>, and it owns CBS, CNN, HBO, Paramount+, HBO Max and both studios. Now come the costs. The Los Angeles Times reported on 3 December that Skydance carries nearly $87 billion of debt and that its shares have fallen more than 30% since closing. It is preparing large layoffs early next year to reach more than $6 billion in promised savings. Veterans at CNN and CBS News have already taken buyouts. A Los Angeles County report estimates at least 4,500 jobs could go. Skydance disputes a figure of up to 8,000 that was reportedly shared with investors.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=_DiU-2POREY" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CNBC: Netflix co-CEO on the Warner Bros. deal (interview, Dec 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=eGyKD4uaEtI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">New York Times: Netflix vs. Paramount: inside the battle over Warner Bros. (in-depth podcast, Dec 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=ypZBDlVdIo8" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CNN: Netflix drops out of the WBD bidding war (report, Feb 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Netanyahu asks for a pardon without admitting guilt</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>30 November 2025</strong>, Prime Minister Benjamin Netanyahu&#x27;s lawyer submitted a 111-page request to President Isaac Herzog for a pardon. It sought to end Netanyahu&#x27;s corruption trial, under way since 2020, on charges of bribery, fraud and breach of trust. It came weeks after Donald Trump wrote to Herzog urging a pardon. In a televised statement, Netanyahu said his personal interest was to fight on until &quot;full acquittal&quot;, but that the trial was &quot;tearing us apart&quot; and the national interest required ending it. He did not admit guilt and did not offer to leave politics. Israeli presidents have almost never pardoned anyone before a conviction. The only notable exception was a 1986 Shin Bet case, in which the officials admitted wrongdoing and the agency&#x27;s head resigned. Opposition leader Yair Lapid said there could be no pardon without an admission of guilt, remorse and withdrawal from public life.</p>
+<p>Sources: <a class="inline-link" href="https://www.theguardian.com/world/2025/nov/30/benjamin-netanyahu-asks-israel-president-isaac-herzog-for-pardon-corruption-case" target="_blank" rel="noopener noreferrer">The Guardian: Netanyahu asks Herzog for a pardon (Nov 2025)</a>, <a class="inline-link" href="https://www.israelnationalnews.com/news/427548" target="_blank" rel="noopener noreferrer">Israel National News: Herzog freezes the review (May 2026)</a>, <a class="inline-link" href="https://www.i24news.tv/en/news/israel/politics/artc-judges-in-netanyahu-trial-to-ag-we-recommend-dropping-case-4000-re-examining-case-2000" target="_blank" rel="noopener noreferrer">i24NEWS: judges urge the attorney general to drop the bribery charge (25 Nov 2026)</a>, <a class="inline-link" href="https://allisraelnews.com/court-accepts-pause-of-netanyahu-corruption-trial-as-prosecution-defense-accept-herzogs-invitation-to-talks-aimed-at-ending-proceedings" target="_blank" rel="noopener noreferrer">All Israel News: both sides accept Herzog&#x27;s mediation (29 Nov 2026)</a>, <a class="inline-link" href="https://www.axios.com/2026/12/03/eisenkot-new-government-netanyahu-bennett" target="_blank" rel="noopener noreferrer">Axios: Eisenkot nears a government (3 Dec 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>There has been no pardon. In May 2026, Herzog froze his review after Netanyahu&#x27;s team did not respond to an offer to negotiate a compromise. Then the trial turned. On <strong>25 November 2026</strong>, the presiding judge, Rivka Friedman-Feldman, told Attorney General Gali Baharav-Miara that the chances of conviction on the bribery charge (Case 4000) were &quot;low&quot; and that it should be reconsidered. She also raised &quot;a real question mark&quot; over Case 2000 and suggested working toward a resolution of the gifts case (Case 1000). The court has paused the trial for a week. Herzog renewed his invitation to mediate, and on 29 November both the prosecution and the defence agreed to talks at the President&#x27;s Residence. Meanwhile, Netanyahu may be about to lose power. After he lost his majority in October&#x27;s election, Gadi Eisenkot is close to forming a government. Axios reported on 3 December that he faces a deadline this Sunday.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=c8xCmy39Z6w" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">FRANCE 24 English: Mekelberg on how the pardon request threatens judicial independence (analysis, Dec 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=Iaa1aNiyRoE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">FRANCE 24 English: judges question the corruption charges (report, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=owVuUWZFvwI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">i24NEWS English: judges suggest dropping the bribery charges (report, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Australia bars under-16s from social media</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>10 December 2025</strong>, Australia became the first country to require social media platforms to keep under-16s off their services. Ten platforms were covered: Facebook, Instagram, Threads, TikTok, Snapchat, X, YouTube, Reddit, Kick and Twitch. They had to take &quot;reasonable steps&quot; to remove existing teen accounts and block new ones, or face fines of up to A$49.5 million. Children and parents face no penalties. Platforms such as WhatsApp, Discord, Roblox and Google Classroom were excluded. Teenagers immediately posted about getting around the ban, and eSafety Commissioner Julie Inman Grant acknowledged &quot;teething issues&quot; as companies rolled out age-checking technology. The government later said platforms deactivated more than 4.7 million accounts in the first two days.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/articles/cgl6gkd7pz6o" target="_blank" rel="noopener noreferrer">BBC: Kids barred from apps as the world-first policy kicks in (Dec 2025)</a>, <a class="inline-link" href="https://www.abc.net.au/news/2026-03-31/five-social-media-platforms-under-investigation-under-16s-ban/106513690" target="_blank" rel="noopener noreferrer">ABC News: five platforms investigated over compliance (Mar 2026)</a>, <a class="inline-link" href="https://www.reuters.com/3fec1b0a85a0/legal/litigation/reddit-blasts-australias-inept-social-media-ban-court-challenge-begins-2026-11-03/" target="_blank" rel="noopener noreferrer">Reuters: Reddit attacks the &quot;inept&quot; ban as the High Court challenge opens (Nov 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>A year later, the law is in force but full of holes. An eSafety survey of parents in January found that about a third of children still had accounts, down from half before the ban. Since then, several studies, including the regulator&#x27;s own, have found that most under-16s still use social media. In March, eSafety opened investigations into Facebook, Instagram, Snapchat, TikTok and YouTube for possible non-compliance. Communications Minister Anika Wells accused big tech of &quot;taking the piss&quot;. The government has since doubled the maximum fine to A$99 million and says it is preparing an enforcement lawsuit. The law faces its first constitutional test. On 3–4 November, the High Court heard challenges from Reddit and the Digital Freedom Project, which argue that the ban burdens the implied freedom of political communication. The court has not ruled yet, and its decision cannot be appealed. Other countries are following Australia, including Malaysia, which has started blocking under-16s.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=MkDAXsF4oXA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">BBC News: Australia&#x27;s ban has left big tech scrambling (report, Dec 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=p-vNwonY9Rg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CBS 60 Minutes: How the ban is working, and being worked around (investigation, 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=_sRTXcsO-VU" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">ABC News (Australia): Teen social media ban faces first major legal challenge (report, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-5-anos" data-section="Hace 5 años" aria-labelledby="h-hace-5-anos">
+<header class="section-head">
+<h2 id="h-hace-5-anos">Hace 5 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-5-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Aung San Suu Kyi gets her first prison sentence under the junta</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>6 December 2021</strong>, ten months after Myanmar&#x27;s military overthrew her elected government, a special court in Naypyidaw convicted Aung San Suu Kyi of inciting unrest and breaching COVID-19 rules. She was sentenced to four years. Ousted President Win Myint received the same sentence. The trial was closed to journalists and observers, and her lawyers were barred from speaking about it. Within hours, junta chief Min Aung Hlaing announced a &quot;partial pardon&quot; that cut both sentences to two years, to be served &quot;in the current location&quot;. It was the first of many verdicts. Human Rights Watch said she faced ten more politically motivated charges, from possessing unlicensed walkie-talkies to election fraud, carrying a possible total of more than 100 years. By then the security forces had killed over 1,200 people since the coup.</p>
+<p>Sources: <a class="inline-link" href="https://www.hrw.org/news/2021/12/06/myanmar-aung-san-suu-kyi-sentenced" target="_blank" rel="noopener noreferrer">Human Rights Watch: Aung San Suu Kyi sentenced (Dec 2021)</a>, <a class="inline-link" href="https://www.bbc.com/news/articles/cz72j8eex4eo" target="_blank" rel="noopener noreferrer">BBC: Suu Kyi moved to house arrest, military says (May 2026)</a>, <a class="inline-link" href="https://www.euronews.com/2026/11/27/son-of-myanmars-suu-kyi-relieved-by-first-call-in-five-years-questions-militarys-motives" target="_blank" rel="noopener noreferrer">Euronews: her son&#x27;s first call in five years (Nov 2026)</a>, <a class="inline-link" href="https://news.un.org/en/story/2026/11/1168836" target="_blank" rel="noopener noreferrer">UN News: World Court finds Myanmar guilty of genocide (Nov 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The cases added up to a 33-year sentence, which has been cut several times. On 30 April 2026, Min Aung Hlaing announced that she would serve the rest of it at a &quot;designated residence&quot;. He was elected president that month by a military-dominated parliament after elections that critics called a sham. Her son Kim Aris said he had heard nothing from her for years. In late November he spoke to her by phone for the first time in five years, on a monitored call arranged through Myanmar&#x27;s embassy in London. He said she sounded well, but she is now 81 and is being held at an undisclosed location without media access, which he says is not real house arrest. On 19 November the International Court of Justice ruled that Myanmar committed genocide against the Rohingya in 2017. Suu Kyi defended Myanmar in that case at The Hague in 2019. The civil war set off by the coup continues.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=2-eNwpqeoCg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">BBC News: Aung San Suu Kyi sentenced to four years in jail (report, Dec 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=J5LMlIG9_Ys" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Reuters: Suu Kyi sentence reduced to two years (report, Dec 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=2PPuQT6hDUo" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CNN: His mother fought for Myanmar&#x27;s freedom, now he&#x27;s fighting for hers (Kim Aris interview, 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Sweden&#x27;s first female prime minister resigns after less than 12 hours</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>24 November 2021</strong>, parliament made Social Democrat Magdalena Andersson Sweden&#x27;s first female prime minister. Within hours, her government had collapsed. To win the Left Party&#x27;s votes, she had promised higher pensions. That led the Centre Party to withdraw support for her budget, and parliament instead passed an opposition budget drawn up with the far-right Sweden Democrats. Her coalition partner, the Greens, said they could not live with a budget &quot;drafted for the first time with the far right&quot; and quit. Andersson resigned, saying she would not lead a government &quot;whose legitimacy will be questioned&quot;. Five days later, on <strong>29 November</strong>, she was voted back in at the head of a single-party minority government. In Sweden a prime minister is approved unless a majority votes against, and only 173 MPs did.</p>
+<p>Sources: <a class="inline-link" href="https://www.theguardian.com/world/2021/nov/24/swedens-first-female-prime-minister-resigns-after-less-than-12-hours" target="_blank" rel="noopener noreferrer">The Guardian: Sweden&#x27;s first female PM resigns after less than 12 hours (Nov 2021)</a>, <a class="inline-link" href="https://www.aljazeera.com/news/2021/11/29/swedens-first-female-pm-elected-for-a-second-time-in-a-week" target="_blank" rel="noopener noreferrer">Al Jazeera: Andersson elected for a second time in a week (Nov 2021)</a>, <a class="inline-link" href="https://www.theguardian.com/world/2026/sep/17/sweden-elections-prime-minister-resigns" target="_blank" rel="noopener noreferrer">The Guardian: Kristersson resigns after the left wins a slim majority (Sep 2026)</a>, <a class="inline-link" href="https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support" target="_blank" rel="noopener noreferrer">The Guardian: Kristersson re-elected despite losing the election (30 Nov 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Andersson lost the September 2022 election to the Moderates&#x27; Ulf Kristersson, who governed with the support of the Sweden Democrats. In the election of September 2026, her left-leaning bloc won <strong>176 of 349 seats</strong>, and Kristersson resigned. But history repeated itself. Andersson could not reconcile the Left Party, which demanded ministerial posts, with the Centre Party, which refused to sit in a government with it. Two prime-ministerial votes failed. On <strong>30 November 2026</strong>, the Centre Party switched sides and Kristersson was re-elected to lead a four-party right-leaning minority government. It is likely to depend on the Sweden Democrats&#x27; votes. Andersson, still Social Democrat leader, called it &quot;a government that the people do not want&quot; and says she will stay on.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=My_vA72lXf4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">euronews: Andersson resigns hours after being voted in (report, Nov 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=Vl8bxVcUH34" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Guardian News: Sweden&#x27;s first female PM resigns less than 12 hours into the job (footage, Nov 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=UGs-G_7ZVw4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">euronews: Swedish lawmakers elect Kristersson to a second term (report, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Riots burn Honiara&#x27;s Chinatown in the Solomon Islands</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>24 November 2021</strong>, protesters, mostly from the island of Malaita, tried to storm parliament in Honiara, the capital of the Solomon Islands, and force out Prime Minister Manasseh Sogavare. Three days of rioting followed. Much of Chinatown was burned and looted, and three burned bodies were later found in a destroyed building. At Sogavare&#x27;s request, Australia flew in police and troops, and Papua New Guinea sent forces too. The anger had several causes. One was Sogavare&#x27;s 2019 decision to switch diplomatic recognition from Taiwan to China. Others were older grievances: Malaita&#x27;s sense of neglect, corruption, and a young population without jobs. On 6 December, opposition leader <strong>Matthew Wale</strong> filed a no-confidence motion and accused Sogavare of being &quot;in the service of a foreign power&quot;. It failed by 32 votes to 15.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/world-asia-59412000" target="_blank" rel="noopener noreferrer">BBC: Australia sends peacekeeping troops amid riots (Nov 2021)</a>, <a class="inline-link" href="https://www.bbc.com/news/world-asia-59501054" target="_blank" rel="noopener noreferrer">BBC: Sogavare survives no-confidence vote after unrest (Dec 2021)</a>, <a class="inline-link" href="https://www.abc.net.au/news/2026-11-24/china-solomon-islands-security-pact-australia/107421976" target="_blank" rel="noopener noreferrer">ABC News: Solomon Islands scraps China security pact (24 Nov 2026)</a>, <a class="inline-link" href="https://www.abc.net.au/news/2026-11-25/australia-signs-pact-with-solomon-islands-in-blow-to-china/107424550" target="_blank" rel="noopener noreferrer">ABC News: Australia signs &quot;historic&quot; pact with Solomon Islands (25 Nov 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Beijing&#x27;s response turned the riots into a regional crisis. China sent police advisers. In April 2022, the Solomon Islands signed a security pact with China that alarmed Australia and the U.S. Five years after the riots, the man who filed the no-confidence motion is in charge. Wale became prime minister in May 2026. In November he told Beijing that he will <strong>not renew the China pact</strong> when it expires in April 2027. On <strong>25 November 2026</strong> he signed a sweeping treaty with Australia in Canberra. It rules out foreign military bases and comes with major Australian funding. One analyst called it a &quot;massive win&quot; for Australia. China said its ties with the Solomons are not aimed at &quot;any third party&quot;. Sogavare, now opposition leader, warned that the country must consider &quot;what it stands to lose&quot;.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=RpH9qMkmkqE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">DW News: Rioting over China leaves Honiara in ruins (report, Nov 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=_7fRpwoy4qM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">ABC News (Australia): Australia sends troops and police to the riot-hit Solomon Islands (The World, Nov 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=gwGGX3h0wvI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">ABC News (Australia): &quot;Massive win&quot; for Australia as Solomon Islands cancels China pact (The World, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-10-anos" data-section="Hace 10 años" aria-labelledby="h-hace-10-anos">
+<header class="section-head">
+<h2 id="h-hace-10-anos">Hace 10 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-10-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Hollande becomes the first French president not to seek a second term</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>1 December 2016</strong>, in a live televised address, François Hollande announced that he would not run for re-election. No sitting president of the Fifth Republic had ever done that. Only Georges Pompidou had failed to seek a second term, and that was because he died. Hollande&#x27;s approval ratings were very low. His term had been marked by stubborn unemployment, the terror attacks of 2015 and 2016, a revolt on the left of his own Socialist Party and a damaging book of his private remarks, <em>A President Shouldn&#x27;t Say That</em>. Polls suggested he could be knocked out in the first round, or even in his own party&#x27;s primary. He warned of the threat from Marine Le Pen&#x27;s National Front. His former economy minister, Emmanuel Macron, already running as an independent, called it a &quot;courageous decision&quot;.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/world-europe-38173350" target="_blank" rel="noopener noreferrer">BBC: Hollande decides not to run again (Dec 2016)</a>, <a class="inline-link" href="https://www.elysee.fr/francois-hollande/2016/12/01/declaration-de-m-francois-hollande-president-de-la-republique-sur-le-bilan-de-son-quinquennat-et-sur-sa-non-candidature-a-lelection-presidentielle-de-2017-a-paris-le-1er-decembre-2016" target="_blank" rel="noopener noreferrer">Élysée: text of Hollande&#x27;s 1 December 2016 statement (French)</a>, <a class="inline-link" href="https://www.20minutes.fr/politique/4264325-20261120-presidentielle-hollande-laisse-glucksmann-jusqu-fevrier-convaincre-repousse-decision-etre-candidat" target="_blank" rel="noopener noreferrer">20 Minutes/AFP: Hollande gives Glucksmann until February (French, Nov 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Macron won in 2017 and again in 2022. Hollande is now a member of parliament for Corrèze. Now, at 72, he is openly considering a run in 2027. On 20 November 2026 he told LCI he would decide in late January or early February. He is giving Raphaël Glucksmann, who won the left&#x27;s primary in October, time to show he can win. A recent Ifop poll put Glucksmann at about 11%, behind Jean-Luc Mélenchon (17–19.5%) and far behind Marine Le Pen (32–36%). Hollande says a Le Pen victory is now &quot;possible&quot; and calls 2027 &quot;the most important election of my life&quot;. He also says that Macron&#x27;s &quot;dissidence&quot; helped push him out in 2016.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=ihb49zvscIA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Public Sénat: Hollande&#x27;s full announcement, &quot;I have decided not to be a candidate&quot; (original footage, French, Dec 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=68foYYXCY1I" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">AFP: France&#x27;s Hollande bows out of re-election (report, Dec 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=eItvsx7cbxQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">franceinfo: Présidentielle 2027: what game is Hollande playing? (explainer, French, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>OPEC agrees its first output cut since 2008, and OPEC+ is born</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>30 November 2016</strong>, OPEC ministers meeting in Vienna agreed to cut production by 1.2 million barrels a day from 1 January, to 32.5 million. It was the cartel&#x27;s first cut in eight years. Saudi Arabia took the largest share, almost 500,000 barrels a day, followed by Iraq, the UAE, Kuwait and Venezuela, while Iran was allowed to keep raising output. The deal amounted to a Saudi admission that its two-year strategy had failed. Riyadh had kept pumping to drive higher-cost U.S. shale producers out of business, but the price crash, from $115 a barrel in 2014 to below $30 at one point, had become too expensive. Brent jumped about 8%, to just over $50. On <strong>10 December</strong>, Russia and ten other non-OPEC producers agreed to cut a further 558,000 barrels a day in a &quot;Declaration of Cooperation&quot;. That alliance became known as OPEC+.</p>
+<p>Sources: <a class="inline-link" href="https://www.theguardian.com/business/2016/nov/30/oil-price-opec-cut-in-output-saudi-arabia-deal-market" target="_blank" rel="noopener noreferrer">The Guardian: Oil price surges as OPEC agrees first cut since 2008 (Nov 2016)</a>, <a class="inline-link" href="https://www.opec.org/pr-detail/457-10-dec-2016.html" target="_blank" rel="noopener noreferrer">OPEC: press release on the OPEC/non-OPEC meeting (10 Dec 2016)</a>, <a class="inline-link" href="https://www.reuters.com/5f374b32b07b/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/" target="_blank" rel="noopener noreferrer">Reuters: OPEC+ fails to make progress on 2027 decisions as rifts emerge (Nov 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>OPEC+ has managed world oil supply for a decade, but in 2026 it is splintering. The UAE left in May. Iraq has threatened to leave unless its quota rises, and it blocked a review of members&#x27; production capacity at the group&#x27;s 29 November meeting. As a result, OPEC+ kept its targets unchanged and postponed decisions on 2027 quotas until as late as June 2027. The Iran war, which began in late February, sent prices above $100 a barrel. Russia&#x27;s Alexander Novak says about 4 million barrels a day of Gulf oil is still not reaching the market because of disruption in the Strait of Hormuz. Prices have since eased on expectations of a surplus in 2027. Reuters reports that the United States, a rival producer whose shale industry was the target of the 2014–16 price war, is exploiting the divisions in the group.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=6KsEdCoTUhA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Al Jazeera English: Inside Story: Will OPEC&#x27;s deal to cut production work? (debate, Nov 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=n8Q4tQK9aTk" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Bloomberg: Oil surges after OPEC agrees on production cut (report, Nov 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=QbqYHQUMNzE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CBC News: The National: the OPEC deal and what it means for you (explainer, 2016)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Ghana votes out a sitting president, and he concedes</h3>
+<p class="summary-label">Qué pasó</p>
+<p>In Ghana&#x27;s election on <strong>7 December 2016</strong>, opposition leader Nana Akufo-Addo of the New Patriotic Party beat President John Dramani Mahama by 53.85% to 44.40%. It was his third run for the presidency, after narrow defeats in 2008 and 2012. Mahama became the first sitting president of Ghana&#x27;s Fourth Republic to lose an election. The campaign was dominated by a faltering economy. Akufo-Addo, a 72-year-old human-rights lawyer, promised free secondary education and a factory in every district. When the Electoral Commission announced the result on 9 December, Mahama phoned him to concede. Celebrations broke out in Accra. Ghana&#x27;s peaceful transfer of power strengthened its standing as one of West Africa&#x27;s steadiest democracies.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/world-africa-38270956" target="_blank" rel="noopener noreferrer">BBC: Akufo-Addo declared winner (Dec 2016)</a>, <a class="inline-link" href="https://gna.org.gh/2024/12/2024-general-election-ec-declares-john-mahama-president-elect-with-56-55-percent-of-valid-votes-cast/" target="_blank" rel="noopener noreferrer">Ghana News Agency: EC declares Mahama president-elect with 56.55% (Dec 2024)</a>, <a class="inline-link" href="https://gna.org.gh/2026/11/president-mahama-visits-former-president-akufo-addo/" target="_blank" rel="noopener noreferrer">Ghana News Agency: Mahama visits Akufo-Addo (Nov 2026)</a>, <a class="inline-link" href="https://www.citinewsroom.com/2026/11/nigerias-2027-polls-akufo-addo-to-lead-ecowas-election-observer-mission/" target="_blank" rel="noopener noreferrer">Citi Newsroom: Akufo-Addo to lead the ECOWAS mission to Nigeria (Nov 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Akufo-Addo served two terms, from January 2017 to January 2025. Then the roles reversed. In December 2024, Mahama won back the presidency with 56.55% against Akufo-Addo&#x27;s vice-president, Mahamudu Bawumia, who conceded even before the official result. On 17 November 2026, President Mahama visited Akufo-Addo at his home in Accra to discuss &quot;matters of national and international concern&quot;. The former president has a new regional role: ECOWAS has appointed him to lead its 200-member observer mission for Nigeria&#x27;s presidential and parliamentary elections on 16 January 2027.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=Nd8tgOrMp3c" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">AFP: Nana Akufo-Addo wins Ghana presidential election (report, Dec 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=AFtaySy6YYc" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">JoyNews: Electoral Commission declares Akufo-Addo the winner (original footage, Dec 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=iEsqXpXPJCg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">JoyNews: Bawumia concedes and congratulates Mahama (footage, Dec 2024)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+Fuente: <code>2026-12-04.md</code><br>
+Investigado por Past Minerva&#x27;s owl · Generado el 4 de diciembre de 2026, 09:23 (hora de Bogotá, UTC−5)
+</div>
+</footer>
+<script>
+(function(){
+  // Back-to-top: smooth scroll without leaving #top in the URL.
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a.top');
+    if(!a)return;
+    e.preventDefault();
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+    if(history.replaceState)history.replaceState(null,'',location.pathname+location.search);
+  });
+})();
+</script>
+</body>
+</html>
