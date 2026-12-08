@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)">
+<title>Noticias del pasado — Martes 8 de diciembre de 2026</title>
+<style>
+:root{
+  --paper:#f6f3ec; --card:#ffffff; --ink:#1c1a17; --ink-2:#3b3731; --muted:#6f695f;
+  --rule:#e3ddd1; --rule-strong:#1c1a17; --accent:#a3161b; --accent-soft:#f7e4e1;
+  --pill:#f3efe6; --pill-ink:#36322b; --pill-border:#e1dacb; --nav-bg:rgba(246,243,236,.92);
+  --shadow:0 1px 2px rgba(28,26,23,.05),0 6px 20px rgba(28,26,23,.05);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Georgia","Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#131211; --card:#1c1b19; --ink:#efebe3; --ink-2:#d6d0c5; --muted:#a39c90;
+    --rule:#2f2c28; --rule-strong:#efebe3; --accent:#ff7a6b; --accent-soft:#3a201d;
+    --pill:#262421; --pill-ink:#e6e0d5; --pill-border:#38342f; --nav-bg:rgba(19,18,17,.9);
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:17px;line-height:1.6;text-rendering:optimizeLegibility}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+/* masthead */
+.masthead{padding:34px 0 18px;text-align:center}
+.masthead .kicker{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 10px}
+.masthead h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.08;margin:0;
+  font-weight:700;letter-spacing:-.01em}
+.masthead .dek{max-width:720px;margin:14px auto 0;color:var(--ink-2);font-style:italic;font-size:1.06rem}
+.masthead .meta{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:12px;
+  letter-spacing:.02em}
+.masthead .meta span+span::before{content:"·";margin:0 .55em;color:var(--rule)}
+.rule-double{border:0;border-top:3px double var(--rule-strong);margin:0;opacity:.85}
+/* table of contents */
+.toc{position:sticky;top:0;z-index:10;background:var(--nav-bg);
+  -webkit-backdrop-filter:saturate(1.4) blur(8px);backdrop-filter:saturate(1.4) blur(8px);
+  border-bottom:1px solid var(--rule)}
+.toc .wrap{display:flex;align-items:center;gap:8px;padding-top:10px;padding-bottom:10px;
+  overflow-x:auto;scrollbar-width:none}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc .label{font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--muted);font-weight:700;margin-right:4px;white-space:nowrap}
+.toc a{font-family:var(--sans);font-size:.85rem;text-decoration:none;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+  border:1px solid var(--rule);background:var(--card);color:var(--ink-2);transition:border-color .15s,color .15s}
+.toc a:hover,.toc a:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.toc .count{font-size:.72rem;font-weight:700;min-width:1.5em;text-align:center;padding:1px 6px;
+  border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+@media (min-width:900px){.toc .wrap{flex-wrap:wrap;justify-content:center}}
+/* sections */
+main{padding:26px 0 10px}
+.section{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);
+  padding:22px 22px 24px;margin:0 0 26px;scroll-margin-top:70px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  border-bottom:2px solid var(--rule-strong);padding-bottom:10px;margin-bottom:18px}
+.section-head h2{margin:0;font-size:1.65rem;line-height:1.15;letter-spacing:-.005em;
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.section-head h2::before{content:"";display:inline-block;width:10px;height:10px;
+  background:var(--accent);border-radius:2px;transform:translateY(-2px)}
+.section-head .sub{font-family:var(--sans);font-size:.78rem;color:var(--muted);font-weight:500;letter-spacing:.02em}
+.section-head .top{font-family:var(--sans);font-size:.75rem;color:var(--muted);text-decoration:none;white-space:nowrap}
+.section-head .top:hover{color:var(--accent)}
+.stories{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:860px){
+  .stories{grid-template-columns:1fr 1fr}
+  .story.lead,.story.span{grid-column:1/-1}
+}
+.story{position:relative;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;
+  border:1px solid var(--rule);border-radius:10px;padding:16px 18px 16px 14px;
+  background:var(--card);scroll-margin-top:80px;transition:border-color .15s,box-shadow .15s}
+.story:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.story .num{font-size:2rem;line-height:1;font-weight:700;color:var(--accent);min-width:1.3em;
+  text-align:right;font-variant-numeric:lining-nums tabular-nums;padding-top:2px}
+.story .body{min-width:0}
+.story h3{margin:0 0 6px;font-size:1.16rem;line-height:1.3;font-weight:700}
+.story.lead{background:linear-gradient(180deg,var(--accent-soft),transparent 70%),var(--card)}
+.story.lead .num{font-size:2.8rem}
+.story.lead h3{font-size:1.5rem;line-height:1.22}
+.story p{margin:0 0 8px;color:var(--ink-2)}
+.story.lead p{font-size:1.04rem}
+.story p:last-child{margin-bottom:0}
+.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:0;list-style:none}
+.pill{font-family:var(--sans);font-size:.74rem;font-weight:600;line-height:1.2;text-decoration:none;
+  display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
+  background:var(--pill);color:var(--pill-ink);border:1px solid var(--pill-border);
+  transition:background .15s,color .15s,border-color .15s}
+.pill::after{content:"↗";font-size:.85em;opacity:.55}
+.pill:hover,.pill:focus-visible{background:var(--accent);color:#fff;border-color:var(--accent);outline:none}
+.pill:hover::after{opacity:.9}
+.inline-link{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+a.xref{color:var(--accent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--accent)}
+/* tracked / un-numbered items */
+.items{display:grid;gap:12px}
+.item{border-left:3px solid var(--accent);padding:6px 4px 6px 16px}
+.item h3{margin:0 0 4px;font-size:1.1rem;line-height:1.3}
+.item p{margin:0 0 6px;color:var(--ink-2)}
+.item p:last-child{margin-bottom:0}
+.section .note,.section .para{color:var(--ink-2);margin:0 0 12px}
+.section .note{font-style:italic;color:var(--muted)}
+.section h4.sub-h{font-size:1.05rem;margin:18px 0 10px;font-family:var(--sans);
+  text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.section blockquote{margin:0 0 12px;padding:4px 14px;border-left:3px solid var(--rule);color:var(--ink-2);font-style:italic}
+.section hr{border:0;border-top:1px solid var(--rule);margin:16px 0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.section table{border-collapse:collapse;margin:0 0 12px;font-family:var(--sans);font-size:.85rem;display:block;overflow-x:auto}
+.section th,.section td{border:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}
+.section th{background:var(--pill)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+  background:var(--pill);padding:1px 5px;border-radius:4px}
+/* footer */
+footer{border-top:1px solid var(--rule);margin-top:10px;padding:18px 0 34px;text-align:center;
+  font-family:var(--sans);font-size:.76rem;color:var(--muted);line-height:1.7}
+footer code{font-size:.95em}
+/* small screens */
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 12px}
+  .masthead{padding:24px 0 14px}
+  .section{padding:16px 14px 18px;border-radius:12px;margin-bottom:18px}
+  .section-head h2{font-size:1.4rem}
+  .story{padding:14px 14px 14px 10px;gap:2px 10px}
+  .story .num{font-size:1.6rem}
+  .story.lead .num{font-size:2.1rem}
+  .story.lead h3{font-size:1.28rem}
+}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:10px}
+.foot .sources{margin:0}
+@media print{
+  .toc,.section-head .top{display:none}
+  body{background:#fff;color:#000}
+  .section,.story{box-shadow:none;break-inside:avoid}
+  .pill::after{content:" (" attr(href) ")";opacity:1}
+}/* design-review: review.css applied */
+/* design-review: iPhone readability + tap targets */
+@media (max-width:560px){
+  .story{display:block;padding:14px}
+  .story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+  .story h3{font-size:1.12rem}
+  .story.lead h3{font-size:1.3rem}
+  .story p{font-size:1.02rem;line-height:1.55}
+  .masthead h1{font-size:1.9rem}
+  .masthead .dek{font-size:1rem}
+}
+@media (pointer:coarse){
+  .pill{min-height:44px;padding:10px 14px;font-size:.82rem}
+  .toc a{min-height:44px}
+  .section-head .top{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+  a.xref{padding:6px 0}
+}
+.toc{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+@media (min-width:900px){.toc{-webkit-mask-image:none;mask-image:none}}
+.story{scroll-margin-top:72px}
+
+/* past-news additions */
+.era{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.story .orig-date{display:block;font-family:var(--sans);font-size:.78rem;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
+.story .orig-date time{color:var(--accent)}
+.story h3{overflow-wrap:anywhere}
+.today{margin:12px 0 4px;padding:12px 14px;border-radius:10px;background:var(--accent-soft);border-left:4px solid var(--accent)}
+.today .today-label{display:flex;align-items:center;gap:6px;margin:0 0 4px;font-family:var(--sans);font-size:.72rem;
+  font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.today .today-label::before{content:"↻";font-size:1rem;letter-spacing:0}
+.today p{margin:0;color:var(--ink)}
+.story .today p.today-label{font-size:.72rem;line-height:1.3;margin:0 0 4px;color:var(--accent)}
+.story .orig-date{font-size:.78rem!important}
+.story p.summary-label,.story.lead p.summary-label{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.foot .src-label{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);width:100%}
+.placeholder{outline:2px dashed #c08a00;outline-offset:2px;background:repeating-linear-gradient(135deg,transparent 0 8px,rgba(192,138,0,.08) 8px 16px)}
+.ph-banner{font-family:var(--sans);font-size:.8rem;text-align:center;padding:8px 12px;background:#fff3cd;color:#5c4300;border-bottom:1px solid #e6cf7a}
+@media (prefers-color-scheme:dark){.ph-banner{background:#3a2f0f;color:#f5dd94;border-color:#5c4a18}}
+.empty{font-family:var(--sans);color:var(--muted);font-style:italic;margin:0}
+/* index */
+.days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media (min-width:860px){.days{grid-template-columns:1fr 1fr}}
+.day a{display:block;min-height:44px;text-decoration:none;border:1px solid var(--rule);border-radius:10px;padding:14px;background:var(--card);transition:border-color .15s}
+.day a:hover,.day a:focus-visible{border-color:var(--accent);outline:none}
+.day .d{display:block;font-weight:700;font-size:1.12rem;line-height:1.3}
+.day .lead{display:block;color:var(--ink-2);font-size:.98rem;margin-top:4px}
+.day .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.day .chip{font-family:var(--sans);font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--pill);border:1px solid var(--pill-border);color:var(--pill-ink)}
+.day.latest a{background:linear-gradient(180deg,var(--accent-soft),transparent 80%),var(--card)}
+.day .new{font-family:var(--sans);font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-left:6px}
+</style>
+<style>
+.videos{margin-top:12px;padding-top:10px;border-top:1px dashed var(--rule);font-family:var(--sans)}
+.videos-label{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.7rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.videos-label svg{width:14px;height:14px;flex:none;fill:currentColor}
+.videos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.videos li{min-width:0;max-width:100%}
+.vchip{display:flex;align-items:center;gap:10px;min-height:44pt;max-width:100%;padding:6px 14px 6px 8px;
+  border-radius:12px;text-decoration:none;background:var(--pill);color:var(--pill-ink);
+  border:1px solid var(--pill-border);transition:background .15s,color .15s,border-color .15s}
+.vchip .vplay{flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);
+  display:inline-flex;align-items:center;justify-content:center}
+.vchip .vplay svg{width:12px;height:12px;fill:#fff;margin-left:2px}
+.vchip .vtxt{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.vchip .vtitle{font-size:.86rem;font-weight:600;overflow-wrap:anywhere}
+.vchip .vhost{font-size:.7rem;color:var(--muted)}
+.vchip:hover,.vchip:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+@media (prefers-color-scheme:dark){.vchip .vplay svg{fill:var(--card)}}
+</style>
+<style>
+/* periodico: newspaper look */
+:root{--paper:#f2ebda;--nav-bg:rgba(242,235,218,.94);--np-rule:#c9bda4;--np-name:"Old English Text MT","Goudy Text MT",Didot,"Bodoni 72","Bodoni MT","Big Caslon",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--paper:#131211;--nav-bg:rgba(19,18,17,.94);--np-rule:#3b3732}}
+.masthead{padding:20px 0 0}
+.masthead .wrap{display:flex;flex-direction:column}
+.masthead .kicker{order:0;font:900 clamp(2.1rem,8.6vw,4.4rem)/1.05 var(--np-name);letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:0 0 12px}
+.masthead h1{order:1;font-size:1.05rem;line-height:1.3;font-weight:700;border-top:1px solid var(--ink);padding:8px 0 0}
+.masthead .dek+.meta{order:2;margin:4px 0 0;padding:0 0 8px;border-bottom:3px double var(--ink)}
+.masthead .dek{order:3;margin-top:10px;font-size:1rem}
+.masthead .meta+.meta{order:4;margin-top:4px}
+.rule-double{display:none}
+.toc{border-bottom:1px solid var(--np-rule)}
+.toc a,.pill,.today,.smap,.story,.section,.vchip{border-radius:3px}
+.toc a{background:none}
+main{padding-top:16px}
+.section{background:none;border:0;box-shadow:none;padding:0;margin:0 0 30px}
+.section-head{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin-bottom:14px}
+.section-head h2{text-transform:uppercase;letter-spacing:.06em;font-size:1.35rem}
+.section-head h2::before{display:none}
+.story{display:block;background:none;border:0;border-bottom:1px solid var(--np-rule);padding:0 0 14px}
+.story:last-child{border-bottom:0}
+.story.lead{background:none}
+.story:target{box-shadow:none;outline:2px solid var(--accent);outline-offset:4px}
+.story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+.story h3{font-weight:800;letter-spacing:-.005em}
+.story.lead h3{font-size:clamp(1.35rem,3.4vw,2.1rem);line-height:1.15}
+main>.section:first-child .lead h3+p:not([class])::first-letter,main>.section:first-child .lead .summary-label+p::first-letter{float:left;font-size:3.3em;line-height:.8;margin:.07em .07em 0 0;font-weight:700;color:var(--ink)}
+footer{border-top:3px double var(--ink)}
+@media (min-width:860px){
+.stories{display:block;columns:2;column-gap:34px;column-rule:1px solid var(--np-rule)}
+.story{break-inside:avoid;margin:0 0 14px}
+.story.lead,.story.span{column-span:all;border-bottom:1px solid var(--ink);padding-bottom:18px;margin-bottom:16px}
+.story.lead p:not([class]){columns:2 19em;column-gap:34px;column-rule:1px solid var(--np-rule)}
+}
+@media (min-width:1200px){.wrap{max-width:1240px}.stories{columns:3}.stories:not(:has(>:nth-child(3))){columns:2}}
+</style>
+</head>
+<body id="top">
+<header class="masthead">
+<div class="wrap">
+<p class="kicker">Noticias del pasado</p>
+<h1>Martes 8 de diciembre de 2026</h1>
+<p class="dek">Lo que importaba hace 1 mes, 1 año, 5 y 10 años, y cómo se conecta con hoy.</p>
+<p class="meta"><span>12 noticias</span><span>4 épocas</span><span>0 fuentes enlazadas</span></p>
+<p class="meta"><span><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px">← Volver al inicio</a></span></p>
+</div>
+</header>
+<hr class="rule-double">
+<nav class="toc" id="indice" aria-label="Índice de secciones">
+<div class="wrap"><span class="label">Índice</span><a href="#hace-1-mes">Hace 1 mes<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-1-ano">Hace 1 año<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-5-anos">Hace 5 años<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-10-anos">Hace 10 años<span class="count" aria-label="3 noticias">3</span></a></div>
+</nav>
+<main class="wrap">
+<section class="section" id="hace-1-mes" data-section="Hace 1 mes" aria-labelledby="h-hace-1-mes">
+<header class="section-head">
+<h2 id="h-hace-1-mes">Hace 1 mes<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-mes-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Jensen Huang resigns from Nvidia over an affair with a suspected Chinese spy</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>12 November 2026</strong>, Nvidia announced that Jensen Huang, who co-founded the company 33 years ago and built it into the world&#x27;s most valuable chipmaker, had resigned as president, chief executive and board member &quot;effective immediately&quot;. Chief financial officer Colette Kress became interim CEO, and Harvey Jones, a former Synopsys chief, became the board&#x27;s first-ever chair. The crisis had started on 29 October, when The New York Times reported that U.S. intelligence had found Huang in a close relationship with Alice Huang (no relation), an executive of Singapore-based Megaspeed whom U.S. officials suspected of working for China&#x27;s Ministry of State Security. Megaspeed had reportedly bought about $4.8 billion of Nvidia chips over two years and had been investigated over suspected chip diversion to China. On 8 November, Huang admitted the affair in a letter to staff (&quot;I was unfaithful to my wife... There is no excuse for what I did&quot;), and the board opened an independent investigation. China denied that Alice Huang was a spy. On 11 November, the Times reported that Huang had also had a relationship with a senior executive who reported to him. The board met that day and accepted his resignation.</p>
+<p>Sources: <a class="inline-link" href="https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition" target="_blank" rel="noopener noreferrer">Nvidia: CEO transition announcement (12 Nov 2026)</a>, <a class="inline-link" href="https://www.wired.com/story/nvidia-ceo-jensen-huang-steps-down/" target="_blank" rel="noopener noreferrer">WIRED: Jensen Huang resigns as Nvidia CEO</a>, <a class="inline-link" href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director" target="_blank" rel="noopener noreferrer">Nvidia: board reinstates Huang (23 Nov 2026)</a>, <a class="inline-link" href="https://www.politico.com/news/2026/12/07/nvidia-lawyer-disputes-commerce-doj-account-of-when-it-cut-off-megaspeed-01196749" target="_blank" rel="noopener noreferrer">Politico: Nvidia&#x27;s top lawyer contradicts Huang and Commerce (7 Dec 2026)</a>, <a class="inline-link" href="https://www.reuters.com/world/china/nvidia-investor-sues-board-damage-caused-by-rehiring-huang-2026-12-07/" target="_blank" rel="noopener noreferrer">Reuters: investor sues board over rehiring Huang (7 Dec 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The exit lasted 11 days. On 23 November, the board voted unanimously to <strong>reinstate Huang</strong> as CEO, saying it had received input from &quot;senior levels of the United States government&quot; and was confident his return posed no national security risk. The same day, the Commerce Department put Megaspeed on its trade blacklist. The scandal has not gone away. Huang faced closed-door questioning by House committees on 1 December and a hostile public Senate Banking Committee hearing on 3 December. On 7 December, lawmakers released testimony in which Nvidia&#x27;s general counsel, Tim Teter, contradicted parts of Huang&#x27;s account of when and why Nvidia stopped selling to Megaspeed. Committee chairs John Moolenaar and Brian Mast said the testimony raised questions about whether Huang had Nvidia take &quot;improper actions&quot; on behalf of Megaspeed and Alice Huang. Reuters reports that Nvidia&#x27;s shares have fallen about 40% since the first Times story. A shareholder has also sued the board in Delaware over the rehiring. The SEC, the Justice Department, state attorneys general and the board&#x27;s own committee are investigating.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=JW5s9Md4U2U" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Bloomberg Originals: The Rise and Reckoning of Jensen Huang, The Circuit with Emily Chang (in-depth report, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=gogbqSiEkPI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">DW News: Jensen Huang resigns as Nvidia CEO (report, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=-gD7V4V5M4c" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Guardian News: top moments from the heated Senate hearing (key footage, Dec 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Indonesia&#x27;s vice president Gibran quits over his school diploma</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>12 November 2026</strong>, Gibran Rakabuming Raka, the 39-year-old eldest son of former president Joko Widodo, handed his resignation as Indonesia&#x27;s vice president to the People&#x27;s Consultative Assembly (MPR). The office requires a completed senior high school education. In October, the Constitutional Court and the Supreme Court had both ruled that the documents he submitted for the 2024 election, based on studies at UTS College in Sydney, did not meet that requirement and had been wrongly accepted. Neither court ruled on whether the documents were genuine. On 11 November, 120 lawmakers from eight political parties filed a motion that could have led to his impeachment. Gibran said he quit &quot;through my own volition... for the interests of the government and nation&quot;. President Prabowo Subianto said he accepted the resignation &quot;with a heavy heart&quot;. Analysts read the exit as a break in the alliance between Prabowo and Jokowi that won the 2024 election. The rupiah fell to a record low of 18,255 to the dollar that day.</p>
+<p>Sources: <a class="inline-link" href="https://www.aljazeera.com/news/2026/11/12/indonesia-vice-president-resigns-amid-dispute-over-eligibility" target="_blank" rel="noopener noreferrer">Al Jazeera: Indonesia vice president resigns amid dispute over eligibility</a>, <a class="inline-link" href="https://www.reuters.com/world/asia-pacific/indonesia-vp-gibran-hands-his-resignation-upper-house-2026-11-12/" target="_blank" rel="noopener noreferrer">Reuters: VP hands resignation to parliament as Jokowi backs Prabowo</a>, <a class="inline-link" href="https://www.bbc.co.uk/news/articles/cmvgxgz87qqro" target="_blank" rel="noopener noreferrer">BBC: Indonesia&#x27;s vice president resigns amid signs ruling alliance is fraying</a>, <a class="inline-link" href="https://www.straitstimes.com/asia/se-asia/indonesian-president-prabowo-names-two-vp-nominees-parliament-to-vote-on-dec-11" target="_blank" rel="noopener noreferrer">Straits Times: Prabowo names two VP nominees; vote on 11 December</a>, <a class="inline-link" href="https://go.kompas.com/read/2026/11/25/174941574/mpr-calls-gibrans-replacement-as-vice-president-a-historic-event-and-important" target="_blank" rel="noopener noreferrer">Kompas: MPR calls the replacement a first in Indonesian history</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Indonesia has never before had to replace a vice president mid-term. Under the constitution, the president nominates two candidates and the MPR picks one within 60 days. On 23 November, Prabowo put forward Agriculture Minister <strong>Andi Amran Sulaiman</strong> and <strong>Sugiono</strong>. Both have passed the MPR&#x27;s diploma checks, which this time included an inspection of Sugiono&#x27;s school certificates at the Defence Ministry. The MPR&#x27;s 732 members (580 MPs and 152 regional senators) will vote at a plenary session on <strong>11 December</strong>, which was moved from 2 December at Prabowo&#x27;s request. The winner will serve the rest of the 2024–2029 term. Jokowi has publicly backed Prabowo&#x27;s government.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=VQBdPSURqJQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CNA: Gibran resigns: what does it mean for Prabowo&#x27;s grip on power? (explainer, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=LRjOsq0362w" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">ABC News (Australia), The World: Gibran quits, threatening Prabowo&#x27;s coalition (analysis, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>New Zealand&#x27;s election ends in a 65–65 hung parliament</h3>
+<p class="summary-label">Qué pasó</p>
+<p>New Zealanders voted on <strong>7 November 2026</strong>. On election night, Prime Minister Christopher Luxon&#x27;s three-party coalition of National, ACT and New Zealand First appeared to have kept a slim majority. After about 485,000 special votes were counted, the official result on 27 November took it away. The coalition won 65 of the 130 seats, one short of a majority. National won 40 seats, ACT 13 and New Zealand First 12. The opposition parties won 58: Labour 36, the Greens 17 and Te Pāti Māori 5. Labour narrowly beat National on the party vote (29.9% to 28.4%). National lost two electorates to Labour by just 81 and 173 votes. The remaining seven seats went to the <strong>Opportunity Party</strong>, which entered parliament for the first time with 6.1% of the vote. Its leader, 38-year-old former business consultant Qiulae Wong, is now the kingmaker. Labour, the Greens and Te Pāti Māori cannot reach a majority even with her, so the only government that adds up is the coalition plus Opportunity. Wong has said she will not back a government in which Winston Peters is foreign minister.</p>
+<p>Sources: <a class="inline-link" href="https://elections.nz/media-and-news/2026/2026-general-election-official-results" target="_blank" rel="noopener noreferrer">Electoral Commission: official results (27 Nov 2026)</a>, <a class="inline-link" href="https://www.dw.com/en/new-zealand-election-ends-in-hung-parliament/a-80070240" target="_blank" rel="noopener noreferrer">DW: New Zealand election ends in hung parliament</a>, <a class="inline-link" href="https://www.1news.co.nz/2026/11/27/unprecedented-election-delivers-a-tough-deal-for-luxon-to-seal/" target="_blank" rel="noopener noreferrer">1News: &quot;Unprecedented&quot; election delivers a tough deal for Luxon to seal</a>, <a class="inline-link" href="https://www.rnz.co.nz/news/politics_election-2026/3028008/labour-retains-wairarapa-and-hamilton-east-electorates-following-recounts" target="_blank" rel="noopener noreferrer">RNZ: Labour retains Wairarapa and Hamilton East after recounts (5 Dec 2026)</a>, <a class="inline-link" href="https://thespinoff.co.nz/politics/01-12-2026/untangling-the-spiders-web-of-coalition-negotiations" target="_blank" rel="noopener noreferrer">The Spinoff: untangling the coalition negotiations (1 Dec 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>There is still no deal, a month after the vote. National requested judicial recounts in Wairarapa and Hamilton East, but on 5 December judges confirmed both Labour wins (by 71 and 189 votes). Luxon has met Wong several times and has warned that talks &quot;could take some time&quot;. Wong has not ruled out sending the country back to the polls. The Electoral Commission has begun planning for a possible second election, and Labour and the Greens say they are preparing for one. A Taxpayers&#x27; Union–Curia poll published on 4 December found 49% of respondents would rather have a new election than see Opportunity put National back in office.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=yRb3uhjv95M" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">RNZ: Election deadlocked as coalition loses majority (report, Nov 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=xmdkL2gq_-s" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">TVNZ Q+A with Jack Tame: Should we vote all over again? (discussion, Dec 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-1-ano" data-section="Hace 1 año" aria-labelledby="h-hace-1-ano">
+<header class="section-head">
+<h2 id="h-hace-1-ano">Hace 1 año<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-ano-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Soldiers announce a coup in Benin, and Nigeria helps crush it</h3>
+<p class="summary-label">Qué pasó</p>
+<p>Before dawn on <strong>7 December 2025</strong>, mutinous soldiers from Benin&#x27;s National Guard attacked the homes of senior commanders in and around Cotonou, then the presidential palace. The wife of the head of President Patrice Talon&#x27;s military cabinet was fatally wounded in one of the raids. The Republican Guard held the palace. The mutineers then took over the state broadcaster. On air, a group led by Lieutenant Colonel <strong>Pascal Tigri</strong> said Talon had been removed and announced a &quot;Military Committee for Refoundation&quot;. They complained about Talon&#x27;s rule, favouritism in the army, the jihadist insurgency in the north, tax rises and limits on political activity. Within hours, the government said the coup had been foiled. At Benin&#x27;s request, Nigeria&#x27;s air force struck mutineer positions and Nigerian troops crossed the border. ECOWAS deployed soldiers from Nigeria, Ghana, Côte d&#x27;Ivoire and Sierra Leone, and France provided intelligence and logistical support. Talon went on television that evening to say the situation was &quot;totally under control&quot; and promised to punish &quot;this treachery&quot;.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.co.uk/news/articles/c62v7n9wzkyo" target="_blank" rel="noopener noreferrer">BBC: Benin coup thwarted by loyalist troops, Talon tells nation (Dec 2025)</a>, <a class="inline-link" href="https://www.bbc.co.uk/news/articles/cwyln60219qo" target="_blank" rel="noopener noreferrer">BBC: coup leader hiding in Togo, official says (Dec 2025)</a>, <a class="inline-link" href="https://www.africanews.com/2026/04/23/benin-confirms-wadagnis-presidential-vote-win/" target="_blank" rel="noopener noreferrer">Africanews: Benin confirms Wadagni&#x27;s presidential win (Apr 2026)</a>, <a class="inline-link" href="https://www.rfi.fr/fr/afrique/20261207-b%C3%A9nin-o%C3%B9-en-est-la-proc%C3%A9dure-judiciaire-un-an-apr%C3%A8s-la-tentative-de-putsch-%C3%A0-cotonou" target="_blank" rel="noopener noreferrer">RFI (French): where the judicial case stands one year on (7 Dec 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The handover went ahead on schedule. Talon&#x27;s chosen successor, finance minister <strong>Romuald Wadagni</strong>, won the April 2026 presidential election with more than 94% of the vote, according to the Constitutional Court. Talon left office on 24 May. One year on, RFI reports that about 80 people have been detained in the case. They include Tigri&#x27;s brother Alassane, a former minister, and former defence minister Candide Azannaï, who denies involvement. The investigation could still take a long time. Tigri himself is still at large. Benin first said he had fled to Togo, and he has reportedly moved around the region since.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=O4QC_LvbBkU" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Al Jazeera English: Army claims to have overthrown President Talon (report and analysis, Dec 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=0FTTqGL0Y3U" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">France 24 English: Government says 14 people arrested over coup attempt (report, Dec 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=LCK9BV-Udvo" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Reuters: Benin government says armed forces foil coup attempt (footage, Dec 2025)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Thailand and Cambodia go back to war, and Thai jets bomb deep into Cambodia</h3>
+<p class="summary-label">Qué pasó</p>
+<p>The ceasefire that ended five days of fighting in July 2025 collapsed on <strong>7–8 December 2025</strong>. Thailand had already suspended the follow-up &quot;Kuala Lumpur&quot; accord, signed in late October with Donald Trump present, after Thai soldiers were hurt by landmines. Each side said the other fired first. Thailand said its troops were responding to Cambodian fire in Si Sa Ket province. Cambodia said Thai troops opened fire in Preah Vihear province and that it did not shoot back. On 8 December, Thai F-16s began air strikes on Cambodian military targets, and the fighting spread along the border. According to Thai military statements cited by Cambodian media, a senior Thai commander said the aim was to cripple Cambodia&#x27;s military capability &quot;for a long time&quot;. For almost three weeks, artillery fire and air strikes hit areas far from the frontier, including bridges in Cambodia&#x27;s Siem Reap and Oddar Meanchey provinces. Cambodia withdrew its team from the SEA Games in Bangkok. The BBC reported that nearly one million people on both sides fled their homes. The defence ministers signed a new ceasefire on <strong>27 December</strong>. It froze the front lines, banned reinforcements and promised that civilians could go home.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/articles/c0q5je8048xo" target="_blank" rel="noopener noreferrer">BBC: Thailand-Cambodia ceasefire begins after weeks of deadly clashes (Dec 2025)</a>, <a class="inline-link" href="https://www.bbc.co.uk/news/articles/c0mpje3e2xmo" target="_blank" rel="noopener noreferrer">BBC: Cambodia counts the cost of its border war with Thailand (Dec 2025)</a>, <a class="inline-link" href="https://www.nationthailand.com/news/general/40072317" target="_blank" rel="noopener noreferrer">The Nation (Thailand): Thai army disputes Cambodia&#x27;s displacement claims at the UN (Oct 2026)</a>, <a class="inline-link" href="https://phnompenhpost.com/national/one-year-after-renewed-cambodia-thailand-fighting-questions-remain-over-ceasefire/" target="_blank" rel="noopener noreferrer">Phnom Penh Post: one year after renewed fighting, questions remain over ceasefire (Dec 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The ceasefire has broadly held for a year, but the border dispute is no closer to a solution. Thai troops still hold positions that Cambodia says are on its territory, and Thailand insists those areas are Thai. In October, Cambodia told the UN refugee agency that about 650,000 Cambodians had been displaced at the peak and that more than 20,000 still could not go home. Thailand&#x27;s army disputed both figures. On 7 December 2026, one year after the fighting resumed, Cambodia reopened the O&#x27;Chik bridge, which Thai F-16s destroyed in December 2025. ASEAN&#x27;s secretary-general is looking to Singapore to restart stalled border talks.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=ES-U1huVBEY" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">BBC News: Thailand launches airstrikes on Cambodia after clashes on disputed border (report, Dec 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=7vJxJyTWBmc" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">BBC News: Thousands flee the border after deadly clashes and air strikes (report, Dec 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=W3jHkBKmBRk" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">DW News: What are the terms of the new ceasefire? (explainer, Dec 2025)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>U.S. commandos seize the tanker Skipper, and the oil blockade of Venezuela begins</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>10 December 2025</strong>, U.S. Coast Guard and Marine special-operations teams flew by helicopter from the aircraft carrier USS Gerald R. Ford and took control of the crude tanker <em>Skipper</em> shortly after it left Venezuela. It was carrying about 1.8 million barrels of oil from the state oil company, PDVSA. The ship had been sanctioned in 2022, under the name <em>Adisa</em>, over an oil-smuggling network said to fund Iran&#x27;s Revolutionary Guards and Hezbollah. It was falsely flying the flag of Guyana. Attorney General Pam Bondi posted video of the boarding. Donald Trump called it &quot;the largest one ever seized&quot; and said that the U.S. would &quot;keep it, I guess&quot;. Caracas called it &quot;an act of international piracy&quot;. New sanctions on Nicolás Maduro&#x27;s relatives and on oil shippers followed the next day. On 17 December, Washington announced a blockade of sanctioned tankers going in and out of Venezuela. It was the clearest sign yet that the U.S. military build-up in the Caribbean was aimed at Maduro&#x27;s oil revenue and his hold on power.</p>
+<p>Sources: <a class="inline-link" href="https://web.archive.org/web/20260118110735/https://www.bbc.com/news/articles/c1w9lg11jw0o" target="_blank" rel="noopener noreferrer">BBC: US seizes oil tanker off Venezuela as Caracas condemns &quot;act of piracy&quot; (Dec 2025, archived)</a>, <a class="inline-link" href="https://apnews.com/article/maduro-venezuela-trump-criminal-case-131f59e517cc8314a53c8dace230d328" target="_blank" rel="noopener noreferrer">AP: Maduro pleads not guilty in New York (Jan 2026)</a>, <a class="inline-link" href="https://news.usni.org/2026/12/01/report-to-congress-on-venezuelas-post-maduro-political-transition-and-u-s-policy" target="_blank" rel="noopener noreferrer">USNI News: CRS report on Venezuela&#x27;s post-Maduro transition (Dec 2026)</a>, <a class="inline-link" href="https://maritime-executive.com/article/court-dismisses-us-forfeiture-claim-for-oil-tanker-seized-off-venezuela" target="_blank" rel="noopener noreferrer">The Maritime Executive: court dismisses U.S. forfeiture claim for the Skipper (Dec 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The seizure turned out to be a prelude. On 3 January 2026, U.S. forces captured Maduro and his wife, Cilia Flores. Both pleaded not guilty to narco-terrorism charges in Manhattan on 5 January, and the case is still in pre-trial proceedings. Maduro&#x27;s vice-president, Delcy Rodríguez, became acting president. The U.S. has since intercepted at least ten tankers. According to a 30 November 2026 Congressional Research Service report, Washington is backing government-opposition talks on new electoral rules. Opposition leader María Corina Machado returned to Venezuela on 25 October, and U.S. officials suggest elections could be held in late 2027 or early 2028. The <em>Skipper</em> case itself has hit a legal setback. The government says it sold the cargo in July. But on 4 December 2026, a federal judge in Washington dismissed the forfeiture case against the ship, ruling that the high seas are not a &quot;foreign country&quot; for venue purposes. The ruling puts the government&#x27;s plan to sell seized tankers in doubt, and it can be appealed.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=mwMn4BAPJdU" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">ABC News: U.S. seizes oil tanker off the coast of Venezuela in major escalation (report, Dec 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=mz_6kHcqhKc" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">NBC News: New images show the seized tanker (footage, Dec 2025)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=VX6be5lGfps" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">What&#x27;s Going on With Shipping?: The Skipper and the shadow fleet (in-depth explainer, Dec 2025)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-5-anos" data-section="Hace 5 años" aria-labelledby="h-hace-5-anos">
+<header class="section-head">
+<h2 id="h-hace-5-anos">Hace 5 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-5-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>India&#x27;s first defence chief, General Bipin Rawat, dies in a helicopter crash</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>8 December 2021</strong>, an Indian Air Force Mi-17V5 helicopter carrying General Bipin Rawat, India&#x27;s first Chief of Defence Staff, crashed in forested hills near Coonoor in Tamil Nadu. It had taken off from Sulur air base at 11:48 and lost contact with air traffic control about 20 minutes later, a few minutes before it was due to land at the Defence Services Staff College in Wellington, where Rawat was going to speak. Thirteen of the 14 people on board died, including Rawat and his wife, Madhulika. The only survivor, Group Captain Varun Singh, died of his injuries on 15 December. Rawat, 63, had been army chief from 2016 to 2019. On 1 January 2020 he became the first person to hold the new post of CDS, which was created to make the army, navy and air force work as one. A local resident filmed the helicopter just before it disappeared into fog.</p>
+<p>Sources: <a class="inline-link" href="https://www.thehindu.com/news/national/chief-of-defence-staff-gen-bipin-rawat-wife-11-others-die-in-iaf-helicopter-crash-near-coonoor-in-tamil-nadu/article37893955.ece" target="_blank" rel="noopener noreferrer">The Hindu: Gen. Rawat, wife, 11 others die in crash near Coonoor (Dec 2021)</a>, <a class="inline-link" href="https://apnews.com/article/india-weather-accidents-602a3e8c8499a3b4f4bb86d637c2ba0b" target="_blank" rel="noopener noreferrer">AP: Bad weather caused crash that killed India&#x27;s military chief (Jan 2022)</a>, <a class="inline-link" href="https://indianexpress.com/article/india/general-bipin-rawat-death-parliament-panel-report-human-error-dec-8-chopper-crash-9735588/" target="_blank" rel="noopener noreferrer">Indian Express: parliamentary panel says &quot;human error&quot; caused the crash (Dec 2024)</a>, <a class="inline-link" href="https://timesofindia.indiatimes.com/defence/news/how-a-helicopter-crash-took-away-indias-first-cds-general-bipin-rawat-and-his-big-military-vision/articleshow/136547810.cms" target="_blank" rel="noopener noreferrer">Times of India: the crash and Rawat&#x27;s unfinished vision (8 Dec 2026)</a>, <a class="inline-link" href="https://timesofindia.indiatimes.com/india/theatre-commands-are-operational-imperative-will-be-implemented-soon-cds-says-agnipath-reforms-not-rollback/articleshow/135895683.cms" target="_blank" rel="noopener noreferrer">Times of India: CDS Subramani says theatre commands will be implemented soon (Nov 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The tri-service inquiry reported in January 2022. It ruled out mechanical failure, sabotage and negligence and blamed an unexpected change in weather that took the helicopter into cloud, where the crew became disoriented and flew into the terrain. In December 2024, a parliamentary defence committee report listed the crash as caused by &quot;human error (aircrew)&quot;. Rawat&#x27;s main project, integrated theatre commands, is still unfinished five years after his death. His successor, General Anil Chauhan, served from September 2022 to May 2026. The current CDS, General N. S. Raja Subramani, said in November that theatre commands are an &quot;operational imperative&quot; and will be &quot;implemented soon&quot;. As of mid-November, none had been formally created.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=FpFfTy8zp4s" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">AFP: India defence chief among 13 dead in helicopter crash (report, Dec 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=39RFI62R84Q" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">The Tribune: final moments before the helicopter crashed (original footage, Dec 2021)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>A 165-mile tornado flattens Mayfield, Kentucky, and its candle factory</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On the night of <strong>10 December 2021</strong>, an unusual December outbreak of tornadoes swept across the central United States. The deadliest was a violent EF4 that began in north-west Tennessee and stayed on the ground for about 165 miles across western Kentucky. The National Weather Service says it killed <strong>57 people</strong> and injured more than 500 in about three hours. In Mayfield, a town of about 10,000, it destroyed most of the historic downtown, including the courthouse, city hall, churches and the police and fire stations. Inside the Mayfield Consumer Products candle factory, more than 100 people were working the night shift during the pre-Christmas rush when the building collapsed, and <strong>eight workers died</strong>. Survivors later said supervisors had threatened to fire people who left before the storm arrived. The company denied this and said workers had been told to shelter in place.</p>
+<p>Sources: <a class="inline-link" href="https://www.weather.gov/pah/december-10th-11th-2021-tornado" target="_blank" rel="noopener noreferrer">National Weather Service Paducah: the violent tornado outbreak of 10–11 December 2021</a>, <a class="inline-link" href="https://apnews.com/article/kentucky-tornadoes-lawsuit-mayfield-b5a0eb5dd10083f333921f4892b2f35a" target="_blank" rel="noopener noreferrer">AP: tornado-hit factory sued; workers said they couldn&#x27;t leave (Dec 2021)</a>, <a class="inline-link" href="https://www.insurancejournal.com/news/southeast/2026/07/09/876772.htm" target="_blank" rel="noopener noreferrer">Insurance Journal: appeals court lets candle workers sue (Jul 2026)</a>, <a class="inline-link" href="https://www.forwardky.com/ground-broken-for-new-presbyterian-church-in-mayfield/" target="_blank" rel="noopener noreferrer">Forward Kentucky: ground broken for new Presbyterian church in Mayfield (Dec 2026)</a>, <a class="inline-link" href="https://www.murrayledger.com/news/mayfield-graves-county-to-commemorate-anniversary-of-tornado/article_c5f7688e-0535-4843-9d70-5364b6957623.html" target="_blank" rel="noopener noreferrer">Murray Ledger: Mayfield and Graves County to mark the fifth anniversary (Dec 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Rebuilding is still under way. Some churches and public buildings have reopened, but empty lots remain downtown. First Presbyterian Church broke ground on its new building on 5 December 2026, with FEMA and donor money. Mayfield and Graves County will hold a memorial on Thursday, <strong>10 December</strong>, with Governor Andy Beshear. The workers&#x27; legal fight is also still alive. A lower court dismissed their lawsuit in 2025, ruling that workers&#x27; compensation was their only remedy. In June 2026, the Kentucky Court of Appeals revived it, finding that supervisors who allegedly blocked the exits could be liable for false imprisonment, and sent the case back to Graves County for trial. Lawyers say the ruling could matter for employers across the U.S.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=Vg9vgpILjt4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">60 Minutes: The historic, devastating December 10–11 tornado outbreak (investigative report, 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=uA6ksb72lfg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CBS Mornings: Candle factory destroyed, killing eight workers (report, Dec 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=2dCkcLOGvrw" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">WPSD Local 6: Candle factory worker reflects on the night of the tornado (interview, Dec 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Britain&#x27;s High Court clears the way to extradite Julian Assange</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>10 December 2021</strong>, two senior judges in London, Lord Chief Justice Lord Burnett and Lord Justice Holroyde, overturned a January 2021 ruling that had blocked the WikiLeaks founder&#x27;s extradition to the United States. The original judge, Vanessa Baraitser, had found that Assange was a suicide risk and that sending him to a U.S. prison would be &quot;oppressive&quot;. The U.S. then gave four assurances. It would not hold him under &quot;special administrative measures&quot; or in a maximum-security prison. It would consent to his transfer to Australia to serve any sentence. And it would give him proper psychological care. The judges accepted those assurances and sent the case back for a decision by the Home Secretary. Assange faced 18 charges, including under the Espionage Act, over the 2010 publication of classified military and diplomatic files, with a theoretical maximum of 175 years in prison. His fiancée, Stella Moris, called the ruling &quot;a grave miscarriage of justice&quot;. He stayed in Belmarsh prison.</p>
+<p>Sources: <a class="inline-link" href="https://www.cnn.com/2021/12/10/europe/julian-assange-extradition-appeal-ruling-intl" target="_blank" rel="noopener noreferrer">CNN: US wins its bid to extradite Assange (Dec 2021)</a>, <a class="inline-link" href="https://www.judiciary.uk/wp-content/uploads/2022/07/USA-v-Assange-summary-101221.pdf" target="_blank" rel="noopener noreferrer">Judiciary of England and Wales: judgment summary, USA v Assange (Dec 2021)</a>, <a class="inline-link" href="https://www.theguardian.com/media/article/2024/jun/26/julian-assange-saipan-court-hearing-plea-deal-wikileaks-australia-us-kevin-rudd" target="_blank" rel="noopener noreferrer">The Guardian: Assange walks free after pleading guilty in Saipan (Jun 2024)</a>, <a class="inline-link" href="https://thenightly.com.au/politics/australia/julian-assange-makes-rare-public-appearance-at-award-ceremony-for-military-leaker-david-mcbride-c-23183806" target="_blank" rel="noopener noreferrer">The Nightly: Assange makes rare public appearance (Nov 2026)</a>, <a class="inline-link" href="https://www.politico.com/news/2026/12/04/john-bolton-sentence-classified-information" target="_blank" rel="noopener noreferrer">Politico: John Bolton gets six months in prison (Dec 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>He was never extradited. After more appeals, Assange took a plea deal: on 26 June 2024, in a U.S. federal court on the island of Saipan, he pleaded guilty to one count of conspiring to obtain and disclose national defence information. He was sentenced to time already served, 62 months in British custody, and flew home to Australia a free man. He has kept a very low profile since. On 17 November 2026, he made a rare silent appearance in Sydney at an award ceremony for the Afghanistan war-crimes whistleblower David McBride, and The Nightly reports that he and Stella are expecting a third child. The Espionage Act is back in the headlines. On 4 December, John Bolton, who in 2022 had said he hoped Assange would get &quot;at least 176 years&quot;, was sentenced to six months in prison under the same law for mishandling classified information. Stella Assange responded: &quot;Don&#x27;t assume you can control the authoritarian state that you help create.&quot;</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=jFOhfwvkhLY" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">ABC News In-depth, Four Corners: The United States vs Julian Assange (documentary, 2019)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=MpA62iL1sEE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Guardian News: Stella Moris on the extradition ruling, &quot;How long can this go on?&quot; (key footage, Dec 2021)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=GfjZt7OzCQI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Associated Press: Assange pleads guilty to violating the Espionage Act (report, Jun 2024)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-10-anos" data-section="Hace 10 años" aria-labelledby="h-hace-10-anos">
+<header class="section-head">
+<h2 id="h-hace-10-anos">Hace 10 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-10-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>John Glenn, the first American to orbit the Earth, dies at 95</h3>
+<p class="summary-label">Qué pasó</p>
+<p>John Glenn died on <strong>8 December 2016</strong> at the Ohio State University&#x27;s medical centre in Columbus, aged 95. He was the last surviving member of NASA&#x27;s original seven Mercury astronauts. On 20 February 1962, he made three orbits of the Earth in the <em>Friendship 7</em> capsule. That flight restored American confidence in the space race against the Soviet Union and made him a national hero. He then served four terms as a Democratic senator from Ohio, from 1974 to 1999, and lost the 1984 Democratic presidential primary to Walter Mondale. In 1998, at 77, he returned to space aboard the shuttle <em>Discovery</em> and became the oldest person to fly in space at the time. President Barack Obama said Glenn &quot;always had the right stuff&quot; and ended his tribute with &quot;Godspeed, John Glenn.&quot; President-elect Donald Trump called him &quot;a great pioneer of air and space&quot;. He was buried at Arlington National Cemetery on 6 April 2017.</p>
+<p>Sources: <a class="inline-link" href="https://apnews.com/general-news-9fefeeaf2cbf46ddbd03d9cbdf9afde9" target="_blank" rel="noopener noreferrer">AP: John Glenn, the first American to orbit Earth, dies at 95 (Dec 2016)</a>, <a class="inline-link" href="https://www.cnn.com/2016/12/08/health/john-glenn-dead/index.html" target="_blank" rel="noopener noreferrer">CNN: John Glenn, famed astronaut and former senator, dies at 95 (Dec 2016)</a>, <a class="inline-link" href="https://www.npr.org/sections/thetwo-way/2016/12/08/252101790/john-glenn-first-american-to-orbit-the-earth-dies-at-95" target="_blank" rel="noopener noreferrer">NPR: John Glenn dies at 95 (Dec 2016)</a>, <a class="inline-link" href="https://www.usatoday.com/story/tech/space/2026/12/02/blue-origin-new-glenn-2027-flight-explosion/93030146007/" target="_blank" rel="noopener noreferrer">USA Today: New Glenn won&#x27;t fly again this year (Dec 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The age of crewed flights beyond Earth orbit that Glenn helped start has resumed. In April 2026, NASA&#x27;s <strong>Artemis II</strong> flew four astronauts around the Moon and back. It was the first crewed lunar flight since 1972, and the crew went farther from Earth (252,756 miles) than any humans before them. Glenn&#x27;s name is also on one of the rockets meant to support the next missions. Blue Origin&#x27;s <em>New Glenn</em> was destroyed in a pad explosion on 28 May 2026, caused by an oxygen-valve problem in one of its engines. The company now aims to fly it again in January 2027, and it is part of NASA&#x27;s plans for Artemis III in 2027.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=iYINqKos2iI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">National Geographic: Footage of Glenn&#x27;s first orbit of the Earth (archival footage, 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=jQty14PvMaM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">ABC News: Remembering the first American to orbit Earth (obituary report, Dec 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=_eeZQw9PBc0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">NASA: Artemis II launches astronauts to the Moon (official recap, 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>The CIA concludes that Russia tried to help Trump win</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>9 December 2016</strong>, The Washington Post reported that the CIA had concluded in a secret assessment that Russia&#x27;s interference in the presidential election was meant not just to undermine confidence in the vote but to help Donald Trump win. U.S. officials said people with Kremlin connections had passed hacked Democratic emails to WikiLeaks. They said the CIA had told senators it was now &quot;quite clear&quot; that Moscow wanted Trump elected. Earlier that day, President Barack Obama had ordered a full intelligence review of election-related hacking, to be finished before he left office. NPR and others confirmed the CIA&#x27;s conclusion. Trump&#x27;s transition team dismissed it: &quot;These are the same people that said Saddam Hussein had weapons of mass destruction.&quot; On 6 January 2017, the CIA, FBI and NSA published a joint assessment that Vladimir Putin had ordered an influence campaign to help Trump and hurt Hillary Clinton.</p>
+<p>Sources: <a class="inline-link" href="https://www.washingtonpost.com/world/national-security/obama-orders-review-of-russian-hacking-during-presidential-campaign/2016/12/09/31d6b300-be2a-11e6-94ac-3d324840106c_story.html" target="_blank" rel="noopener noreferrer">The Washington Post: Secret CIA assessment says Russia was trying to help Trump win (Dec 2016)</a>, <a class="inline-link" href="https://www.npr.org/sections/thetwo-way/2016/12/10/505072304/cia-concludes-russian-interference-aimed-to-elect-trump" target="_blank" rel="noopener noreferrer">NPR: CIA concludes Russian interference aimed to elect Trump (Dec 2016)</a>, <a class="inline-link" href="https://www.politico.com/news/2025/07/02/cia-review-of-2016-russia-election-probe-finds-no-major-flaws-00438159" target="_blank" rel="noopener noreferrer">Politico: CIA review of the 2016 assessment finds no major flaws (Jul 2025)</a>, <a class="inline-link" href="https://www.cbsnews.com/news/cia-john-brennan-subpoenaed-grand-conspiracy-probe-trump/" target="_blank" rel="noopener noreferrer">CBS News: Brennan subpoenaed in Florida &quot;grand conspiracy&quot; probe (Sep 2026)</a>, <a class="inline-link" href="https://apnews.com/article/brennan-cia-justice-department-b270554efce62124cd8a6644b3ec56e5" target="_blank" rel="noopener noreferrer">AP: judge tosses Brennan&#x27;s document-preservation lawsuit (Oct 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The reporting held up, but nine years later the assessment is the subject of a criminal investigation of the people who wrote it. In July 2025, a review ordered by CIA director John Ratcliffe criticised the agency&#x27;s 2016 leaders for rushing the work, but it did not dispute the conclusion that Russia favoured Trump. Since then, Trump&#x27;s Justice Department has investigated former CIA director John Brennan. In September 2026, his lawyers said prosecutors had subpoenaed him to a grand jury in Fort Pierce, Florida, as a &quot;subject&quot; in a wider &quot;grand conspiracy&quot; inquiry. They also said he remained a &quot;target&quot; in a separate inquiry into whether he lied to Congress about the assessment. The prosecutor who led that inquiry, Joe diGenova, resigned the same week. On 15 October, a judge dismissed Brennan&#x27;s lawsuit seeking to force the department to preserve records, calling his concerns &quot;speculative&quot;. Brennan has not been charged.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=LdYgOUjm-bI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CBS News: CIA: Russia tried to help Trump win election (report, Dec 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=0IBp8lpXFZA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">MS NOW: Trump&#x27;s &quot;Russia obsession&quot; driving an investigation of John Brennan (analysis, 2025)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Twin bombs kill dozens of police outside Beşiktaş&#x27;s stadium in Istanbul</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On the evening of <strong>10 December 2016</strong>, about two hours after a Beşiktaş–Bursaspor football match in central Istanbul, a car bomb exploded beside a riot-police bus outside the club&#x27;s new Vodafone Arena. Less than a minute later, a suicide bomber blew himself up among officers in nearby Maçka Park. A Beşiktaş TV presenter was caught on camera running from the blast. Officials said 300–400 kg of explosives had been used. The first reports said 29 people were dead, and by the next day the toll was 38, most of them police officers. Turkish outlets marking later anniversaries give a final toll of 47 dead, 40 of them security personnel. The Kurdistan Freedom Falcons (TAK), an offshoot of the PKK, claimed the attack as revenge for violence in Turkey&#x27;s Kurdish south-east and for the imprisonment of PKK founder Abdullah Öcalan. It came at the end of a year in which Turkey suffered repeated bombings by Kurdish militants and the Islamic State, as well as a failed coup.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/world-europe-38280638" target="_blank" rel="noopener noreferrer">BBC: Kurdish TAK group claims Istanbul stadium attacks (Dec 2016)</a>, <a class="inline-link" href="https://apnews.com/dc819ce9b65c44688c6d625db3922581" target="_blank" rel="noopener noreferrer">AP: twin blasts near Istanbul soccer stadium kill 29 (Dec 2016)</a>, <a class="inline-link" href="https://www.tv5.com.tr/47-kisinin-sehit-oldugu-besiktastaki-teror-saldirisinin-ustunden-8-yil-gecti" target="_blank" rel="noopener noreferrer">TV5 (Turkish): eight years since the Beşiktaş attack that killed 47 (Dec 2024)</a>, <a class="inline-link" href="https://www.reuters.com/world/middle-east/turkish-parliament-passes-landmark-law-advance-pkk-peace-process-2026-08-10/" target="_blank" rel="noopener noreferrer">Reuters: Turkish parliament passes landmark law to advance the PKK peace process (Aug 2026)</a>, <a class="inline-link" href="https://bianet.org/haber/parliament-sets-up-committee-to-monitor-kurdish-peace-process-326066" target="_blank" rel="noopener noreferrer">Bianet: parliament sets up committee to monitor the Kurdish peace process (Dec 2026)</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The armed conflict behind the attack is formally ending. Öcalan called on the PKK to disarm in February 2025, and in May 2025 the group announced it was dissolving. Its fighters burned weapons in northern Iraq that July, and in October it said its remaining fighters had withdrawn from Turkey. In August 2026, Turkey&#x27;s parliament passed a law allowing prosecutions and sentences of former members to be deferred. It excludes intentional killings, so it offers nothing to people behind attacks like this one. The law cannot take effect until Turkey&#x27;s National Security Council formally confirms that the PKK has disarmed, and its 26 November meeting ended without that decision. A new parliamentary committee to oversee the process held its first meeting on 4 December 2026.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=J826DGA8zsQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">BBC News: Stadium blast captured on TV (original footage, Dec 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=5oBhAe-NJQ0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">TRT World, The Newsmakers: Istanbul bombings (discussion, Dec 2016)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=9aHorMFtPTM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">WION: Türkiye passes landmark law to advance the PKK peace process (report, Aug 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+Fuente: <code>2026-12-08.md</code><br>
+Investigado por Past Minerva&#x27;s owl · Generado el 8 de diciembre de 2026, 09:20 (hora de Bogotá, UTC−5)
+</div>
+</footer>
+<script>
+(function(){
+  // Back-to-top: smooth scroll without leaving #top in the URL.
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a.top');
+    if(!a)return;
+    e.preventDefault();
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+    if(history.replaceState)history.replaceState(null,'',location.pathname+location.search);
+  });
+})();
+</script>
+</body>
+</html>
