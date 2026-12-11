@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)">
+<title>Noticias del pasado — Viernes 11 de diciembre de 2026</title>
+<style>
+:root{
+  --paper:#f6f3ec; --card:#ffffff; --ink:#1c1a17; --ink-2:#3b3731; --muted:#6f695f;
+  --rule:#e3ddd1; --rule-strong:#1c1a17; --accent:#a3161b; --accent-soft:#f7e4e1;
+  --pill:#f3efe6; --pill-ink:#36322b; --pill-border:#e1dacb; --nav-bg:rgba(246,243,236,.92);
+  --shadow:0 1px 2px rgba(28,26,23,.05),0 6px 20px rgba(28,26,23,.05);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Georgia","Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#131211; --card:#1c1b19; --ink:#efebe3; --ink-2:#d6d0c5; --muted:#a39c90;
+    --rule:#2f2c28; --rule-strong:#efebe3; --accent:#ff7a6b; --accent-soft:#3a201d;
+    --pill:#262421; --pill-ink:#e6e0d5; --pill-border:#38342f; --nav-bg:rgba(19,18,17,.9);
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:17px;line-height:1.6;text-rendering:optimizeLegibility}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+/* masthead */
+.masthead{padding:34px 0 18px;text-align:center}
+.masthead .kicker{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 10px}
+.masthead h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.08;margin:0;
+  font-weight:700;letter-spacing:-.01em}
+.masthead .dek{max-width:720px;margin:14px auto 0;color:var(--ink-2);font-style:italic;font-size:1.06rem}
+.masthead .meta{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:12px;
+  letter-spacing:.02em}
+.masthead .meta span+span::before{content:"·";margin:0 .55em;color:var(--rule)}
+.rule-double{border:0;border-top:3px double var(--rule-strong);margin:0;opacity:.85}
+/* table of contents */
+.toc{position:sticky;top:0;z-index:10;background:var(--nav-bg);
+  -webkit-backdrop-filter:saturate(1.4) blur(8px);backdrop-filter:saturate(1.4) blur(8px);
+  border-bottom:1px solid var(--rule)}
+.toc .wrap{display:flex;align-items:center;gap:8px;padding-top:10px;padding-bottom:10px;
+  overflow-x:auto;scrollbar-width:none}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc .label{font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--muted);font-weight:700;margin-right:4px;white-space:nowrap}
+.toc a{font-family:var(--sans);font-size:.85rem;text-decoration:none;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+  border:1px solid var(--rule);background:var(--card);color:var(--ink-2);transition:border-color .15s,color .15s}
+.toc a:hover,.toc a:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.toc .count{font-size:.72rem;font-weight:700;min-width:1.5em;text-align:center;padding:1px 6px;
+  border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+@media (min-width:900px){.toc .wrap{flex-wrap:wrap;justify-content:center}}
+/* sections */
+main{padding:26px 0 10px}
+.section{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);
+  padding:22px 22px 24px;margin:0 0 26px;scroll-margin-top:70px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  border-bottom:2px solid var(--rule-strong);padding-bottom:10px;margin-bottom:18px}
+.section-head h2{margin:0;font-size:1.65rem;line-height:1.15;letter-spacing:-.005em;
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.section-head h2::before{content:"";display:inline-block;width:10px;height:10px;
+  background:var(--accent);border-radius:2px;transform:translateY(-2px)}
+.section-head .sub{font-family:var(--sans);font-size:.78rem;color:var(--muted);font-weight:500;letter-spacing:.02em}
+.section-head .top{font-family:var(--sans);font-size:.75rem;color:var(--muted);text-decoration:none;white-space:nowrap}
+.section-head .top:hover{color:var(--accent)}
+.stories{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:860px){
+  .stories{grid-template-columns:1fr 1fr}
+  .story.lead,.story.span{grid-column:1/-1}
+}
+.story{position:relative;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;
+  border:1px solid var(--rule);border-radius:10px;padding:16px 18px 16px 14px;
+  background:var(--card);scroll-margin-top:80px;transition:border-color .15s,box-shadow .15s}
+.story:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.story .num{font-size:2rem;line-height:1;font-weight:700;color:var(--accent);min-width:1.3em;
+  text-align:right;font-variant-numeric:lining-nums tabular-nums;padding-top:2px}
+.story .body{min-width:0}
+.story h3{margin:0 0 6px;font-size:1.16rem;line-height:1.3;font-weight:700}
+.story.lead{background:linear-gradient(180deg,var(--accent-soft),transparent 70%),var(--card)}
+.story.lead .num{font-size:2.8rem}
+.story.lead h3{font-size:1.5rem;line-height:1.22}
+.story p{margin:0 0 8px;color:var(--ink-2)}
+.story.lead p{font-size:1.04rem}
+.story p:last-child{margin-bottom:0}
+.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:0;list-style:none}
+.pill{font-family:var(--sans);font-size:.74rem;font-weight:600;line-height:1.2;text-decoration:none;
+  display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
+  background:var(--pill);color:var(--pill-ink);border:1px solid var(--pill-border);
+  transition:background .15s,color .15s,border-color .15s}
+.pill::after{content:"↗";font-size:.85em;opacity:.55}
+.pill:hover,.pill:focus-visible{background:var(--accent);color:#fff;border-color:var(--accent);outline:none}
+.pill:hover::after{opacity:.9}
+.inline-link{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+a.xref{color:var(--accent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--accent)}
+/* tracked / un-numbered items */
+.items{display:grid;gap:12px}
+.item{border-left:3px solid var(--accent);padding:6px 4px 6px 16px}
+.item h3{margin:0 0 4px;font-size:1.1rem;line-height:1.3}
+.item p{margin:0 0 6px;color:var(--ink-2)}
+.item p:last-child{margin-bottom:0}
+.section .note,.section .para{color:var(--ink-2);margin:0 0 12px}
+.section .note{font-style:italic;color:var(--muted)}
+.section h4.sub-h{font-size:1.05rem;margin:18px 0 10px;font-family:var(--sans);
+  text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.section blockquote{margin:0 0 12px;padding:4px 14px;border-left:3px solid var(--rule);color:var(--ink-2);font-style:italic}
+.section hr{border:0;border-top:1px solid var(--rule);margin:16px 0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.section table{border-collapse:collapse;margin:0 0 12px;font-family:var(--sans);font-size:.85rem;display:block;overflow-x:auto}
+.section th,.section td{border:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}
+.section th{background:var(--pill)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+  background:var(--pill);padding:1px 5px;border-radius:4px}
+/* footer */
+footer{border-top:1px solid var(--rule);margin-top:10px;padding:18px 0 34px;text-align:center;
+  font-family:var(--sans);font-size:.76rem;color:var(--muted);line-height:1.7}
+footer code{font-size:.95em}
+/* small screens */
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 12px}
+  .masthead{padding:24px 0 14px}
+  .section{padding:16px 14px 18px;border-radius:12px;margin-bottom:18px}
+  .section-head h2{font-size:1.4rem}
+  .story{padding:14px 14px 14px 10px;gap:2px 10px}
+  .story .num{font-size:1.6rem}
+  .story.lead .num{font-size:2.1rem}
+  .story.lead h3{font-size:1.28rem}
+}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:10px}
+.foot .sources{margin:0}
+@media print{
+  .toc,.section-head .top{display:none}
+  body{background:#fff;color:#000}
+  .section,.story{box-shadow:none;break-inside:avoid}
+  .pill::after{content:" (" attr(href) ")";opacity:1}
+}/* design-review: review.css applied */
+/* design-review: iPhone readability + tap targets */
+@media (max-width:560px){
+  .story{display:block;padding:14px}
+  .story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+  .story h3{font-size:1.12rem}
+  .story.lead h3{font-size:1.3rem}
+  .story p{font-size:1.02rem;line-height:1.55}
+  .masthead h1{font-size:1.9rem}
+  .masthead .dek{font-size:1rem}
+}
+@media (pointer:coarse){
+  .pill{min-height:44px;padding:10px 14px;font-size:.82rem}
+  .toc a{min-height:44px}
+  .section-head .top{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+  a.xref{padding:6px 0}
+}
+.toc{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+@media (min-width:900px){.toc{-webkit-mask-image:none;mask-image:none}}
+.story{scroll-margin-top:72px}
+
+/* past-news additions */
+.era{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.story .orig-date{display:block;font-family:var(--sans);font-size:.78rem;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
+.story .orig-date time{color:var(--accent)}
+.story h3{overflow-wrap:anywhere}
+.today{margin:12px 0 4px;padding:12px 14px;border-radius:10px;background:var(--accent-soft);border-left:4px solid var(--accent)}
+.today .today-label{display:flex;align-items:center;gap:6px;margin:0 0 4px;font-family:var(--sans);font-size:.72rem;
+  font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.today .today-label::before{content:"↻";font-size:1rem;letter-spacing:0}
+.today p{margin:0;color:var(--ink)}
+.story .today p.today-label{font-size:.72rem;line-height:1.3;margin:0 0 4px;color:var(--accent)}
+.story .orig-date{font-size:.78rem!important}
+.story p.summary-label,.story.lead p.summary-label{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.foot .src-label{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);width:100%}
+.placeholder{outline:2px dashed #c08a00;outline-offset:2px;background:repeating-linear-gradient(135deg,transparent 0 8px,rgba(192,138,0,.08) 8px 16px)}
+.ph-banner{font-family:var(--sans);font-size:.8rem;text-align:center;padding:8px 12px;background:#fff3cd;color:#5c4300;border-bottom:1px solid #e6cf7a}
+@media (prefers-color-scheme:dark){.ph-banner{background:#3a2f0f;color:#f5dd94;border-color:#5c4a18}}
+.empty{font-family:var(--sans);color:var(--muted);font-style:italic;margin:0}
+/* index */
+.days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media (min-width:860px){.days{grid-template-columns:1fr 1fr}}
+.day a{display:block;min-height:44px;text-decoration:none;border:1px solid var(--rule);border-radius:10px;padding:14px;background:var(--card);transition:border-color .15s}
+.day a:hover,.day a:focus-visible{border-color:var(--accent);outline:none}
+.day .d{display:block;font-weight:700;font-size:1.12rem;line-height:1.3}
+.day .lead{display:block;color:var(--ink-2);font-size:.98rem;margin-top:4px}
+.day .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.day .chip{font-family:var(--sans);font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--pill);border:1px solid var(--pill-border);color:var(--pill-ink)}
+.day.latest a{background:linear-gradient(180deg,var(--accent-soft),transparent 80%),var(--card)}
+.day .new{font-family:var(--sans);font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-left:6px}
+</style>
+<style>
+.videos{margin-top:12px;padding-top:10px;border-top:1px dashed var(--rule);font-family:var(--sans)}
+.videos-label{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.7rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.videos-label svg{width:14px;height:14px;flex:none;fill:currentColor}
+.videos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.videos li{min-width:0;max-width:100%}
+.vchip{display:flex;align-items:center;gap:10px;min-height:44pt;max-width:100%;padding:6px 14px 6px 8px;
+  border-radius:12px;text-decoration:none;background:var(--pill);color:var(--pill-ink);
+  border:1px solid var(--pill-border);transition:background .15s,color .15s,border-color .15s}
+.vchip .vplay{flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);
+  display:inline-flex;align-items:center;justify-content:center}
+.vchip .vplay svg{width:12px;height:12px;fill:#fff;margin-left:2px}
+.vchip .vtxt{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.vchip .vtitle{font-size:.86rem;font-weight:600;overflow-wrap:anywhere}
+.vchip .vhost{font-size:.7rem;color:var(--muted)}
+.vchip:hover,.vchip:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+@media (prefers-color-scheme:dark){.vchip .vplay svg{fill:var(--card)}}
+</style>
+<style>
+/* periodico: newspaper look */
+:root{--paper:#f2ebda;--nav-bg:rgba(242,235,218,.94);--np-rule:#c9bda4;--np-name:"Old English Text MT","Goudy Text MT",Didot,"Bodoni 72","Bodoni MT","Big Caslon",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--paper:#131211;--nav-bg:rgba(19,18,17,.94);--np-rule:#3b3732}}
+.masthead{padding:20px 0 0}
+.masthead .wrap{display:flex;flex-direction:column}
+.masthead .kicker{order:0;font:900 clamp(2.1rem,8.6vw,4.4rem)/1.05 var(--np-name);letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:0 0 12px}
+.masthead h1{order:1;font-size:1.05rem;line-height:1.3;font-weight:700;border-top:1px solid var(--ink);padding:8px 0 0}
+.masthead .dek+.meta{order:2;margin:4px 0 0;padding:0 0 8px;border-bottom:3px double var(--ink)}
+.masthead .dek{order:3;margin-top:10px;font-size:1rem}
+.masthead .meta+.meta{order:4;margin-top:4px}
+.rule-double{display:none}
+.toc{border-bottom:1px solid var(--np-rule)}
+.toc a,.pill,.today,.smap,.story,.section,.vchip{border-radius:3px}
+.toc a{background:none}
+main{padding-top:16px}
+.section{background:none;border:0;box-shadow:none;padding:0;margin:0 0 30px}
+.section-head{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin-bottom:14px}
+.section-head h2{text-transform:uppercase;letter-spacing:.06em;font-size:1.35rem}
+.section-head h2::before{display:none}
+.story{display:block;background:none;border:0;border-bottom:1px solid var(--np-rule);padding:0 0 14px}
+.story:last-child{border-bottom:0}
+.story.lead{background:none}
+.story:target{box-shadow:none;outline:2px solid var(--accent);outline-offset:4px}
+.story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+.story h3{font-weight:800;letter-spacing:-.005em}
+.story.lead h3{font-size:clamp(1.35rem,3.4vw,2.1rem);line-height:1.15}
+main>.section:first-child .lead h3+p:not([class])::first-letter,main>.section:first-child .lead .summary-label+p::first-letter{float:left;font-size:3.3em;line-height:.8;margin:.07em .07em 0 0;font-weight:700;color:var(--ink)}
+footer{border-top:3px double var(--ink)}
+@media (min-width:860px){
+.stories{display:block;columns:2;column-gap:34px;column-rule:1px solid var(--np-rule)}
+.story{break-inside:avoid;margin:0 0 14px}
+.story.lead,.story.span{column-span:all;border-bottom:1px solid var(--ink);padding-bottom:18px;margin-bottom:16px}
+.story.lead p:not([class]){columns:2 19em;column-gap:34px;column-rule:1px solid var(--np-rule)}
+}
+@media (min-width:1200px){.wrap{max-width:1240px}.stories{columns:3}.stories:not(:has(>:nth-child(3))){columns:2}}
+</style>
+</head>
+<body id="top">
+<header class="masthead">
+<div class="wrap">
+<p class="kicker">Noticias del pasado</p>
+<h1>Viernes 11 de diciembre de 2026</h1>
+<p class="dek">Lo que importaba hace 1 mes, 1 año, 5 y 10 años, y cómo se conecta con hoy.</p>
+<p class="meta"><span>12 noticias</span><span>4 épocas</span><span>0 fuentes enlazadas</span></p>
+<p class="meta"><span><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px">← Volver al inicio</a></span></p>
+</div>
+</header>
+<hr class="rule-double">
+<nav class="toc" id="indice" aria-label="Índice de secciones">
+<div class="wrap"><span class="label">Índice</span><a href="#hace-1-mes">Hace 1 mes<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-1-ano">Hace 1 año<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-5-anos">Hace 5 años<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-10-anos">Hace 10 años<span class="count" aria-label="3 noticias">3</span></a></div>
+</nav>
+<main class="wrap">
+<section class="section" id="hace-1-mes" data-section="Hace 1 mes" aria-labelledby="h-hace-1-mes">
+<header class="section-head">
+<h2 id="h-hace-1-mes">Hace 1 mes<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-mes-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Novaya Gazeta, Russia&#x27;s last major independent newspaper, shuts down</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>9 November 2026</strong>, Novaya Gazeta held its last editorial meeting in its Moscow office on Potapovsky Lane and closed after 33 years. The paper said it was closing under pressure from the authorities and the security services. A &quot;foreign agent&quot; designation had forced it to leave its office. Mikhail Gorbachev co-founded the paper with money from his Nobel Peace Prize. Seven of its journalists have been murdered since 2000, including Anna Politkovskaya, and its long-time editor Dmitry Muratov shared the 2021 Nobel Peace Prize. Editor-in-chief Sergey Sokolov led the final meeting, and Muratov helped pack up. Staff took down the portraits of their murdered colleagues and left to applause and cries of &quot;Thank you!&quot; from readers outside. &quot;The newspaper no longer exists. But the journalists are still here,&quot; Sokolov said. The Kremlin called the closure &quot;a normal process of turnover.&quot;</p>
+<p>Sources: <a class="inline-link" href="https://meduza.io/en/feature/2026/11/10/novaya-gazeta-closes-after-33-years-under-state-pressure-as-staff-take-down-portraits-of-six-murdered-colleagues-and-leave-their-moscow-office-to-cries-of-thank-you" target="_blank" rel="noopener noreferrer">Meduza</a> · <a class="inline-link" href="https://www.reuters.com/world/europe/lights-go-out-russias-novaya-gazeta-independent-newspaper-known-its-fearless-2026-11-09/" target="_blank" rel="noopener noreferrer">Reuters</a> · <a class="inline-link" href="https://www.cbc.ca/news/world/novoya-gazeta-russia-media-newspaper-closes-putin-9.7414787" target="_blank" rel="noopener noreferrer">CBC News</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/Novaya_Gazeta" target="_blank" rel="noopener noreferrer">Wikipedia</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The reporting holds up. The closure is final inside Russia, where the paper had already lost its media license in 2022 and had published online only since then. Novaya Gazeta Europe, the separate exile publication started in Latvia in 2022, is expected to keep publishing, and Sokolov said the staff would look for &quot;far more ways to exist than the Russian authorities can handle.&quot; Muratov, now labelled a foreign agent himself, remains in Russia. With the paper gone, no major independent newspaper is still publishing openly from inside Russia.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=IdS0XQEM2Lo" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">&quot;They chose to strangle us&quot;: famous Russian newspaper forced to shut</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>One bad router install grounds every flight in the United States</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>13 November 2026</strong>, a communications failure first reported around Chicago spread to 17 of the 22 U.S. en-route air traffic control centers, which cover the country&#x27;s high-altitude airspace. At 20:54 UTC, the Federal Aviation Administration closed the National Airspace System &quot;for reasons of safety.&quot; For about four and a half hours, nearly 3,500 scheduled flights were held on the ground, and flights to Toronto and Montréal from the U.S. were stopped too. Officials said a network device was flooding the FAA&#x27;s telecom network with &quot;1,000 connection attempts every 4 to 5 seconds,&quot; which disrupted radio and radar feeds. In the first hours, Homeland Security Secretary Markwayne Mullin did not rule out a newly expanded AI traffic-management system. The FAA denied any link.</p>
+<p>Sources: <a class="inline-link" href="https://www.cnn.com/2026/11/30/us/cause-faa-systems-failure" target="_blank" rel="noopener noreferrer">CNN: cause detailed</a> · <a class="inline-link" href="https://abcnews.com/US/faa-chief-bad-installation-router-led-nationwide-ground/story?id=138570563" target="_blank" rel="noopener noreferrer">ABC News</a> · <a class="inline-link" href="https://www.forbes.com/sites/suzannerowankelleher/2026/12/01/faa-chief-bad-installation-of-router-led-to-nationwide-ground-stop-last-month/" target="_blank" rel="noopener noreferrer">Forbes</a> · <a class="inline-link" href="https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/" target="_blank" rel="noopener noreferrer">Ars Technica</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/2026_FAA_nationwide_ground_stop" target="_blank" rel="noopener noreferrer">Wikipedia</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Early reports pointed to an upgrade at a facility moving from copper to fiber, and they were broadly right. On 1 December, FAA Administrator Bryan Bedford told a House subcommittee that an L3Harris technician in El Dorado, Arkansas, had &quot;forced through&quot; the setup of a new router on a fiber line that had a fault. That set off a &quot;firestorm&quot; of signalling on a backup copper line. About 60 similar routers have since had the function turned off. Forbes reports that the stop caused four days of cancellations and cost billions. Ars Technica argues that the fix misses the bigger problem: weak FAA oversight of contractors on an air traffic system that still runs partly on 1960s copper. A GAO report had warned about that two months before the outage.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=Yy6S3uozVsE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">FAA leader says nationwide ground stop was caused by bad installation of new router</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=BawKxUIIqmQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">FAA Ends Nationwide Ground Stop: Full Press Conference</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Salvadoran troops push into gang territory in Port-au-Prince</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>12 November 2026</strong>, Haitian and Salvadoran soldiers took the Stade Sylvio Cator, the national stadium in Port-au-Prince, after two years of gang control. It was a milestone in an intervention Nayib Bukele began on 21 October. Gangs had ambushed and kidnapped four Salvadoran aviation technicians serving with the UN-backed Gang Suppression Force (GSF), and Bukele promised to &quot;finish&quot; Haiti&#x27;s gangs if the four were not returned alive. By November, El Salvador had 2,000–2,500 troops in Haiti, more than the entire 1,500-strong GSF, which was meant to have 5,500. The U.S., Colombia and the Dominican Republic helped move them. On 8 November, an operation destroyed what was said to be the headquarters of 400 Mawozo leader Wilson Joseph. ACLED counted at least 100 people killed by 11 November.</p>
+<p>Sources: <a class="inline-link" href="https://en.wikipedia.org/wiki/Salvadoran_military_intervention_in_Haiti" target="_blank" rel="noopener noreferrer">Wikipedia: Salvadoran intervention in Haiti</a> · <a class="inline-link" href="https://www.infobae.com/el-salvador/2026/12/11/fuerza-antipandillas-en-haiti-recuerda-a-cuatro-tecnicos-salvadorenos-desaparecidos-tras-una-emboscada/" target="_blank" rel="noopener noreferrer">Infobae (Spanish), 11 Dec 2026</a> · <a class="inline-link" href="https://www.reuters.com/world/americas/salvadoran-troops-haiti-secure-strategic-facilities-gangs-2026-12-03/" target="_blank" rel="noopener noreferrer">Reuters, 3 Dec 2026</a> · <a class="inline-link" href="https://apnews.com/article/el-salvador-haiti-bukele-gangs-hostages-822efd292abcd7caa13cf085956f93cc" target="_blank" rel="noopener noreferrer">AP</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The operation is still under way, and its stated goal has not been met. On 10 December, El Salvador&#x27;s National Aviation Day, the GSF issued a statement about the four technicians, who are still missing. Nothing has been said publicly about their whereabouts since the 18 October ambush. Salvadoran forces keep taking ground: Reuters reported on 3 December that they had secured a strategic base near the capital. Bukele has said his troops will leave once the technicians are recovered, but Haiti&#x27;s government has asked for the mission to be widened. Critics call it an invasion, which both governments deny.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=QIoaWf84oSU" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Salvadoran troops just bombed a Haitian gang leader&#x27;s house. Why?</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=idJ7_z1y_Dk" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Why El Salvador Just Sent 2,000 Troops Into Haiti</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-1-ano" data-section="Hace 1 año" aria-labelledby="h-hace-1-ano">
+<header class="section-head">
+<h2 id="h-hace-1-ano">Hace 1 año<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-ano-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Gunmen kill 15 at a Hanukkah celebration on Bondi Beach</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>14 December 2025</strong>, two gunmen opened fire on about 1,000 people at a Hanukkah celebration in Archer Park at Bondi Beach in Sydney. Police say they were Sajid Akram and his son Naveed. Fifteen people aged 10 to 87 were killed and about 40 were wounded. Homemade bombs thrown into the crowd failed to go off. Six bystanders confronted the attackers, and three of them were killed. Police shot both gunmen, killing Sajid. The attack was declared an Islamic State-inspired terrorist act aimed at Jewish Australians, and IS claimed it.</p>
+<p>Sources: <a class="inline-link" href="https://www.theguardian.com/australia-news/2026/dec/07/a-year-on-from-the-bondi-massacre-its-still-unclear-whether-naveed-akram-will-stand-trial-ntwnfb" target="_blank" rel="noopener noreferrer">The Guardian, 7 Dec 2026</a> · <a class="inline-link" href="https://www.cdpp.gov.au/prosecution-naveed-akram" target="_blank" rel="noopener noreferrer">CDPP: Prosecution of Naveed Akram</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/Royal_Commission_on_Antisemitism_and_Social_Cohesion" target="_blank" rel="noopener noreferrer">Wikipedia: Royal Commission</a> · <a class="inline-link" href="https://www.afr.com/politics/a-year-on-from-bondi-minns-praised-on-safety-but-faces-gun-laws-fight-20261211-p61lbg" target="_blank" rel="noopener noreferrer">AFR, 11 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>A year on, Naveed Akram faces 78 charges, including 15 murders, 43 attempted murders and a terrorist act. He appears only by video link from Goulburn&#x27;s Supermax prison and has still not entered a plea, so it is unclear whether there will be a trial. Police documents allege that the pair &quot;meticulously planned&quot; the attack for months. The Royal Commission on Antisemitism and Social Cohesion was set up in January 2026 under former High Court Justice Virginia Bell. Its interim report made 14 counter-terrorism recommendations, and its final report is due on 14 December, the anniversary. New South Wales&#x27;s post-Bondi gun law reforms are now a fierce political fight. The bystander hailed as a hero, Ahmed al Ahmed, published his account in November 2026.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=pHnaHHC8Q9c" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Tracking the Bondi shooters&#x27; path to radicalisation and terrorism</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=kiw0OL3waUM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">How I Survived the Bondi Chanukah Massacre</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>José Antonio Kast wins Chile&#x27;s presidency in a landslide</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>14 December 2025</strong>, Chileans elected José Antonio Kast president in a runoff against the Communist Party&#x27;s Jeannette Jara. He won 58.17% of valid votes, the largest share since Chile returned to democracy, and carried every region. It was Kast&#x27;s third try: he lost the 2021 runoff to Gabriel Boric. He ran on crime, migration and the economy, and became Chile&#x27;s most right-wing leader since Pinochet.</p>
+<p>Sources: <a class="inline-link" href="https://www.aljazeera.com/news/2025/12/14/far-right-candidate-jose-antonio-kast-wins-chiles-presidential-election" target="_blank" rel="noopener noreferrer">Al Jazeera, 14 Dec 2025</a> · <a class="inline-link" href="https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast" target="_blank" rel="noopener noreferrer">The Guardian, 10 Dec 2026</a> · <a class="inline-link" href="https://elpais.com/chile/2026-12-09/jose-antonio-kast-nombra-a-un-ministro-de-vivienda-independiente-y-vuelve-a-prescindir-de-los-partidos-de-derecha.html" target="_blank" rel="noopener noreferrer">El País (Spanish)</a> · <a class="inline-link" href="https://www.intellinews.com/chile-s-kast-wins-cross-party-backing-for-2027-budget-after-restoring-social-spending-489078/" target="_blank" rel="noopener noreferrer">bne IntelliNews</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Kast took office on 11 March 2026. Nine months later, The Guardian reports that his poll ratings are among the lowest of his term, with fuel price rises, spending cuts and inflation driving protests by groups as different as truckers and students. A November march in Santiago was met with water cannon. On 9 December, he fired his housing minister, Iván Poduje, after a public clash with the budget office. He again picked an independent rather than someone from the right-wing parties. Without a majority in Congress, he won cross-party backing for the 2027 budget only after restoring some social spending. Boric now criticises him from the opposition (see &quot;About 5 years ago&quot;).</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=Y0kKpyMwXIU" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Far-right Jose Antonio Kast elected Chile&#x27;s next president, defeating leftist Jara</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=44wN9EGYgQI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Far-right candidate Jose Antonio Kast wins Chile&#x27;s presidential election</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Belarus frees Nobel laureate Ales Bialiatski and 122 others</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>13 December 2025</strong>, Belarus released 123 political prisoners after the United States lifted some sanctions. They included Nobel Peace laureate Ales Bialiatski, founder of the Viasna human rights centre, and Maria Kalesnikava, a leader of the 2020 protests who famously tore up her passport rather than be expelled. The prisoners were handed over through Ukraine and sent on to Lithuania and Poland. Kalesnikava then went to Germany at Berlin&#x27;s invitation.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.co.uk/news/articles/cvg1r89m6g7o" target="_blank" rel="noopener noreferrer">BBC News, Dec 2025</a> · <a class="inline-link" href="https://en.belsat.eu/96976700/belaruss-example-is-instructive-for-all-european-countries-ales-bialiatski-on-human-rights-day" target="_blank" rel="noopener noreferrer">Belsat, 10 Dec 2026</a> · <a class="inline-link" href="https://racyja.com/by/hramadstva/u-belarusi-na-kanec-listapada-zastavalisja-za-kratami-882-palitvjazni/" target="_blank" rel="noopener noreferrer">Radio Racyja (Belarusian): 882 political prisoners</a> · <a class="inline-link" href="https://reform.news/en/bialiatski-belarusian-issue-must-be-discussed-with-democratic-forces-representatives-in-any-possible-peace-talks/" target="_blank" rel="noopener noreferrer">Reform.news</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The deal worked, but only in part. Bialiatski now heads his own foundation, which launched its first scholarship program on 10 December 2026. On Human Rights Day, he said any peace talks involving the region must include Belarus&#x27;s democratic forces. Kalesnikava, a flautist, was due to perform in Berlin this spring. Repression goes on: rights monitors counted <strong>882 political prisoners</strong> still held at the end of November 2026. Viasna has also explained why fewer new political prisoners are being recognised, and Belsat and others question whether releases mean any real change.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=G6vIRpl-9Vw" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Nobel laureate Bialiatski tells of Belarus prison ordeal in first interview since release</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=tllHDNAwiZE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Nobel Prize laureate Bialiatski speaks in Lithuania after his release from Belarus</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-5-anos" data-section="Hace 5 años" aria-labelledby="h-hace-5-anos">
+<header class="section-head">
+<h2 id="h-hace-5-anos">Hace 5 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-5-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Log4Shell sets the internet on fire</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>9–10 December 2021</strong>, a flaw in Log4j, the Java logging library used across the world&#x27;s software, became public and got the identifier CVE-2021-44228. An attacker could take over a server just by getting it to log a crafted text string. Alibaba Cloud&#x27;s Chen Zhaojun had reported the bug privately on 24 November. It had sat unnoticed in the code since 2013. Apache rated it 10 out of 10, the highest severity, and attacks started within hours. CISA director Jen Easterly called it one of the most serious flaws she had seen in her career.</p>
+<p>Sources: <a class="inline-link" href="https://en.wikipedia.org/wiki/Log4Shell" target="_blank" rel="noopener noreferrer">Wikipedia: Log4Shell</a> · <a class="inline-link" href="https://www.itpro.com/cybersecurity/one-in-ten-log4j-core-downloads-are-still-vulnerable" target="_blank" rel="noopener noreferrer">IT Pro, 8 Dec 2026</a> · <a class="inline-link" href="https://www.cbsnews.com/news/log4j-vulnerability-breach-patch/" target="_blank" rel="noopener noreferrer">CBS News</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The predictions of a long tail were accurate. In 2022, the U.S. Cyber Safety Review Board&#x27;s first report called Log4Shell an &quot;endemic&quot; vulnerability that would last for years. Five years on, Sonatype reports (8 December 2026) that <strong>10.3% of log4j-core downloads are still vulnerable versions</strong>. The crisis drove the push for software bills of materials (SBOMs), funding for open-source security, and today&#x27;s focus on software supply-chain security. It also showed how much of the internet depends on a few unpaid volunteer maintainers.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=XxC5XblLhPw" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">LOG4J vulnerability the most serious I&#x27;ve seen in my decades-long career: CISA director</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=LRtYMng9EoU" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Security flaw in software threatens millions of users, cybersecurity experts warn</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=uyq8yxWO1ls" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Log4J Vulnerability (Log4Shell) Explained, for Java developers</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Gabriel Boric, 35, beats Kast for Chile&#x27;s presidency</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>19 December 2021</strong>, former student leader Gabriel Boric beat José Antonio Kast in Chile&#x27;s runoff with about 56% of the vote. At 35, he became the country&#x27;s youngest president. His win capped the movement that began with the 2019 unrest. He promised a new constitution, pension reform and a bigger welfare state, and he named the first cabinet in the Americas with a majority of women.</p>
+<p>Sources: <a class="inline-link" href="https://en.wikipedia.org/wiki/Gabriel_Boric" target="_blank" rel="noopener noreferrer">Wikipedia: Gabriel Boric</a> · <a class="inline-link" href="https://www.latercera.com/politica/noticia/complicidad-bromas-y-criticas-a-kast-el-nuevo-encuentro-de-boric-y-bachelet-a-dias-de-su-cara-a-cara-con-la-oposicion/" target="_blank" rel="noopener noreferrer">La Tercera (Spanish), Dec 2026</a> · <a class="inline-link" href="https://en.cibercuba.com/noticias/2026-11-21-u1-e208512-s27061-nid346339-expresidente-chileno-gabriel-boric-cuba-democracia" target="_blank" rel="noopener noreferrer">CiberCuba, Nov 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Boric&#x27;s term was mixed. Voters rejected the proposed new constitution by 62% in 2022, and his flagship pension and tax reforms stalled. He did pass a 40-hour work week and raise the minimum wage. In March 2026, he handed the presidency to Kast, the man he had beaten, after Kast&#x27;s 2025 landslide. Now 40, Boric has become a leading opposition voice. In November, he said &quot;Cuba is not a democracy.&quot; This week, he appeared with Michelle Bachelet at a seminar where he argued against Chile joining the &quot;Shield of the Americas&quot; (Escudo de las Américas).</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=lNTKpm47n8Q" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Leftist Boric wins Chile presidential election after far-right rival Kast concedes defeat</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=hxJ0kR4-T4E" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Primer discurso del presidente electo Gabriel Boric Font</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=ojdwnryt6C4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Gabriel Boric wins Chile&#x27;s presidential election</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Libya&#x27;s first presidential election collapses two days before the vote</h3>
+<p class="summary-label">Qué pasó</p>
+<p>Libya was meant to hold its first-ever presidential election on <strong>24 December 2021</strong>, under a UN-backed plan to reunite a country split between rival governments in Tripoli and the east. On 22 December, the electoral commission said the vote could not go ahead. Disputes over the legal basis and over contested candidates, including Muammar Gaddafi&#x27;s son Saif al-Islam, eastern commander Khalifa Haftar and interim prime minister Abdul Hamid Dbeibah, had left it unworkable.</p>
+<p>Sources: <a class="inline-link" href="https://www.aljazeera.com/news/2021/12/23/why-libya-election-got-postponed" target="_blank" rel="noopener noreferrer">Al Jazeera, Dec 2021</a> · <a class="inline-link" href="https://www.reuters.com/world/africa/why-libyas-election-has-collapsed-what-comes-next-2021-12-22/" target="_blank" rel="noopener noreferrer">Reuters explainer, Dec 2021</a> · <a class="inline-link" href="https://libyaobserver.ly/news/libyan-hor-endorses-roadmap-emanating-66-joint-committee" target="_blank" rel="noopener noreferrer">Libya Observer: HoR roadmap</a> · <a class="inline-link" href="https://libyaobserver.ly/news/dbeibah-announces-four-track-plan-hold-legislative-elections-june" target="_blank" rel="noopener noreferrer">Libya Observer: Dbeibah plan</a> · <a class="inline-link" href="https://www.securitycouncilreport.org/monthly-forecast/2026-12/libya-72.php" target="_blank" rel="noopener noreferrer">Security Council Report, Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Five years later, the vote has still not been held. Dbeibah, who was supposed to be a caretaker until the election, still governs from Tripoli, and the eastern-based House of Representatives backs a rival camp. This week brought another round of plans. On 8 December, the House endorsed a roadmap from a joint &quot;6+6&quot; committee with the High Council of State, and the UN mission welcomed its approval of a &quot;4+4&quot; election agreement. Dbeibah proposed his own four-track plan for parliamentary elections in June 2027, and he dismissed the House&#x27;s move to appoint a new government as a &quot;failed manoeuvre.&quot; Libyans have heard such timetables many times before.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=xTZisjbx98k" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Libya&#x27;s 1st presidential election gets postponed</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-10-anos" data-section="Hace 10 años" aria-labelledby="h-hace-10-anos">
+<header class="section-head">
+<h2 id="h-hace-10-anos">Hace 10 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-10-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>South Korea&#x27;s parliament impeaches Park Geun-hye</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>9 December 2016</strong>, after weeks of huge candlelight protests over the Choi Soon-sil influence-peddling scandal, South Korea&#x27;s National Assembly voted 234 to 56 to impeach President Park Geun-hye. The vote was secret, but the numbers showed that many lawmakers from her own Saenuri party had voted against her. Prime Minister Hwang Kyo-ahn became acting president.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/world-asia-38259984" target="_blank" rel="noopener noreferrer">BBC News, 2016</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/Impeachment_of_Park_Geun-hye" target="_blank" rel="noopener noreferrer">Wikipedia: Impeachment of Park Geun-hye</a> · <a class="inline-link" href="https://en.sedaily.com/politics/2026/11/14/park-geun-hye-urges-focus-on-livelihoods-at-fathers-birth" target="_blank" rel="noopener noreferrer">Seoul Economic Daily, Nov 2026</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions" target="_blank" rel="noopener noreferrer">Al Jazeera, 4 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>On 10 March 2017, the Constitutional Court removed Park 8–0. She was jailed, and her sentences finally totalled 22 years. President Moon Jae-in pardoned her in December 2021. Now 74, she lives quietly and appears in public occasionally. On 14 November 2026, she spoke at the 109th anniversary of her father Park Chung-hee&#x27;s birth and urged politicians to focus on people&#x27;s livelihoods. Yoon Suk-yeol was a key prosecutor in her case and later became president. He was removed in April 2025 over his martial-law decree and is now serving a life sentence for insurrection. On 4 December, an appeals court cut his separate sentence for ordering drone incursions into North Korea from 30 years to 23. South Korea has now removed two presidents in a decade by the same constitutional process.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=In6tYz168QA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">The fall of Park Geun-hye</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=lxZCigbWe0k" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">S. Korea parliament votes to impeach president</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=NjcPpCGI_pE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">South Korean Parliament Votes in Favor of Impeaching President Park Geun-hye</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>A suicide bomber kills 29 at Cairo&#x27;s Coptic cathedral complex</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>11 December 2016</strong>, during Sunday mass, a suicide bomber blew himself up in the women&#x27;s section of St. Peter and St. Paul&#x27;s Church (El-Botroseya), next to St. Mark&#x27;s Cathedral in Cairo, the seat of the Coptic Pope. Twenty-nine people were killed and 47 were injured. President Abdel Fattah el-Sisi named the bomber as 22-year-old Mahmoud Shafiq Mohammed Mustafa, and the Islamic State claimed the attack.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/world-middle-east-38280627" target="_blank" rel="noopener noreferrer">BBC News, 2016</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/Botroseya_Church_bombing" target="_blank" rel="noopener noreferrer">Wikipedia: Botroseya Church bombing</a> · <a class="inline-link" href="https://cloudflare.egyptindependent.com/tag/al-botroseya-church/" target="_blank" rel="noopener noreferrer">Egypt Independent: military court verdict</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The bombing began a wave of IS attacks on Egypt&#x27;s Christians. The Palm Sunday church bombings in Tanta and Alexandria followed in April 2017, and Egypt declared a state of emergency that lasted until October 2021. In 2018, a military court sentenced 17 people to death over the church bombings. Rights groups criticised those trials. Sisi is still president, re-elected in 2023, and Pope Tawadros II still leads the Coptic Church. Large attacks on Copts have become rarer since IS&#x27;s Sinai branch was weakened, but Copts say everyday discrimination and local sectarian violence continue.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=ds0IU18mavs" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Cairo attack: 25 dead, dozens wounded in Coptic cathedral bombing</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=RXz0zvhRCMI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Cairo Cathedral Explosion CAUGHT ON CAMERA</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=2SU6tMk73hs" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Explosion inside Cairo&#x27;s Coptic cathedral claims over 20 lives</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Yahoo reveals a second, even bigger hack: over 1 billion accounts</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>14 December 2016</strong>, three months after disclosing a 2014 breach of 500 million accounts, Yahoo said a separate attack in August 2013 had stolen data from more than 1 billion accounts. The stolen data included names, phone numbers, birth dates, hashed passwords and security questions. It was the largest known breach in history. The news came in the middle of Verizon&#x27;s planned $4.8 billion purchase of Yahoo&#x27;s core business.</p>
+<p>Sources: <a class="inline-link" href="https://en.wikipedia.org/wiki/Yahoo_data_breaches" target="_blank" rel="noopener noreferrer">Wikipedia: Yahoo data breaches</a> · <a class="inline-link" href="https://techcrunch.com/2016/12/14/yahoo-discloses-hack-of-1-billion-accounts/" target="_blank" rel="noopener noreferrer">TechCrunch, 14 Dec 2016</a> · <a class="inline-link" href="https://www.bloomberg.com/news/articles/2017-10-03/yahoo-says-all-3-billion-users-probably-affected-by-2013-breach" target="_blank" rel="noopener noreferrer">Bloomberg, 2017</a> · <a class="inline-link" href="https://www.fastcompany.com/91651705/marissa-mayer-dazzle" target="_blank" rel="noopener noreferrer">Fast Company, Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The first reports understated it. In October 2017, Yahoo admitted that the 2013 breach had hit <strong>all 3 billion</strong> of its accounts. Verizon cut its price by $350 million and closed the deal in 2017. The SEC fined the company&#x27;s successor $35 million in 2018 for failing to disclose the 2014 breach. The U.S. indicted two Russian FSB officers and two hackers over the 2014 attack, and the Canadian hacker Karim Baratov got five years. The 2013 attacker has never been publicly identified. Verizon sold Yahoo to Apollo in 2021. Then-CEO Marissa Mayer now runs Dazzle, an AI assistant that learns from users&#x27; photos. The case helped shape today&#x27;s stricter rules on breach disclosure.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=xJax2kXCiiA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Yahoo&#x27;s Latest Breach and What it Means for Verizon</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+Fuente: <code>2026-12-11.md</code><br>
+Investigado por Past Minerva&#x27;s owl · Generado el 11 de diciembre de 2026, 09:21 (hora de Bogotá, UTC−5)
+</div>
+</footer>
+<script>
+(function(){
+  // Back-to-top: smooth scroll without leaving #top in the URL.
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a.top');
+    if(!a)return;
+    e.preventDefault();
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+    if(history.replaceState)history.replaceState(null,'',location.pathname+location.search);
+  });
+})();
+</script>
+</body>
+</html>
