@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)">
+<title>Noticias del pasado — Martes 15 de diciembre de 2026</title>
+<style>
+:root{
+  --paper:#f6f3ec; --card:#ffffff; --ink:#1c1a17; --ink-2:#3b3731; --muted:#6f695f;
+  --rule:#e3ddd1; --rule-strong:#1c1a17; --accent:#a3161b; --accent-soft:#f7e4e1;
+  --pill:#f3efe6; --pill-ink:#36322b; --pill-border:#e1dacb; --nav-bg:rgba(246,243,236,.92);
+  --shadow:0 1px 2px rgba(28,26,23,.05),0 6px 20px rgba(28,26,23,.05);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Georgia","Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#131211; --card:#1c1b19; --ink:#efebe3; --ink-2:#d6d0c5; --muted:#a39c90;
+    --rule:#2f2c28; --rule-strong:#efebe3; --accent:#ff7a6b; --accent-soft:#3a201d;
+    --pill:#262421; --pill-ink:#e6e0d5; --pill-border:#38342f; --nav-bg:rgba(19,18,17,.9);
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:17px;line-height:1.6;text-rendering:optimizeLegibility}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+/* masthead */
+.masthead{padding:34px 0 18px;text-align:center}
+.masthead .kicker{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 10px}
+.masthead h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.08;margin:0;
+  font-weight:700;letter-spacing:-.01em}
+.masthead .dek{max-width:720px;margin:14px auto 0;color:var(--ink-2);font-style:italic;font-size:1.06rem}
+.masthead .meta{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:12px;
+  letter-spacing:.02em}
+.masthead .meta span+span::before{content:"·";margin:0 .55em;color:var(--rule)}
+.rule-double{border:0;border-top:3px double var(--rule-strong);margin:0;opacity:.85}
+/* table of contents */
+.toc{position:sticky;top:0;z-index:10;background:var(--nav-bg);
+  -webkit-backdrop-filter:saturate(1.4) blur(8px);backdrop-filter:saturate(1.4) blur(8px);
+  border-bottom:1px solid var(--rule)}
+.toc .wrap{display:flex;align-items:center;gap:8px;padding-top:10px;padding-bottom:10px;
+  overflow-x:auto;scrollbar-width:none}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc .label{font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--muted);font-weight:700;margin-right:4px;white-space:nowrap}
+.toc a{font-family:var(--sans);font-size:.85rem;text-decoration:none;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+  border:1px solid var(--rule);background:var(--card);color:var(--ink-2);transition:border-color .15s,color .15s}
+.toc a:hover,.toc a:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.toc .count{font-size:.72rem;font-weight:700;min-width:1.5em;text-align:center;padding:1px 6px;
+  border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+@media (min-width:900px){.toc .wrap{flex-wrap:wrap;justify-content:center}}
+/* sections */
+main{padding:26px 0 10px}
+.section{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);
+  padding:22px 22px 24px;margin:0 0 26px;scroll-margin-top:70px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  border-bottom:2px solid var(--rule-strong);padding-bottom:10px;margin-bottom:18px}
+.section-head h2{margin:0;font-size:1.65rem;line-height:1.15;letter-spacing:-.005em;
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.section-head h2::before{content:"";display:inline-block;width:10px;height:10px;
+  background:var(--accent);border-radius:2px;transform:translateY(-2px)}
+.section-head .sub{font-family:var(--sans);font-size:.78rem;color:var(--muted);font-weight:500;letter-spacing:.02em}
+.section-head .top{font-family:var(--sans);font-size:.75rem;color:var(--muted);text-decoration:none;white-space:nowrap}
+.section-head .top:hover{color:var(--accent)}
+.stories{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:860px){
+  .stories{grid-template-columns:1fr 1fr}
+  .story.lead,.story.span{grid-column:1/-1}
+}
+.story{position:relative;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;
+  border:1px solid var(--rule);border-radius:10px;padding:16px 18px 16px 14px;
+  background:var(--card);scroll-margin-top:80px;transition:border-color .15s,box-shadow .15s}
+.story:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.story .num{font-size:2rem;line-height:1;font-weight:700;color:var(--accent);min-width:1.3em;
+  text-align:right;font-variant-numeric:lining-nums tabular-nums;padding-top:2px}
+.story .body{min-width:0}
+.story h3{margin:0 0 6px;font-size:1.16rem;line-height:1.3;font-weight:700}
+.story.lead{background:linear-gradient(180deg,var(--accent-soft),transparent 70%),var(--card)}
+.story.lead .num{font-size:2.8rem}
+.story.lead h3{font-size:1.5rem;line-height:1.22}
+.story p{margin:0 0 8px;color:var(--ink-2)}
+.story.lead p{font-size:1.04rem}
+.story p:last-child{margin-bottom:0}
+.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:0;list-style:none}
+.pill{font-family:var(--sans);font-size:.74rem;font-weight:600;line-height:1.2;text-decoration:none;
+  display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
+  background:var(--pill);color:var(--pill-ink);border:1px solid var(--pill-border);
+  transition:background .15s,color .15s,border-color .15s}
+.pill::after{content:"↗";font-size:.85em;opacity:.55}
+.pill:hover,.pill:focus-visible{background:var(--accent);color:#fff;border-color:var(--accent);outline:none}
+.pill:hover::after{opacity:.9}
+.inline-link{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+a.xref{color:var(--accent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--accent)}
+/* tracked / un-numbered items */
+.items{display:grid;gap:12px}
+.item{border-left:3px solid var(--accent);padding:6px 4px 6px 16px}
+.item h3{margin:0 0 4px;font-size:1.1rem;line-height:1.3}
+.item p{margin:0 0 6px;color:var(--ink-2)}
+.item p:last-child{margin-bottom:0}
+.section .note,.section .para{color:var(--ink-2);margin:0 0 12px}
+.section .note{font-style:italic;color:var(--muted)}
+.section h4.sub-h{font-size:1.05rem;margin:18px 0 10px;font-family:var(--sans);
+  text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.section blockquote{margin:0 0 12px;padding:4px 14px;border-left:3px solid var(--rule);color:var(--ink-2);font-style:italic}
+.section hr{border:0;border-top:1px solid var(--rule);margin:16px 0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.section table{border-collapse:collapse;margin:0 0 12px;font-family:var(--sans);font-size:.85rem;display:block;overflow-x:auto}
+.section th,.section td{border:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}
+.section th{background:var(--pill)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+  background:var(--pill);padding:1px 5px;border-radius:4px}
+/* footer */
+footer{border-top:1px solid var(--rule);margin-top:10px;padding:18px 0 34px;text-align:center;
+  font-family:var(--sans);font-size:.76rem;color:var(--muted);line-height:1.7}
+footer code{font-size:.95em}
+/* small screens */
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 12px}
+  .masthead{padding:24px 0 14px}
+  .section{padding:16px 14px 18px;border-radius:12px;margin-bottom:18px}
+  .section-head h2{font-size:1.4rem}
+  .story{padding:14px 14px 14px 10px;gap:2px 10px}
+  .story .num{font-size:1.6rem}
+  .story.lead .num{font-size:2.1rem}
+  .story.lead h3{font-size:1.28rem}
+}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:10px}
+.foot .sources{margin:0}
+@media print{
+  .toc,.section-head .top{display:none}
+  body{background:#fff;color:#000}
+  .section,.story{box-shadow:none;break-inside:avoid}
+  .pill::after{content:" (" attr(href) ")";opacity:1}
+}/* design-review: review.css applied */
+/* design-review: iPhone readability + tap targets */
+@media (max-width:560px){
+  .story{display:block;padding:14px}
+  .story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+  .story h3{font-size:1.12rem}
+  .story.lead h3{font-size:1.3rem}
+  .story p{font-size:1.02rem;line-height:1.55}
+  .masthead h1{font-size:1.9rem}
+  .masthead .dek{font-size:1rem}
+}
+@media (pointer:coarse){
+  .pill{min-height:44px;padding:10px 14px;font-size:.82rem}
+  .toc a{min-height:44px}
+  .section-head .top{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+  a.xref{padding:6px 0}
+}
+.toc{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+@media (min-width:900px){.toc{-webkit-mask-image:none;mask-image:none}}
+.story{scroll-margin-top:72px}
+
+/* past-news additions */
+.era{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.story .orig-date{display:block;font-family:var(--sans);font-size:.78rem;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
+.story .orig-date time{color:var(--accent)}
+.story h3{overflow-wrap:anywhere}
+.today{margin:12px 0 4px;padding:12px 14px;border-radius:10px;background:var(--accent-soft);border-left:4px solid var(--accent)}
+.today .today-label{display:flex;align-items:center;gap:6px;margin:0 0 4px;font-family:var(--sans);font-size:.72rem;
+  font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.today .today-label::before{content:"↻";font-size:1rem;letter-spacing:0}
+.today p{margin:0;color:var(--ink)}
+.story .today p.today-label{font-size:.72rem;line-height:1.3;margin:0 0 4px;color:var(--accent)}
+.story .orig-date{font-size:.78rem!important}
+.story p.summary-label,.story.lead p.summary-label{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.foot .src-label{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);width:100%}
+.placeholder{outline:2px dashed #c08a00;outline-offset:2px;background:repeating-linear-gradient(135deg,transparent 0 8px,rgba(192,138,0,.08) 8px 16px)}
+.ph-banner{font-family:var(--sans);font-size:.8rem;text-align:center;padding:8px 12px;background:#fff3cd;color:#5c4300;border-bottom:1px solid #e6cf7a}
+@media (prefers-color-scheme:dark){.ph-banner{background:#3a2f0f;color:#f5dd94;border-color:#5c4a18}}
+.empty{font-family:var(--sans);color:var(--muted);font-style:italic;margin:0}
+/* index */
+.days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media (min-width:860px){.days{grid-template-columns:1fr 1fr}}
+.day a{display:block;min-height:44px;text-decoration:none;border:1px solid var(--rule);border-radius:10px;padding:14px;background:var(--card);transition:border-color .15s}
+.day a:hover,.day a:focus-visible{border-color:var(--accent);outline:none}
+.day .d{display:block;font-weight:700;font-size:1.12rem;line-height:1.3}
+.day .lead{display:block;color:var(--ink-2);font-size:.98rem;margin-top:4px}
+.day .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.day .chip{font-family:var(--sans);font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--pill);border:1px solid var(--pill-border);color:var(--pill-ink)}
+.day.latest a{background:linear-gradient(180deg,var(--accent-soft),transparent 80%),var(--card)}
+.day .new{font-family:var(--sans);font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-left:6px}
+</style>
+<style>
+.videos{margin-top:12px;padding-top:10px;border-top:1px dashed var(--rule);font-family:var(--sans)}
+.videos-label{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.7rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.videos-label svg{width:14px;height:14px;flex:none;fill:currentColor}
+.videos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.videos li{min-width:0;max-width:100%}
+.vchip{display:flex;align-items:center;gap:10px;min-height:44pt;max-width:100%;padding:6px 14px 6px 8px;
+  border-radius:12px;text-decoration:none;background:var(--pill);color:var(--pill-ink);
+  border:1px solid var(--pill-border);transition:background .15s,color .15s,border-color .15s}
+.vchip .vplay{flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);
+  display:inline-flex;align-items:center;justify-content:center}
+.vchip .vplay svg{width:12px;height:12px;fill:#fff;margin-left:2px}
+.vchip .vtxt{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.vchip .vtitle{font-size:.86rem;font-weight:600;overflow-wrap:anywhere}
+.vchip .vhost{font-size:.7rem;color:var(--muted)}
+.vchip:hover,.vchip:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+@media (prefers-color-scheme:dark){.vchip .vplay svg{fill:var(--card)}}
+</style>
+<style>
+/* periodico: newspaper look */
+:root{--paper:#f2ebda;--nav-bg:rgba(242,235,218,.94);--np-rule:#c9bda4;--np-name:"Old English Text MT","Goudy Text MT",Didot,"Bodoni 72","Bodoni MT","Big Caslon",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--paper:#131211;--nav-bg:rgba(19,18,17,.94);--np-rule:#3b3732}}
+.masthead{padding:20px 0 0}
+.masthead .wrap{display:flex;flex-direction:column}
+.masthead .kicker{order:0;font:900 clamp(2.1rem,8.6vw,4.4rem)/1.05 var(--np-name);letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:0 0 12px}
+.masthead h1{order:1;font-size:1.05rem;line-height:1.3;font-weight:700;border-top:1px solid var(--ink);padding:8px 0 0}
+.masthead .dek+.meta{order:2;margin:4px 0 0;padding:0 0 8px;border-bottom:3px double var(--ink)}
+.masthead .dek{order:3;margin-top:10px;font-size:1rem}
+.masthead .meta+.meta{order:4;margin-top:4px}
+.rule-double{display:none}
+.toc{border-bottom:1px solid var(--np-rule)}
+.toc a,.pill,.today,.smap,.story,.section,.vchip{border-radius:3px}
+.toc a{background:none}
+main{padding-top:16px}
+.section{background:none;border:0;box-shadow:none;padding:0;margin:0 0 30px}
+.section-head{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin-bottom:14px}
+.section-head h2{text-transform:uppercase;letter-spacing:.06em;font-size:1.35rem}
+.section-head h2::before{display:none}
+.story{display:block;background:none;border:0;border-bottom:1px solid var(--np-rule);padding:0 0 14px}
+.story:last-child{border-bottom:0}
+.story.lead{background:none}
+.story:target{box-shadow:none;outline:2px solid var(--accent);outline-offset:4px}
+.story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+.story h3{font-weight:800;letter-spacing:-.005em}
+.story.lead h3{font-size:clamp(1.35rem,3.4vw,2.1rem);line-height:1.15}
+main>.section:first-child .lead h3+p:not([class])::first-letter,main>.section:first-child .lead .summary-label+p::first-letter{float:left;font-size:3.3em;line-height:.8;margin:.07em .07em 0 0;font-weight:700;color:var(--ink)}
+footer{border-top:3px double var(--ink)}
+@media (min-width:860px){
+.stories{display:block;columns:2;column-gap:34px;column-rule:1px solid var(--np-rule)}
+.story{break-inside:avoid;margin:0 0 14px}
+.story.lead,.story.span{column-span:all;border-bottom:1px solid var(--ink);padding-bottom:18px;margin-bottom:16px}
+.story.lead p:not([class]){columns:2 19em;column-gap:34px;column-rule:1px solid var(--np-rule)}
+}
+@media (min-width:1200px){.wrap{max-width:1240px}.stories{columns:3}.stories:not(:has(>:nth-child(3))){columns:2}}
+</style>
+</head>
+<body id="top">
+<header class="masthead">
+<div class="wrap">
+<p class="kicker">Noticias del pasado</p>
+<h1>Martes 15 de diciembre de 2026</h1>
+<p class="dek">Lo que importaba hace 1 mes, 1 año, 5 y 10 años, y cómo se conecta con hoy.</p>
+<p class="meta"><span>12 noticias</span><span>4 épocas</span><span>0 fuentes enlazadas</span></p>
+<p class="meta"><span><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px">← Volver al inicio</a></span></p>
+</div>
+</header>
+<hr class="rule-double">
+<nav class="toc" id="indice" aria-label="Índice de secciones">
+<div class="wrap"><span class="label">Índice</span><a href="#hace-1-mes">Hace 1 mes<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-1-ano">Hace 1 año<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-5-anos">Hace 5 años<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-10-anos">Hace 10 años<span class="count" aria-label="3 noticias">3</span></a></div>
+</nav>
+<main class="wrap">
+<section class="section" id="hace-1-mes" data-section="Hace 1 mes" aria-labelledby="h-hace-1-mes">
+<header class="section-head">
+<h2 id="h-hace-1-mes">Hace 1 mes<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-mes-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Trump, Xi and Putin hold the first three-way summit, in Shenzhen</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>19 November 2026</strong>, on the sidelines of the APEC summit, Donald Trump, Xi Jinping and Vladimir Putin met together for the first time, for about 90 minutes at the Kylin Villa state guesthouse in Shenzhen. Putin had first proposed the format as a way to discuss Ukraine without Ukraine at the table, which led to comparisons with Yalta in Kyiv. Officials said beforehand that no big deals were expected, and the talks themselves were the main result. The three issued a four-point &quot;peace declaration&quot;: they pledged to reform the UN, to increase production and supply of refined petroleum products, to respect &quot;immunities of State officials&quot; from the International Criminal Court and similar bodies, and to hold a dialogue on reducing nuclear risks, restating that &quot;a nuclear war cannot be won and must never be fought.&quot; The text did not mention Ukraine. The ICC clause stood out because Putin is wanted by the court. &quot;We are really making history,&quot; Trump said.</p>
+<p>Sources: <a class="inline-link" href="https://www.rferl.org/a/trump-and-putin-hold-brief-apec-meeting/33901539.html" target="_blank" rel="noopener noreferrer">RFE/RL</a> · <a class="inline-link" href="https://thewire.in/world/full-text-what-china-russia-and-the-us-agreed-on-at-the-shenzhen-summit" target="_blank" rel="noopener noreferrer">The Wire: full text of the declaration</a> · <a class="inline-link" href="https://www.cnn.com/2026/11/19/politics/trump-putin-xi-meeting-takeaways" target="_blank" rel="noopener noreferrer">CNN takeaways</a> · <a class="inline-link" href="https://strategyinternational.org/2026/12/14/publication316/" target="_blank" rel="noopener noreferrer">Strategy International, 14 Dec 2026</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold" target="_blank" rel="noopener noreferrer">Al Jazeera, 12 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The early reporting holds up: it was a big moment for Xi and Putin, but it changed little on the ground. Russia launched a major attack on Ukraine soon after the declaration. A 14 December analysis notes that the nuclear dialogue is the most important opening, but the first real test will be a date, named participants and an agenda, and none has been made public. Ukraine diplomacy has moved through other channels. After Trump phoned Putin and Zelensky on 11 December, the two sides agreed short holiday truces (31 December–2 January and 6–8 January) and a 3,404-person prisoner swap, the largest of the war. Earlier truces have collapsed into mutual accusations of violations. On 14 December, Putin said Russia was ready to work with Ukraine, the U.S. and Europe on a settlement, but he still says he wants all of Zaporizhzhia and the rest of Donetsk.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=y3WfO4cu5f0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">What the historic Trump, Xi and Putin summit signals to the world</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=HXhZb8uFH9M" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">&quot;Unprepared&quot; Trump achieved little with Putin and Xi meeting</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=4HYwUno9s94" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Trump, Xi, and Putin in Shenzhen: A Conversation with Andrea Kendall-Taylor</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>The World Court rules that Myanmar committed genocide against the Rohingya</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>19 November 2026</strong>, the International Court of Justice ruled by nine votes to six in <em>The Gambia v. Myanmar</em> that Myanmar committed genocide against the Rohingya during the military&#x27;s 2017 &quot;clearance operations&quot; in northern Rakhine State. It was the first time the court has ever found a state responsible for genocide. The judges found that security forces killed Rohingya, caused them serious harm and imposed measures to prevent births, with intent to destroy a substantial part of the group. They rejected Myanmar&#x27;s argument that it was fighting insurgents. The court cited an estimated 10,000 dead and more than 700,000 who fled to Bangladesh. It also found that Myanmar failed to prevent and punish genocide and destroyed evidence in breach of a 2020 order. Myanmar was ordered to prosecute those responsible, allow a safe return, pay compensation and report back within two years. The ruling is final and cannot be appealed. Britain expelled Myanmar&#x27;s defence attaché the same day.</p>
+<p>Sources: <a class="inline-link" href="https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-pre-01-00-en.pdf" target="_blank" rel="noopener noreferrer">ICJ press release</a> · <a class="inline-link" href="https://news.un.org/en/story/2026/11/1168836" target="_blank" rel="noopener noreferrer">UN News</a> · <a class="inline-link" href="https://www.theguardian.com/world/2026/nov/19/genocide-rohingya-international-court-of-justice-ruling-myanmar" target="_blank" rel="noopener noreferrer">The Guardian</a> · <a class="inline-link" href="https://www.crisisgroup.org/qna/asia-pacific/myanmar/world-court-finds-myanmar-committed-genocide-against-rohingya" target="_blank" rel="noopener noreferrer">International Crisis Group Q&amp;A</a> · <a class="inline-link" href="https://thediplomat.com/2026/12/myanmars-rohingya-genocide-sadly-cloaked-in-jargon-and-polite-words/" target="_blank" rel="noopener noreferrer">The Diplomat, 14 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The judgment stands, but enforcement is the problem. The court tries states, not people, so no one will be arrested because of it. The man who commanded the 2017 operations, Min Aung Hlaing, is now Myanmar&#x27;s president. On 7 December, the UN Human Rights Council adopted a resolution without a vote that called on Myanmar to comply &quot;promptly and in good faith.&quot; His government rejected it as &quot;politically motivated.&quot; UN envoy Julie Bishop told the Security Council that the verdict is &quot;a test for this council,&quot; which is the only UN body that can enforce ICJ rulings. The ICC prosecutor&#x27;s request for an arrest warrant for Min Aung Hlaing, filed in late 2024, is still pending.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=lhsz1STj-io" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">ICJ rules genocide in Myanmar</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=koG_g0rQ2L4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">LIVE: ICJ verdict in Myanmar Rohingya genocide case</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=sD6mtlQzP18" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Myanmar&#x27;s Killing Fields</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Anthropic pulls off the biggest IPO in history</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>19 November 2026</strong>, Anthropic, the San Francisco maker of the Claude AI models, began trading on the Nasdaq under the ticker ANT. The night before, it had priced 980 million shares at $83, above its $70–78 range, raising $81.3 billion. That beat the record SpaceX set in June ($75 billion). With private placements to Google, Microsoft and Nvidia, NPR put the total raised at more than $107 billion. The shares opened 34% higher at $111.50, briefly valuing the five-year-old company at more than $2 trillion, and closed at $97.17, up 17%. Anthropic became the first major AI lab to go public. The listing came in a nervous week for AI stocks, days after Nvidia&#x27;s CEO Jensen Huang resigned in a spying scandal. The prospectus showed revenue of $16.2 billion in the first half of 2026, up from $4.6 billion for all of 2025, along with plans to spend nearly $1 trillion on chips and infrastructure through 2045.</p>
+<p>Sources: <a class="inline-link" href="https://apnews.com/article/anthropic-ipo-by-numbers-fdca56f1cda70c9908899057e7e591e6" target="_blank" rel="noopener noreferrer">AP: the IPO by the numbers</a> · <a class="inline-link" href="https://www.npr.org/2026/11/19/nx-s1-6042558/anthropic-ipo-breaks-records-100-billion" target="_blank" rel="noopener noreferrer">NPR</a> · <a class="inline-link" href="https://www.cbsnews.com/news/anthropic-ipo-nasdaq-debut-claude-ai/" target="_blank" rel="noopener noreferrer">CBS News</a> · <a class="inline-link" href="https://www.fool.com/investing/2026/12/14/dec-15-could-be-a-huge-day-for-anthropic-stock/" target="_blank" rel="noopener noreferrer">The Motley Fool, 14 Dec 2026</a> · <a class="inline-link" href="https://stockanalysis.com/stocks/ant/" target="_blank" rel="noopener noreferrer">StockAnalysis: ANT</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Investors who bought at the IPO price are well ahead. ANT closed at $123.21 on 14 December, about 48% above the $83 offer price. Today, 15 December, is the first test: up to 303 million shares held by insiders become free to sell, with more lockups ending in January and February. The banks that took Anthropic public now all rate it a Buy, but analysts note that they have an interest in the stock doing well. The debut eased fears of an AI bubble for now. Anthropic&#x27;s seven co-founders are each worth around $20 billion on paper.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=0U44ojvfBbA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Anthropic goes public on the Nasdaq with a historic $2 trillion debut</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.cnbc.com/video/2026/11/19/anthropic-breaks-record-for-largest-ipo-after-raising-over-81-billion.html" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Anthropic breaks record for largest IPO after raising over $81 billion</span><span class="vhost">cnbc.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=7JnAZS_iv88" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Anthropic Debuts on the Nasdaq in Record-Breaking IPO</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-1-ano" data-section="Hace 1 año" aria-labelledby="h-hace-1-ano">
+<header class="section-head">
+<h2 id="h-hace-1-ano">Hace 1 año<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-ano-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Rob Reiner and his wife Michele are killed at home, and their son is charged</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>14 December 2025</strong>, the director Rob Reiner, 78, and his wife, the photographer and producer Michele Singer Reiner, 70, were found stabbed to death in their home in Brentwood, Los Angeles. Their daughter Romy found her father&#x27;s body after a massage therapist got no answer at the door. That evening they were due to have dinner with Barack and Michelle Obama. Their son Nick, 32, who had spoken publicly for years about addiction and had been under a mental-health conservatorship in 2020–21, was arrested that night near the University of Southern California. He was charged with two counts of first-degree murder. Reiner made <em>This Is Spinal Tap</em>, <em>Stand by Me</em>, <em>The Princess Bride</em>, <em>When Harry Met Sally...</em> and <em>A Few Good Men</em>, and was a prominent liberal activist. Tributes came from across Hollywood and from three former presidents. Trump drew a backlash for attacking Reiner the day after his death.</p>
+<p>Sources: <a class="inline-link" href="https://en.wikipedia.org/wiki/Killing_of_Rob_and_Michele_Reiner" target="_blank" rel="noopener noreferrer">Wikipedia</a> · <a class="inline-link" href="https://www.cnn.com/2025/12/18/us/rob-michele-reiner-deaths-wwk" target="_blank" rel="noopener noreferrer">CNN, 18 Dec 2025</a> · <a class="inline-link" href="https://www.reuters.com/legal/litigation/prosecutors-will-not-seek-death-penalty-nick-reiner-2026-09-15/" target="_blank" rel="noopener noreferrer">Reuters: no death penalty</a> · <a class="inline-link" href="https://www.oxygen.com/crime-news/rob-reiner-michele-reiner-murders-insider-nick-reiners-life-in-prison" target="_blank" rel="noopener noreferrer">Oxygen, 14 Dec 2026</a> · <a class="inline-link" href="https://ca.rollingstone.com/tv-movies/nick-reiner-malpractice-lawsuit-psychiatrist-rob-michele/" target="_blank" rel="noopener noreferrer">Rolling Stone: planned malpractice suit</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Nick Reiner is awaiting trial in Los Angeles&#x27;s Twin Towers jail. He has pleaded not guilty. A grand jury indicted him in July 2026 on two counts of murder, with special circumstances of multiple murders and lying in wait. The indictment meant the evidence was not aired at a public preliminary hearing. In September, prosecutors said they would not seek the death penalty, so he faces life without parole. His lawyer argues that changes to his psychiatric medication may have triggered a psychotic episode, and he plans to sue the psychiatrist. A separate fight over his $1.5 million trust fund has gone to mediation. On the anniversary, his brother Jake told NBC News that reports of a fight at Conan O&#x27;Brien&#x27;s party the night before &quot;didn&#x27;t happen,&quot; and said he will &quot;never understand&quot; the killings.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=MJcfvMR0ank" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Jake Reiner speaks out 1 year after Rob and Michele Reiner&#x27;s deaths</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=NmK2ODzqXG8" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Rob and Michele Reiner: Details of Final Days Surface as Cause of Death Confirmed</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>The EU lends Ukraine €90 billion after the plan to use Russia&#x27;s frozen assets fails</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>19 December 2025</strong>, at about 3 a.m. after a 16-hour summit in Brussels, EU leaders agreed to borrow €90 billion jointly to lend Ukraine over 2026–27, backed by the EU budget. Kyiv was facing a cash crunch by the spring. It was a defeat for Ursula von der Leyen and Friedrich Merz, who had pushed a &quot;reparations loan&quot; funded by up to €210 billion in frozen Russian central bank assets. Belgian Prime Minister Bart De Wever blocked that plan because most of the assets are held by Euroclear in Brussels, and he wanted unlimited guarantees against Russian retaliation. Italy&#x27;s Giorgia Meloni helped him. Hungary, Slovakia and the Czech Republic opted out of the joint debt. Leaders left open the option of using the Russian assets later to repay the loan. &quot;Rationality has prevailed,&quot; De Wever said.</p>
+<p>Sources: <a class="inline-link" href="https://www.politico.eu/article/european-council-summit-eu-agrees-e90b-ukraine-loan-russian-assets-plan-fails/" target="_blank" rel="noopener noreferrer">Politico Europe, 19 Dec 2025</a> · <a class="inline-link" href="https://www.theguardian.com/world/2025/dec/19/ukraine-deal-latest-europe-leaders-loan-zelenskyy" target="_blank" rel="noopener noreferrer">The Guardian, 19 Dec 2025</a> · <a class="inline-link" href="https://2eu.brussels/en/news-articles/european-commission-transfers-another-eur1-79-billion-to-ukraine-for-defence" target="_blank" rel="noopener noreferrer">2eu.brussels, 7 Dec 2026</a> · <a class="inline-link" href="https://agenceurope.eu/en/bulletin/article/14002/2/eu-currently-able-to-finance-ukraine-until-end-of-first-half-of-2027-says-valdis-dombrovskis" target="_blank" rel="noopener noreferrer">Agence Europe, 11 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The backup plan worked. The Ukraine Support Loan became law on 24 February 2026 through &quot;enhanced cooperation&quot; among 24 member states. Repayment is tied mainly to reparations owed by Russia. By 4 December, €19.9 billion had gone out for defence (drones, ammunition, air defence) from a 2026 allocation of €45 billion, and the Council has assigned the remaining €45 billion to 2027. On 11 December, Commissioner Valdis Dombrovskis said Ukraine&#x27;s budget is funded through the first half of 2027. A new €45 billion loan proposed on 18 November to cover the rest of 2027 has not been adopted, and &quot;frugal&quot; governments have tied it politically to the fight over the EU&#x27;s next long-term budget. The Russian assets remain frozen and unused.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=4IkZFn6V8AQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">EU leaders agree on €90 billion loan to Ukraine</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=xFLwOHptuB4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">EU countries agree on financial support for Ukraine</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Jimmy Lai is convicted under Hong Kong&#x27;s national security law</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>15 December 2025</strong>, after a trial that began in December 2023, three national-security judges in Hong Kong convicted Jimmy Lai, the 78-year-old founder of the pro-democracy <em>Apple Daily</em>, on two counts of conspiring to collude with foreign forces and one of conspiring to publish seditious material. They found that he had used the paper to lobby foreign governments to sanction Hong Kong and China. Judge Esther Toh said there was &quot;no doubt&quot; that Lai &quot;harboured hatred&quot; for the People&#x27;s Republic. Lai, a British citizen who has been in jail since December 2020, had denied all charges. Chief Executive John Lee welcomed the verdict. Britain called it &quot;politically motivated persecution,&quot; and Human Rights Watch called the trial a &quot;farce.&quot; The day before, Hong Kong&#x27;s Democratic Party, the city&#x27;s last significant opposition party, had voted to disband.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.co.uk/news/articles/cp844kjj37vo" target="_blank" rel="noopener noreferrer">BBC News, 15 Dec 2025</a> · <a class="inline-link" href="https://hongkongfp.com/2025/12/15/in-full-the-855-page-guilty-verdict-against-media-tycoon-jimmy-lai/" target="_blank" rel="noopener noreferrer">HKFP: the 855-page verdict</a> · <a class="inline-link" href="https://apnews.com/article/hong-kong-jimmy-lai-sentencing-apple-daily-1c3baaedf2abe7710f149c55ce4111d9" target="_blank" rel="noopener noreferrer">AP: 20-year sentence</a> · <a class="inline-link" href="https://hongkongfp.com/2026/12/08/explainer-hong-kongs-national-security-crackdown-month-77/" target="_blank" rel="noopener noreferrer">HKFP, 8 Dec 2026</a> · <a class="inline-link" href="https://www.reuters.com/world/china/hong-kongs-last-opposition-party-vote-disbandment-under-china-pressure-2025-12-14/" target="_blank" rel="noopener noreferrer">Reuters: Democratic Party disbands</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>On 9 February 2026, Lai was sentenced to 20 years in prison, the longest term yet under the 2020 national security law. Now 79 and reportedly in poor health, he is serving that sentence. In late November, the government asked the court to confiscate about HK$123 million of his assets, including cash, company shares and old bail money. It relied on a rule added in March 2026, after he was sentenced, and his lawyer called that &quot;moving the goalpost.&quot; The ruling is reserved. The crackdown continues: Joshua Wong got 10 more years for foreign collusion on 5 November. Trump has said he wants Lai freed, but there is no public record that the case came up when he met Xi in Shenzhen.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=Remr0Qc59pM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Jimmy Lai found guilty on all charges in Hong Kong national security trial</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=bRkuv-fOV7k" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">The Hong Konger: Jimmy Lai&#x27;s Extraordinary Struggle for Freedom</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-5-anos" data-section="Hace 5 años" aria-labelledby="h-hace-5-anos">
+<header class="section-head">
+<h2 id="h-hace-5-anos">Hace 5 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-5-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Russia publishes its demands to NATO, two months before the invasion</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>17 December 2021</strong>, with about 100,000 troops massed near Ukraine, Russia&#x27;s foreign ministry published two draft treaties, one with the United States and one with NATO. It said they had to be accepted to lower tensions. They demanded a legally binding promise that NATO would never admit Ukraine or other former Soviet states, would withdraw troops and weapons from the countries that joined after 1997 (in effect, all of eastern Europe), would hold no exercises near Russia without its consent, and would keep intermediate-range missiles out of range. Deputy Foreign Minister Sergei Ryabkov said it was &quot;not an ultimatum,&quot; but Moscow warned of a &quot;military response&quot; comparable to the Cuban missile crisis. NATO&#x27;s Jens Stoltenberg and Washington had already ruled out a veto on Ukraine&#x27;s membership. The analyst Dmitri Trenin wrote that publishing the terms suggested Moscow expected them to be refused.</p>
+<p>Sources: <a class="inline-link" href="https://www.theguardian.com/world/2021/dec/17/russia-issues-list-demands-tensions-europe-ukraine-nato" target="_blank" rel="noopener noreferrer">The Guardian, 17 Dec 2021</a> · <a class="inline-link" href="https://apnews.com/article/business-europe-russia-ukraine-moscow-6f0b3cf18eba2bfa8ec4ee6d209eee74" target="_blank" rel="noopener noreferrer">AP, 17 Dec 2021</a> · <a class="inline-link" href="https://meduza.io/en/feature/2021/12/17/moscow-s-terms" target="_blank" rel="noopener noreferrer">Meduza: the full terms</a> · <a class="inline-link" href="https://strategyinternational.org/2026/12/14/publication316/" target="_blank" rel="noopener noreferrer">Strategy International, 14 Dec 2026</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold" target="_blank" rel="noopener noreferrer">Al Jazeera, 12 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Trenin&#x27;s reading was right. The talks in January 2022 failed, and Russia launched its full-scale invasion on 24 February 2022. Instead of NATO pulling back, Finland and Sweden joined. The war is in its fifth year. NATO membership for Ukraine and Western security guarantees are still the central questions in U.S.-brokered talks. In November 2026, Ryabkov again rejected guarantees that Moscow sees as equal to NATO membership. The latest steps are short holiday ceasefires and a large prisoner swap, not a settlement.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=HcHmlDURjz8" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Tensions soar over Russian troops near Ukraine</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=Q7QNYEa9m4Q" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Putin demands security guarantees as troops mass on Ukraine border</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Turkey&#x27;s lira crashes, and Erdoğan bets on a deposit guarantee</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>20 December 2021</strong>, the Turkish lira hit an all-time low of 18.36 to the dollar after losing about 60% of its value, wiping out ordinary Turks&#x27; savings. President Recep Tayyip Erdoğan insisted that low interest rates bring inflation down, the opposite of mainstream economics. At his urging, the central bank had cut its policy rate from 19% to 14% since September while inflation ran above 21%, and he had fired three central bank governors in two years. That night he announced that the state would compensate lira depositors for any currency losses greater than the interest they earned, a scheme later known as KKM. The lira rallied by more than 20% overnight, reaching 11.09 the next morning. Economists called it a hidden rate hike that would leave the Treasury exposed.</p>
+<p>Sources: <a class="inline-link" href="https://www.aljazeera.com/economy/2021/12/21/turkish-lira-rebounds-after-erdogans-anti-dollarization-plan" target="_blank" rel="noopener noreferrer">Al Jazeera, 21 Dec 2021</a> · <a class="inline-link" href="https://apnews.com/article/business-europe-middle-east-recep-tayyip-erdogan-3778ce515bbaaf64aa199ee1ef7beb79" target="_blank" rel="noopener noreferrer">AP, 21 Dec 2021</a> · <a class="inline-link" href="https://www.kentgazetesi.com/simsek-2027-butcesinde-kkmden-cikisin-tamamlandigini-acikladi/" target="_blank" rel="noopener noreferrer">Kent Gazetesi (Turkish), 13 Dec 2026</a> · <a class="inline-link" href="https://macromaps.app/country/turkey/" target="_blank" rel="noopener noreferrer">Macro Maps: Turkey, 15 Dec 2026</a> · <a class="inline-link" href="https://fon.org.tr/en/doviz/USD" target="_blank" rel="noopener noreferrer">Fon.org.tr: USD/TRY</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The critics were proven right. The rally did not last, inflation soared in 2022, and the guarantee became a huge liability for the state. After winning re-election in 2023, Erdoğan brought back Mehmet Şimşek as finance minister and allowed a return to orthodox policy and very high interest rates. The central bank closed KKM to new accounts in August 2025. On 13 December 2026, Şimşek told parliament that the exit was complete and that a 3.4 trillion-lira contingent liability had ended. Inflation was still 30.1% in November 2026, the policy rate is 36%, and the lira trades at about 51 to the dollar, roughly a third of its value at the December 2021 low.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=cCiDVuBYaNs" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Can Erdogan Save the Turkish Lira?: Resurrecting a Currency</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=zQIdDHbV0L0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Turkey: Soaring inflation puts Erdogan under pressure</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Super Typhoon Rai (Odette) devastates the central Philippines</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>16 December 2021</strong>, Typhoon Rai, known locally as Odette, made landfall on Siargao Island at about 1:30 p.m. as the equivalent of a Category 5 storm. It then crossed Dinagat, Bohol, Cebu, Negros and Palawan. In the 24 hours before landfall, its winds rose by about 85 mph (137 km/h), faster than forecasters&#x27; models had predicted, so many people were caught off guard. Storm surges flattened coastal houses, and power and phone networks went down across the Visayas and northern Mindanao. Cebu and Bohol declared states of calamity. News from the hardest-hit islands was slow to emerge, partly because ABS-CBN&#x27;s regional stations had been shut down after Congress refused to renew its franchise. The final toll was 410 dead and about $968 million in damage, the second-costliest typhoon in Philippine history, and more than 3 million people were displaced.</p>
+<p>Sources: <a class="inline-link" href="https://en.wikipedia.org/wiki/Typhoon_Rai" target="_blank" rel="noopener noreferrer">Wikipedia</a> · <a class="inline-link" href="https://www.unocha.org/publications/report/philippines/philippines-super-typhoon-rai-odette-situation-report-no-1-30-december-2021" target="_blank" rel="noopener noreferrer">UN OCHA situation report, 30 Dec 2021</a> · <a class="inline-link" href="https://www.bbc.co.uk/news/articles/c0r9p1ypyjyo" target="_blank" rel="noopener noreferrer">BBC News, 11 Dec 2025</a> · <a class="inline-link" href="https://www.desmog.com/2026/11/16/shell-knew-climate-typhoon-odette-rai-phillipines-lawsuit/" target="_blank" rel="noopener noreferrer">DeSmog, 16 Nov 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Both names, Rai and Odette, were retired. Odette has become a test case for climate liability. In December 2025, 103 survivors filed the first UK civil claim against Shell for the climate harm caused by its emissions. Their lawyers at Hausfeld filed the full claim in July 2026 and expect a date for the first High Court hearing in early 2027. Shell calls the case &quot;baseless.&quot; A study published in December 2025 found that Odette&#x27;s sudden strengthening probably happened over marine heatwave &quot;hotspots,&quot; which climate change makes more common. Survivors such as the fisherman Arnold Obguia rebuilt their homes from the storm&#x27;s debris.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=-jNdcP5GFio" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Carnage in wake of Typhoon Rai with thousands homeless in Philippines</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-10-anos" data-section="Hace 10 años" aria-labelledby="h-hace-10-anos">
+<header class="section-head">
+<h2 id="h-hace-10-anos">Hace 10 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-10-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>A hijacked truck ploughs through Berlin&#x27;s Christmas market</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>19 December 2016</strong>, at 8:14 p.m., a truck loaded with steel beams drove through the crowded Christmas market on Breitscheidplatz, next to the Kaiser Wilhelm Memorial Church, killing 11 people at the market and injuring dozens. The truck&#x27;s Polish driver, Łukasz Urban, was found shot dead in the cab, which made 12 dead that night. The attacker was Anis Amri, a 24-year-old Tunisian whose asylum claim had been rejected. German authorities had flagged him as a potentially violent Islamist, but his deportation was stalled. He fled. Police first arrested the wrong man, a Pakistani who was released. After a Europe-wide manhunt, Italian police shot Amri dead in Milan on 23 December after he opened fire at a routine check. Islamic State claimed the attack. It was the deadliest jihadist attack in Germany and intensified the debate over Angela Merkel&#x27;s refugee policy.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/world-europe-38377428" target="_blank" rel="noopener noreferrer">BBC News, 24 Dec 2016</a> · <a class="inline-link" href="https://www.bbc.co.uk/news/world-europe-41600440" target="_blank" rel="noopener noreferrer">BBC News, 12 Oct 2017</a> · <a class="inline-link" href="https://www.welt.de/regionales/berlin/article234651894/Gestorbener-Ersthelfer-gilt-als-13-Todesopfer-des-Anschlags.html" target="_blank" rel="noopener noreferrer">Die Welt (German): 13th victim</a> · <a class="inline-link" href="https://www.rbb24.de/panorama/beitrag/2026/12/breitscheidplatz-zufahrtsschutz-poller-umbau-anschlag.html" target="_blank" rel="noopener noreferrer">rbb24 (German), 7 Dec 2026</a> · <a class="inline-link" href="https://berlin.t-online.de/region/berlin/id_101575360/anschlag-am-breitscheidplatz-doku-beleuchtet-den-umgang-der-behoerden.html" target="_blank" rel="noopener noreferrer">t-online (German), 14 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The reporting about missed chances proved, if anything, too mild. A 2017 special investigator found &quot;gross mistakes&quot;: police had watched Amri only on weekdays, could have held him on drug charges and may have doctored records afterward. A Bundestag inquiry followed. In October 2021, a first responder died of his injuries and was recognised as the 13th victim. The tenth anniversary is on Saturday, 19 December. Temporary bollards and concrete blocks still guard the square, and a permanent barrier on its south side is not expected until 2029. A new five-part documentary series, <em>Der Anschlag</em> (3sat), focuses on how the authorities treated the victims&#x27; families.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=fmkkxEV42Xk" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Terroranschlag am Breitscheidplatz 2016: Das Behördenversagen</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=X3xRBMauJhk" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">ANIS AMRI: Tag des IS-Terrors auf dem Weihnachtsmarkt am Breitscheidplatz</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Russia&#x27;s ambassador is assassinated in an Ankara art gallery</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>19 December 2016</strong>, Andrei Karlov, Russia&#x27;s ambassador to Turkey, was shot dead while giving a speech at a photo exhibition in Ankara. The gunman was Mevlüt Mert Altıntaş, a 22-year-old off-duty riot police officer. He shouted &quot;Don&#x27;t forget Aleppo!&quot;, a reference to Russia&#x27;s role in the Syrian siege that was ending that week, and was killed by special forces at the scene. AP photographer Burhan Özbilici kept shooting during the attack. His picture of the gunman standing over the body, pistol raised, won the 2017 World Press Photo of the Year. Coming only months after Ankara and Moscow had patched up relations, the killing threatened a new crisis. Instead, Putin and Erdoğan called it a provocation meant to derail ties, and Erdoğan&#x27;s government blamed the movement of the U.S.-based cleric Fethullah Gülen.</p>
+<p>Sources: <a class="inline-link" href="https://www.theguardian.com/world/2016/dec/19/russian-ambassador-to-turkey-wounded-in-ankara-shooting-attack" target="_blank" rel="noopener noreferrer">The Guardian, 19 Dec 2016</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2021/3/9/turkey-sentence-five-people-for-life-over-russian-envoys-killing" target="_blank" rel="noopener noreferrer">Al Jazeera, 9 Mar 2021</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2017/2/13/burhan-ozbilici-wins-2017-world-press-photo-competition" target="_blank" rel="noopener noreferrer">Al Jazeera: World Press Photo</a> · <a class="inline-link" href="https://apnews.com/article/fethullah-gulen-turkey-dead-d808184b89acffcd1c9b24ba87d3d5f5" target="_blank" rel="noopener noreferrer">AP: Gülen dies</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Relations survived, as both leaders intended. In March 2021, a Turkish court gave five people life sentences over the killing. Six were acquitted, and the cases of Gülen and other fugitives were separated. Gülen always denied involvement and died in Pennsylvania in October 2024 without being tried. Putin and Erdoğan are both still in power, and Turkey has remained a key partner and go-between for Russia during the war in Ukraine.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=zuuA38Ra_kg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Russian ambassador Andrei Karlov shot dead in Turkey</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Kabila&#x27;s term runs out, and Congo&#x27;s protesters are shot down</h3>
+<p class="summary-label">Qué pasó</p>
+<p>At midnight on <strong>19 December 2016</strong>, Joseph Kabila&#x27;s second and last constitutional term as president of the Democratic Republic of Congo expired with no election held. The constitutional court had ruled that he could stay on until a vote took place. Gunfire rang out in Kinshasa as young people blew whistles to signal that his time was up, burned tyres and demanded that he go. Social media was blocked and protests were banned. Opposition leader Étienne Tshisekedi called on Congolese not to recognise Kabila&#x27;s &quot;illegitimate&quot; authority and to resist his &quot;coup d&#x27;état&quot; peacefully. Human Rights Watch reported that security forces killed at least 34 people over the following days. Diplomats feared a return to the wars of 1996–2003, which killed millions.</p>
+<p>Sources: <a class="inline-link" href="https://www.france24.com/en/20161220-dr-congo-opposition-leader-calls-peaceful-resistance-amid-kabila-protests" target="_blank" rel="noopener noreferrer">France 24, 20 Dec 2016</a> · <a class="inline-link" href="https://www.reuters.com/article/world/congo-security-forces-killed-at-least-34-in-anti-kabila-protests-hrw-idUSKBN14B0WL/" target="_blank" rel="noopener noreferrer">Reuters: HRW toll</a> · <a class="inline-link" href="https://www.hrw.org/news/2016/12/16/dr-congo-kabila-should-commit-leave-office" target="_blank" rel="noopener noreferrer">Human Rights Watch, 16 Dec 2016</a> · <a class="inline-link" href="https://www.bbc.co.uk/news/articles/cr3wv311dwnlo" target="_blank" rel="noopener noreferrer">BBC News, 31 Oct 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>A Catholic Church-brokered deal on 31 December 2016 kept Kabila in office, and the election did not happen until December 2018. Étienne Tshisekedi died in 2017, and his son Félix was declared the winner even though leaked Church observer results showed Martin Fayulu ahead. The former election chief now says Kabila and Tshisekedi made a deal before the result was announced. The two later fell out, and Kabila went into exile in South Africa. In September 2025, a military court sentenced him to death in absentia for treason over alleged support for the M23 rebels. In October 2026, Kabila, now 55, was named leader of the Front for the Refoundation of the Nation, an alliance with M23 that aims to topple Tshisekedi. Fighting in the east continues despite the 2025 Washington peace deal.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=arTXw5iJrPg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">At least 20 killed in Congo protests</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=ZTRmxkfhoHI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Protests erupt in Kinshasa as Kabila&#x27;s mandate expires</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+Fuente: <code>2026-12-15.md</code><br>
+Investigado por Past Minerva&#x27;s owl · Generado el 15 de diciembre de 2026, 09:25 (hora de Bogotá, UTC−5)
+</div>
+</footer>
+<script>
+(function(){
+  // Back-to-top: smooth scroll without leaving #top in the URL.
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a.top');
+    if(!a)return;
+    e.preventDefault();
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+    if(history.replaceState)history.replaceState(null,'',location.pathname+location.search);
+  });
+})();
+</script>
+</body>
+</html>
