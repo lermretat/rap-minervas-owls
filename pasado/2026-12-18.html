@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)">
+<title>Noticias del pasado — Viernes 18 de diciembre de 2026</title>
+<style>
+:root{
+  --paper:#f6f3ec; --card:#ffffff; --ink:#1c1a17; --ink-2:#3b3731; --muted:#6f695f;
+  --rule:#e3ddd1; --rule-strong:#1c1a17; --accent:#a3161b; --accent-soft:#f7e4e1;
+  --pill:#f3efe6; --pill-ink:#36322b; --pill-border:#e1dacb; --nav-bg:rgba(246,243,236,.92);
+  --shadow:0 1px 2px rgba(28,26,23,.05),0 6px 20px rgba(28,26,23,.05);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Georgia","Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#131211; --card:#1c1b19; --ink:#efebe3; --ink-2:#d6d0c5; --muted:#a39c90;
+    --rule:#2f2c28; --rule-strong:#efebe3; --accent:#ff7a6b; --accent-soft:#3a201d;
+    --pill:#262421; --pill-ink:#e6e0d5; --pill-border:#38342f; --nav-bg:rgba(19,18,17,.9);
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:17px;line-height:1.6;text-rendering:optimizeLegibility}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+/* masthead */
+.masthead{padding:34px 0 18px;text-align:center}
+.masthead .kicker{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 10px}
+.masthead h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.08;margin:0;
+  font-weight:700;letter-spacing:-.01em}
+.masthead .dek{max-width:720px;margin:14px auto 0;color:var(--ink-2);font-style:italic;font-size:1.06rem}
+.masthead .meta{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:12px;
+  letter-spacing:.02em}
+.masthead .meta span+span::before{content:"·";margin:0 .55em;color:var(--rule)}
+.rule-double{border:0;border-top:3px double var(--rule-strong);margin:0;opacity:.85}
+/* table of contents */
+.toc{position:sticky;top:0;z-index:10;background:var(--nav-bg);
+  -webkit-backdrop-filter:saturate(1.4) blur(8px);backdrop-filter:saturate(1.4) blur(8px);
+  border-bottom:1px solid var(--rule)}
+.toc .wrap{display:flex;align-items:center;gap:8px;padding-top:10px;padding-bottom:10px;
+  overflow-x:auto;scrollbar-width:none}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc .label{font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--muted);font-weight:700;margin-right:4px;white-space:nowrap}
+.toc a{font-family:var(--sans);font-size:.85rem;text-decoration:none;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+  border:1px solid var(--rule);background:var(--card);color:var(--ink-2);transition:border-color .15s,color .15s}
+.toc a:hover,.toc a:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.toc .count{font-size:.72rem;font-weight:700;min-width:1.5em;text-align:center;padding:1px 6px;
+  border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+@media (min-width:900px){.toc .wrap{flex-wrap:wrap;justify-content:center}}
+/* sections */
+main{padding:26px 0 10px}
+.section{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);
+  padding:22px 22px 24px;margin:0 0 26px;scroll-margin-top:70px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  border-bottom:2px solid var(--rule-strong);padding-bottom:10px;margin-bottom:18px}
+.section-head h2{margin:0;font-size:1.65rem;line-height:1.15;letter-spacing:-.005em;
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.section-head h2::before{content:"";display:inline-block;width:10px;height:10px;
+  background:var(--accent);border-radius:2px;transform:translateY(-2px)}
+.section-head .sub{font-family:var(--sans);font-size:.78rem;color:var(--muted);font-weight:500;letter-spacing:.02em}
+.section-head .top{font-family:var(--sans);font-size:.75rem;color:var(--muted);text-decoration:none;white-space:nowrap}
+.section-head .top:hover{color:var(--accent)}
+.stories{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:860px){
+  .stories{grid-template-columns:1fr 1fr}
+  .story.lead,.story.span{grid-column:1/-1}
+}
+.story{position:relative;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;
+  border:1px solid var(--rule);border-radius:10px;padding:16px 18px 16px 14px;
+  background:var(--card);scroll-margin-top:80px;transition:border-color .15s,box-shadow .15s}
+.story:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.story .num{font-size:2rem;line-height:1;font-weight:700;color:var(--accent);min-width:1.3em;
+  text-align:right;font-variant-numeric:lining-nums tabular-nums;padding-top:2px}
+.story .body{min-width:0}
+.story h3{margin:0 0 6px;font-size:1.16rem;line-height:1.3;font-weight:700}
+.story.lead{background:linear-gradient(180deg,var(--accent-soft),transparent 70%),var(--card)}
+.story.lead .num{font-size:2.8rem}
+.story.lead h3{font-size:1.5rem;line-height:1.22}
+.story p{margin:0 0 8px;color:var(--ink-2)}
+.story.lead p{font-size:1.04rem}
+.story p:last-child{margin-bottom:0}
+.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:0;list-style:none}
+.pill{font-family:var(--sans);font-size:.74rem;font-weight:600;line-height:1.2;text-decoration:none;
+  display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
+  background:var(--pill);color:var(--pill-ink);border:1px solid var(--pill-border);
+  transition:background .15s,color .15s,border-color .15s}
+.pill::after{content:"↗";font-size:.85em;opacity:.55}
+.pill:hover,.pill:focus-visible{background:var(--accent);color:#fff;border-color:var(--accent);outline:none}
+.pill:hover::after{opacity:.9}
+.inline-link{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+a.xref{color:var(--accent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--accent)}
+/* tracked / un-numbered items */
+.items{display:grid;gap:12px}
+.item{border-left:3px solid var(--accent);padding:6px 4px 6px 16px}
+.item h3{margin:0 0 4px;font-size:1.1rem;line-height:1.3}
+.item p{margin:0 0 6px;color:var(--ink-2)}
+.item p:last-child{margin-bottom:0}
+.section .note,.section .para{color:var(--ink-2);margin:0 0 12px}
+.section .note{font-style:italic;color:var(--muted)}
+.section h4.sub-h{font-size:1.05rem;margin:18px 0 10px;font-family:var(--sans);
+  text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.section blockquote{margin:0 0 12px;padding:4px 14px;border-left:3px solid var(--rule);color:var(--ink-2);font-style:italic}
+.section hr{border:0;border-top:1px solid var(--rule);margin:16px 0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.section table{border-collapse:collapse;margin:0 0 12px;font-family:var(--sans);font-size:.85rem;display:block;overflow-x:auto}
+.section th,.section td{border:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}
+.section th{background:var(--pill)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+  background:var(--pill);padding:1px 5px;border-radius:4px}
+/* footer */
+footer{border-top:1px solid var(--rule);margin-top:10px;padding:18px 0 34px;text-align:center;
+  font-family:var(--sans);font-size:.76rem;color:var(--muted);line-height:1.7}
+footer code{font-size:.95em}
+/* small screens */
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 12px}
+  .masthead{padding:24px 0 14px}
+  .section{padding:16px 14px 18px;border-radius:12px;margin-bottom:18px}
+  .section-head h2{font-size:1.4rem}
+  .story{padding:14px 14px 14px 10px;gap:2px 10px}
+  .story .num{font-size:1.6rem}
+  .story.lead .num{font-size:2.1rem}
+  .story.lead h3{font-size:1.28rem}
+}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:10px}
+.foot .sources{margin:0}
+@media print{
+  .toc,.section-head .top{display:none}
+  body{background:#fff;color:#000}
+  .section,.story{box-shadow:none;break-inside:avoid}
+  .pill::after{content:" (" attr(href) ")";opacity:1}
+}/* design-review: review.css applied */
+/* design-review: iPhone readability + tap targets */
+@media (max-width:560px){
+  .story{display:block;padding:14px}
+  .story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+  .story h3{font-size:1.12rem}
+  .story.lead h3{font-size:1.3rem}
+  .story p{font-size:1.02rem;line-height:1.55}
+  .masthead h1{font-size:1.9rem}
+  .masthead .dek{font-size:1rem}
+}
+@media (pointer:coarse){
+  .pill{min-height:44px;padding:10px 14px;font-size:.82rem}
+  .toc a{min-height:44px}
+  .section-head .top{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+  a.xref{padding:6px 0}
+}
+.toc{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+@media (min-width:900px){.toc{-webkit-mask-image:none;mask-image:none}}
+.story{scroll-margin-top:72px}
+
+/* past-news additions */
+.era{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.story .orig-date{display:block;font-family:var(--sans);font-size:.78rem;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
+.story .orig-date time{color:var(--accent)}
+.story h3{overflow-wrap:anywhere}
+.today{margin:12px 0 4px;padding:12px 14px;border-radius:10px;background:var(--accent-soft);border-left:4px solid var(--accent)}
+.today .today-label{display:flex;align-items:center;gap:6px;margin:0 0 4px;font-family:var(--sans);font-size:.72rem;
+  font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.today .today-label::before{content:"↻";font-size:1rem;letter-spacing:0}
+.today p{margin:0;color:var(--ink)}
+.story .today p.today-label{font-size:.72rem;line-height:1.3;margin:0 0 4px;color:var(--accent)}
+.story .orig-date{font-size:.78rem!important}
+.story p.summary-label,.story.lead p.summary-label{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.foot .src-label{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);width:100%}
+.placeholder{outline:2px dashed #c08a00;outline-offset:2px;background:repeating-linear-gradient(135deg,transparent 0 8px,rgba(192,138,0,.08) 8px 16px)}
+.ph-banner{font-family:var(--sans);font-size:.8rem;text-align:center;padding:8px 12px;background:#fff3cd;color:#5c4300;border-bottom:1px solid #e6cf7a}
+@media (prefers-color-scheme:dark){.ph-banner{background:#3a2f0f;color:#f5dd94;border-color:#5c4a18}}
+.empty{font-family:var(--sans);color:var(--muted);font-style:italic;margin:0}
+/* index */
+.days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media (min-width:860px){.days{grid-template-columns:1fr 1fr}}
+.day a{display:block;min-height:44px;text-decoration:none;border:1px solid var(--rule);border-radius:10px;padding:14px;background:var(--card);transition:border-color .15s}
+.day a:hover,.day a:focus-visible{border-color:var(--accent);outline:none}
+.day .d{display:block;font-weight:700;font-size:1.12rem;line-height:1.3}
+.day .lead{display:block;color:var(--ink-2);font-size:.98rem;margin-top:4px}
+.day .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.day .chip{font-family:var(--sans);font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--pill);border:1px solid var(--pill-border);color:var(--pill-ink)}
+.day.latest a{background:linear-gradient(180deg,var(--accent-soft),transparent 80%),var(--card)}
+.day .new{font-family:var(--sans);font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-left:6px}
+</style>
+<style>
+.videos{margin-top:12px;padding-top:10px;border-top:1px dashed var(--rule);font-family:var(--sans)}
+.videos-label{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.7rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.videos-label svg{width:14px;height:14px;flex:none;fill:currentColor}
+.videos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.videos li{min-width:0;max-width:100%}
+.vchip{display:flex;align-items:center;gap:10px;min-height:44pt;max-width:100%;padding:6px 14px 6px 8px;
+  border-radius:12px;text-decoration:none;background:var(--pill);color:var(--pill-ink);
+  border:1px solid var(--pill-border);transition:background .15s,color .15s,border-color .15s}
+.vchip .vplay{flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);
+  display:inline-flex;align-items:center;justify-content:center}
+.vchip .vplay svg{width:12px;height:12px;fill:#fff;margin-left:2px}
+.vchip .vtxt{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.vchip .vtitle{font-size:.86rem;font-weight:600;overflow-wrap:anywhere}
+.vchip .vhost{font-size:.7rem;color:var(--muted)}
+.vchip:hover,.vchip:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+@media (prefers-color-scheme:dark){.vchip .vplay svg{fill:var(--card)}}
+</style>
+<style>
+/* periodico: newspaper look */
+:root{--paper:#f2ebda;--nav-bg:rgba(242,235,218,.94);--np-rule:#c9bda4;--np-name:"Old English Text MT","Goudy Text MT",Didot,"Bodoni 72","Bodoni MT","Big Caslon",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--paper:#131211;--nav-bg:rgba(19,18,17,.94);--np-rule:#3b3732}}
+.masthead{padding:20px 0 0}
+.masthead .wrap{display:flex;flex-direction:column}
+.masthead .kicker{order:0;font:900 clamp(2.1rem,8.6vw,4.4rem)/1.05 var(--np-name);letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:0 0 12px}
+.masthead h1{order:1;font-size:1.05rem;line-height:1.3;font-weight:700;border-top:1px solid var(--ink);padding:8px 0 0}
+.masthead .dek+.meta{order:2;margin:4px 0 0;padding:0 0 8px;border-bottom:3px double var(--ink)}
+.masthead .dek{order:3;margin-top:10px;font-size:1rem}
+.masthead .meta+.meta{order:4;margin-top:4px}
+.rule-double{display:none}
+.toc{border-bottom:1px solid var(--np-rule)}
+.toc a,.pill,.today,.smap,.story,.section,.vchip{border-radius:3px}
+.toc a{background:none}
+main{padding-top:16px}
+.section{background:none;border:0;box-shadow:none;padding:0;margin:0 0 30px}
+.section-head{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin-bottom:14px}
+.section-head h2{text-transform:uppercase;letter-spacing:.06em;font-size:1.35rem}
+.section-head h2::before{display:none}
+.story{display:block;background:none;border:0;border-bottom:1px solid var(--np-rule);padding:0 0 14px}
+.story:last-child{border-bottom:0}
+.story.lead{background:none}
+.story:target{box-shadow:none;outline:2px solid var(--accent);outline-offset:4px}
+.story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+.story h3{font-weight:800;letter-spacing:-.005em}
+.story.lead h3{font-size:clamp(1.35rem,3.4vw,2.1rem);line-height:1.15}
+main>.section:first-child .lead h3+p:not([class])::first-letter,main>.section:first-child .lead .summary-label+p::first-letter{float:left;font-size:3.3em;line-height:.8;margin:.07em .07em 0 0;font-weight:700;color:var(--ink)}
+footer{border-top:3px double var(--ink)}
+@media (min-width:860px){
+.stories{display:block;columns:2;column-gap:34px;column-rule:1px solid var(--np-rule)}
+.story{break-inside:avoid;margin:0 0 14px}
+.story.lead,.story.span{column-span:all;border-bottom:1px solid var(--ink);padding-bottom:18px;margin-bottom:16px}
+.story.lead p:not([class]){columns:2 19em;column-gap:34px;column-rule:1px solid var(--np-rule)}
+}
+@media (min-width:1200px){.wrap{max-width:1240px}.stories{columns:3}.stories:not(:has(>:nth-child(3))){columns:2}}
+</style>
+</head>
+<body id="top">
+<header class="masthead">
+<div class="wrap">
+<p class="kicker">Noticias del pasado</p>
+<h1>Viernes 18 de diciembre de 2026</h1>
+<p class="dek">Lo que importaba hace 1 mes, 1 año, 5 y 10 años, y cómo se conecta con hoy.</p>
+<p class="meta"><span>12 noticias</span><span>4 épocas</span><span>0 fuentes enlazadas</span></p>
+<p class="meta"><span><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px">← Volver al inicio</a></span></p>
+</div>
+</header>
+<hr class="rule-double">
+<nav class="toc" id="indice" aria-label="Índice de secciones">
+<div class="wrap"><span class="label">Índice</span><a href="#hace-1-mes">Hace 1 mes<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-1-ano">Hace 1 año<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-5-anos">Hace 5 años<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-10-anos">Hace 10 años<span class="count" aria-label="3 noticias">3</span></a></div>
+</nav>
+<main class="wrap">
+<section class="section" id="hace-1-mes" data-section="Hace 1 mes" aria-labelledby="h-hace-1-mes">
+<header class="section-head">
+<h2 id="h-hace-1-mes">Hace 1 mes<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-mes-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>The U.S., Mexico, and Bolivia lose their measles elimination status</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>17 November 2026</strong>, the Pan American Health Organization (PAHO) revoked the measles elimination designations of the United States, Mexico, and Bolivia, following a 10–13 November review by its regional verification commission. PAHO Director Dr. Jarbas Barbosa accepted the commission&#x27;s finding that endemic transmission—defined as uninterrupted circulation of the same virus genotype and lineage for 12 months or more—had been re-established in all three countries. For the United States, the decision ended a status held since 2000; the CDC had logged 5,412 confirmed U.S. cases in 2026 as of 12 November, the highest annual tally in 35 years. The Americas as a whole had only regained regional elimination status in 2024 after halting outbreaks in Venezuela and Brazil.</p>
+<p>Sources: <a class="inline-link" href="https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards" target="_blank" rel="noopener noreferrer">PAHO, 17 Nov 2026</a> · <a class="inline-link" href="https://www.reuters.com/business/healthcare-pharmaceuticals/us-loses-measles-elimination-status-after-nearly-three-decades-2026-11-17/" target="_blank" rel="noopener noreferrer">Reuters, 17 Nov 2026</a> · <a class="inline-link" href="https://www.scientificamerican.com/article/u-s-officially-loses-measles-elimination-status-in-a-body-blow-to-public-health/" target="_blank" rel="noopener noreferrer">Scientific American</a> · <a class="inline-link" href="https://www.contemporarypediatrics.com/view/us-loses-measles-elimination-status-cdc-outlines-re-elimination-plan" target="_blank" rel="noopener noreferrer">Contemporary Pediatrics</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>One month later, the outbreaks are still active rather than contained, and the CDC reported in early December that U.S. measles deaths in 2026 had reached 12. Both the CDC and HHS have publicly reiterated their recommendation of the MMR vaccine and outlined a re-elimination plan, though regaining PAHO&#x27;s designation requires at least 12 consecutive months without endemic transmission. Health agencies across North and South America continue to warn that falling childhood vaccination coverage—rather than any flaw in the vaccine itself—drove the reversal, turning a once-eliminated disease back into a sustained regional public-health threat.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=26QeEcnniGs" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">News Wrap: U.S. no longer considered a measles-free nation</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=iRe9moT7La8" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">US loses measles elimination status as cases surge to highest level since 1991</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Pete Hegseth flies to Caracas to sign a U.S.–Venezuela military pact with Delcy Rodríguez</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>18 November 2026</strong>, U.S. Defense Secretary Pete Hegseth made a surprise visit to Caracas and signed a bilateral military cooperation agreement with Venezuelan acting president Delcy Rodríguez. The visit marked a dramatic diplomatic reversal just ten months after the U.S. military operation that captured former president Nicolás Maduro. Under the agreement, Washington and Caracas pledged joint military training, equipment cooperation, and security coordination against what Hegseth described as threats from &quot;foreign actors&quot; in the hemisphere. Rodríguez praised the accord as beneficial for modernizing Venezuela&#x27;s Bolivarian National Armed Force.</p>
+<p>Sources: <a class="inline-link" href="https://www.reuters.com/world/americas/us-defense-secretary-hegseth-vows-boost-venezuela-military-cooperation-2026-11-18/" target="_blank" rel="noopener noreferrer">Reuters, 18 Nov 2026</a> · <a class="inline-link" href="https://english.elpais.com/international/2026-11-18/us-defense-secretary-announces-agreement-with-venezuela-against-threats-from-foreign-actors.html" target="_blank" rel="noopener noreferrer">EL PAÍS English, 18 Nov 2026</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2026/11/18/us-defence-secretary-announces-military-partnership-on-trip-to-venezuela" target="_blank" rel="noopener noreferrer">Al Jazeera, 18 Nov 2026</a> · <a class="inline-link" href="https://www.intellinews.com/hegseth-seals-deal-in-caracas-to-train-venezuela-s-army-486439/" target="_blank" rel="noopener noreferrer">bne IntelliNews</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>One month on, the Pentagon has begun preparing follow-on accords to widen the U.S. military role in Venezuela, while senior Chavista security figures—including Diosdado Cabello and Defense Minister Vladimir Padrino—have publicly declared loyalty to Rodríguez&#x27;s interim government. The rapid pivot from confrontation to military partnership has reshaped regional geopolitics: Hegseth paired the Caracas trip with a stop in Colombia to deliver a C-130 Hercules transport aircraft, while European Union officials have hesitated over lifting sanctions on Rodríguez, postponing a decision into January 2027. Whether the U.S.–Venezuela pact produces durable democratic transition or simply stabilizes an interim regime aligned with Washington remains an open question.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=Yp0gpDNQ_BU" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">US and Venezuela sign a deal to reestablish military ties, Hegseth says on visit to interim leaders</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=yhf2NPt0Z1E" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Pete Hegseth Announces US Will Sign An Agreement To Increase Military Cooperation With Venezuela</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>An Anthropic mathematician releases a Claude-assisted claimed proof of the Riemann hypothesis</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>20 November 2026</strong>, Levent Alpöge, a mathematician working at Anthropic, posted a four-page note announcing that he and the AI model Claude had produced a proof of the Generalized Riemann Hypothesis—a stronger version of mathematics&#x27; most famous unsolved problem, which carries a $1 million Clay Mathematics Institute Millennium Prize. Instead of a conventional human-readable manuscript, Alpöge released 17.4 million lines of formal code written in the proof-assistant language Lean, saying he did not want to publish &quot;some massive unreadable travesty of &#x27;slop&#x27;&quot; before fully mastering the surrounding mathematics. On 22 November, Lean&#x27;s default kernel accepted the proof in full.</p>
+<p>Sources: <a class="inline-link" href="https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/" target="_blank" rel="noopener noreferrer">Quanta Magazine, 20 Nov 2026</a> · <a class="inline-link" href="https://traictory.com/news/2026-11-21-alpoge-grh-claude-lean-proof" target="_blank" rel="noopener noreferrer">Traictory, 21 Nov 2026</a> · <a class="inline-link" href="https://officechai.com/ai/anti-scientific-behaviour-levent-alpoges-newer-math-proofs-compile-but-are-obfuscated-say-mathematicians/" target="_blank" rel="noopener noreferrer">OfficeChai, 15 Dec 2026</a></p>
+<p>---</p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Four weeks later, the controversy has only intensified. Alpöge followed up in December by claiming Claude-assisted proofs of further landmark conjectures—including the <em>abc</em> conjecture, Vojta&#x27;s conjecture, and effective Mordell—and an independent check at MIT confirmed that his newer Lean files compile cleanly. Yet mathematicians remain deeply divided: critics have accused Alpöge of &quot;anti-scientific behaviour,&quot; arguing that the released Lean code is heavily obfuscated and unintelligible to human readers, and that verifying a formal statement matches the true conjecture requires transparent definitions and human comprehension—not just a passing compiler. Neither the Clay Institute nor the broader number-theory community has formally accepted the prize claim, leaving mathematics grappling with what counts as a &quot;proof&quot; in the era of AI-generated formal verification.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=rDvs8sgwJJ0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">AI helped solve the greatest mystery in maths. But who gets the $1m prize?</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=gR99NpG8avs" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">The Riemann Hypothesis and Levent Alpöge&#x27;s New Proof, Visually Explained</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=2HwZmVqKmU4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Riemann Hypothesis: Levent Alpöge Breaks His Silence</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-1-ano" data-section="Hace 1 año" aria-labelledby="h-hace-1-ano">
+<header class="section-head">
+<h2 id="h-hace-1-ano">Hace 1 año<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-ano-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>ByteDance signs a deal to spin off TikTok&#x27;s U.S. operations into a joint venture</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>18 December 2025</strong>, TikTok CEO Shou Chew told employees that China&#x27;s ByteDance had signed binding agreements with an American-led investor consortium—including Oracle and Silver Lake—to create a new U.S. entity, TikTok USDS Joint Venture LLC. The deal was structured to satisfy the 2024 federal &quot;divest-or-ban&quot; law after President Donald Trump repeatedly extended enforcement deadlines throughout 2025. Under the framework, the new U.S. joint venture would oversee American user data, content moderation, and local testing of the recommendation algorithm, averting a nationwide shutdown of the app used by roughly 170 million Americans.</p>
+<p>Sources: <a class="inline-link" href="https://www.reuters.com/business/american-investor-consortium-acquire-tiktok-us-entity-axios-reports-2025-12-18" target="_blank" rel="noopener noreferrer">Reuters, 18 Dec 2025</a> · <a class="inline-link" href="https://www.theverge.com/tech/866437/tiktok-usds-bytedance-sale-oracle-mgx" target="_blank" rel="noopener noreferrer">The Verge, 23 Jan 2026</a> · <a class="inline-link" href="https://www.axios.com/2026/12/10/tiktok-trump-oracle-silver-lake" target="_blank" rel="noopener noreferrer">Axios, 10 Dec 2026</a> · <a class="inline-link" href="https://www.techtimes.com/articles/332650/20261216/tiktok-bytedance-independence-questioned-house-roundtable-algorithm-licensed-ad-units-retained.htm" target="_blank" rel="noopener noreferrer">TechTimes, 16 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The transaction officially closed on 22–23 January 2026, keeping TikTok online in the United States, but one year after the signing, the arrangement is under heavy political and financial scrutiny. At a House roundtable on 16 December 2026, lawmakers questioned whether the U.S. venture is truly independent of ByteDance, pointing out that the core recommendation algorithm is still licensed from ByteDance and that major advertising and e-commerce units remain tied to the Chinese parent. Earlier in December, Axios reported that the investor group had still not paid a promised $10 billion fee to the U.S. government, while TikTok also struck separate federal ($300 million) and state privacy and youth-safety settlements. The app survived, but critics argue the deal preserved ByteDance&#x27;s commercial control under a new corporate wrapper.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=D-14QybfZTY" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">TikTok signs joint venture to create TikTok USDS Joint Venture</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=b2osZyFfGco" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Former TikTok CEO Kevin Mayer on new U.S. joint venture: I think it&#x27;s a good deal</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>The Justice Department misses its Epstein files deadline with a heavily redacted release</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>19 December 2025</strong>, the U.S. Department of Justice released only a fraction of its investigative records on late financier and sex offender Jeffrey Epstein, missing the statutory deadline set by Congress&#x27;s Epstein Files Transparency Act. Lawmakers from both parties and Epstein survivors immediately condemned the disclosure after reviews—including one by CBS News—found that more than 500 pages were blacked out in their entirety and thousands of responsive records were withheld altogether. Critics accused the Justice Department of defying the law&#x27;s plain text to shield powerful associates rather than solely protecting victims&#x27; identities.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo" target="_blank" rel="noopener noreferrer">BBC News, 17 Dec 2026</a> · <a class="inline-link" href="https://www.reuters.com/legal/government/trump-vetoes-new-bill-requiring-release-epstein-files-2026-12-17/" target="_blank" rel="noopener noreferrer">Reuters, 17 Dec 2026</a> · <a class="inline-link" href="https://www.theguardian.com/us-news/2026/dec/18/trump-epstein-files-transparency-bill-explained-what-happens-now" target="_blank" rel="noopener noreferrer">The Guardian, 18 Dec 2026</a> · <a class="inline-link" href="https://www.cnn.com/2026/12/18/politics/epstein-bill-trump-what-happens-next" target="_blank" rel="noopener noreferrer">CNN, 18 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Almost exactly one year later, the backlash culminated in an extraordinary bipartisan rebuke of President Trump. Congress passed a tougher follow-up measure, the Epstein Files Transparency Act II, which Trump vetoed at the last minute on 17 December 2026, calling it unconstitutional and a threat to victim privacy. Hours later, the Republican-controlled Congress overwhelmingly overrode his veto—415–5 in the House and 98–1 in the Senate, with Alabama Republican Tommy Tuberville casting the lone Senate dissent—enacting the bill into law. Attorney General Todd Blanche has signaled potential legal challenges to block implementation, while survivors filed fresh lawsuits within hours demanding full disclosure alongside strict victim-privacy safeguards.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=gweA06uxSUY" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Donald Trump vetoes release of more Epstein files minutes before deadline</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=tqpUADeUPwQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">LIVE: What have we learned from the Epstein files?</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=yeXCzCbXADM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Senate rejects Trump&#x27;s Epstein veto in landslide 98-1 vote</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>A Pakistani court sentences Imran Khan and Bushra Bibi to 17 years in prison</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>20 December 2025</strong>, a special court in Pakistan sentenced former prime minister Imran Khan and his wife, Bushra Bibi, to 17 years in prison each—10 years for criminal breach of trust and 7 years for criminal misconduct, plus fines—in the &quot;Toshakhana-II&quot; state-gifts case. Prosecutors alleged the couple illegally retained and undervalued a luxury Bulgari jewellery set gifted to Bushra Bibi by Saudi Crown Prince Mohammed bin Salman during an official visit in May 2021. Khan, jailed since August 2023 and already serving a 14-year sentence from an earlier corruption case, dismissed the verdict as politically engineered by Pakistan&#x27;s military establishment; his legal team said they were only notified of the sentencing late the night before.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.co.uk/news/articles/c62vx2pgl0eo" target="_blank" rel="noopener noreferrer">BBC News, 20 Dec 2025</a> · <a class="inline-link" href="https://www.dawn.com/news/1963932/pti-founder-imran-khan-bushra-bibi-challenge-toshakhana-2-verdict-in-ihc" target="_blank" rel="noopener noreferrer">Dawn, 29 Dec 2025</a> · <a class="inline-link" href="https://www.dawn.com/news/2050089" target="_blank" rel="noopener noreferrer">Dawn, 9 Dec 2026</a> · <a class="inline-link" href="https://www.bolnews.com/pakistan/ihc-orders-pti-lawyers-meetings-with-jailed-imran-khan-bushra-bibi" target="_blank" rel="noopener noreferrer">Bol News, 18 Dec 2026</a></p>
+<p>---</p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>One year later, Imran Khan (now 74) and Bushra Bibi remain imprisoned in Rawalpindi&#x27;s Adiala Jail, and their appeals against the Toshakhana-II verdict—filed on 29 December 2025—are still pending before the Islamabad High Court. Access to the jailed couple and their health have become recurring flashpoints: on 9 December 2026, the Islamabad High Court ordered a fresh medical examination for Bushra Bibi by an expanded board of doctors, and on 18 December 2026 the court directed jail authorities to allow PTI lawyers to meet both prisoners. Khan&#x27;s party, Pakistan Tehreek-e-Insaf (PTI), remains Pakistan&#x27;s largest popular political force, yet his prolonged detention has effectively locked him out of electoral politics while cementing the military&#x27;s grip over Islamabad.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=qtt2lzGsWNg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Breaking News: Imran Khan, Bushra Bibi Sentenced to 17 Years in Toshakhana Case</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=RuapydRU4uc" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Imran Khan&#x27;s sons: &#x27;Our father&#x27;s prison conditions aren&#x27;t bad, they&#x27;re awful&#x27;</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=mrb03SDMNxw" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Justice Behind Closed Doors | 9 May &amp; Pakistan&#x27;s Military Courts</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-5-anos" data-section="Hace 5 años" aria-labelledby="h-hace-5-anos">
+<header class="section-head">
+<h2 id="h-hace-5-anos">Hace 5 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-5-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Joe Manchin kills Biden&#x27;s Build Back Better Act on Fox News Sunday</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>19 December 2021</strong>, West Virginia Senator Joe Manchin went on <em>Fox News Sunday</em> and declared, &quot;I cannot vote to continue with this piece of legislation. I just can&#x27;t,&quot; effectively killing President Joe Biden&#x27;s signature roughly $1.75 trillion Build Back Better Act in an evenly split 50–50 Senate. Manchin cited surging inflation, the national debt, and the true ten-year cost of programs like the expanded Child Tax Credit and universal pre-K. The White House responded with an unusually blistering statement accusing Manchin of breaking his commitments, and the defeat appeared to end Democrats&#x27; hopes of passing major climate or social legislation before the 2022 midterms.</p>
+<p>Sources: <a class="inline-link" href="https://www.congress.gov/crs-product/IN12624" target="_blank" rel="noopener noreferrer">Congressional Research Service, Dec 2025</a> · <a class="inline-link" href="https://legis1.com/news/inflation-reduction-act-energy-tax-credits" target="_blank" rel="noopener noreferrer">Legis1, Dec 2026</a> · <a class="inline-link" href="https://hotpaths.com/republicans-should-kick-the-living-daylights-out-of-ira-over-reach-says-joe-manchin/" target="_blank" rel="noopener noreferrer">Hot Paths, Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Build Back Better never passed, and its social-safety-net pillars—universal pre-K, paid family leave, and the expanded Child Tax Credit—died with it. However, eight months later in August 2022, Manchin surprised Washington by cutting a narrower deal with Senate Majority Leader Chuck Schumer: the Inflation Reduction Act (IRA), which delivered the largest federal climate and clean-energy investment in U.S. history alongside Medicare drug-price negotiation. Five years on, much of that compromise has been unwound: the Republican-led 2025 reconciliation law (the One Big Beautiful Bill Act) repealed or curtailed nearly every IRA clean-energy tax credit. Manchin left the Democratic Party in 2024, retired from the Senate in January 2025, and as recently as December 2026 has continued defending his skepticism of IRA spending while urging Republicans to trim what he calls regulatory &quot;over-reach.&quot;</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=h61hhGMe_oA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Joe Manchin: &#x27;I cannot vote&#x27; for Build Back Better amid &#x27;real&#x27; inflation</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=4pRrEe3Qteo" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Joe Manchin says he &#x27;cannot get there&#x27; on Build Back Better bill</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Hong Kong holds its first &quot;patriots-only&quot; legislative election with record-low turnout</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>19 December 2021</strong>, Hong Kong held its first Legislative Council (LegCo) election under Beijing&#x27;s sweeping electoral overhaul, which slashed directly elected seats from half of the chamber to 20 out of 90 and required every candidate to pass a loyalty vetting committee. With the pro-democracy opposition jailed, exiled, or boycotting the poll, pro-Beijing loyalists won 89 of the 90 seats. Voter turnout collapsed to 30.2 percent—the lowest since the 1997 handover from Britain and nearly half the 58 percent recorded in 2016—even after authorities offered free public transit on election day and warned that inciting a boycott was a crime.</p>
+<p>Sources: <a class="inline-link" href="https://www.scmp.com/news/hong-kong/politics/article/3335532/voter-turnout-hong-kong-legco-poll-surpasses-record-low-2021" target="_blank" rel="noopener noreferrer">South China Morning Post, 7 Dec 2025</a> · <a class="inline-link" href="https://www.reuters.com/world/china/hong-kong-election-turnout-focus-amid-anger-over-deadly-fire-2025-12-06/" target="_blank" rel="noopener noreferrer">Reuters, 6 Dec 2025</a> · <a class="inline-link" href="https://www.macaubusiness.com/hong-kong-legco-voter-turnout-reaches-31-9-pct-slightly-above-2021-record-low/" target="_blank" rel="noopener noreferrer">Macau Business, 7 Dec 2025</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The 2021 vote permanently transformed Hong Kong&#x27;s legislature from a fractious check on the executive into a compliant body that unanimously passed the city&#x27;s domestic national security law (Article 23) in March 2024. Five years on, voter disengagement has hardened into the new normal: in the subsequent LegCo election held in December 2025, turnout edged up only marginally to 31.9 percent—still near record lows—while the total number of registered voters shrank by 7.6 percent to about 4.13 million amid public frustration over governance and a deadly local fire. With major opposition figures like Jimmy Lai convicted and pro-democracy parties dissolved, Beijing&#x27;s &quot;patriots administering Hong Kong&quot; model is fully entrenched.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=lIDTDlbmS7M" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Rise of the Patriots: Hong Kong</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=zkYu2QOgJpQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">How China reshaped Hong Kong ahead of the elections</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=e2zUj-yFuoM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Will vote usher in a new era in Hong Kong? | Inside Story</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>The FDA authorizes Paxlovid, the first oral antiviral pill for COVID-19</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>22 December 2021</strong>, as the Omicron wave was overwhelming hospitals worldwide, the U.S. Food and Drug Administration granted Emergency Use Authorization to Pfizer&#x27;s Paxlovid (nirmatrelvir and ritonavir), the first at-home oral antiviral pill for COVID-19. Clinical trial data had shown the five-day regimen cut the risk of hospitalization or death by 89 percent in high-risk unvaccinated adults when taken within days of symptom onset. Public-health officials hailed the pill as a turning point that could shift COVID-19 treatment out of emergency rooms and into neighborhood pharmacies, though early supplies were tightly rationed.</p>
+<p>Sources: <a class="inline-link" href="https://www.drugs.com/history/paxlovid.html" target="_blank" rel="noopener noreferrer">Drugs.com FDA Approval History</a> · <a class="inline-link" href="https://text.npr.org/1066761436" target="_blank" rel="noopener noreferrer">NPR, 23 Dec 2021</a> · <a class="inline-link" href="https://ycharts.com/indicators/pfizer_inc_pfe_paxlovid_revenue_currencys" target="_blank" rel="noopener noreferrer">YCharts Pfizer Paxlovid Revenue</a> · <a class="inline-link" href="https://futureclinic.com/blog/paxlovid-cost-without-insurance" target="_blank" rel="noopener noreferrer">FutureClinic, Dec 2026</a></p>
+<p>---</p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Paxlovid earned full FDA approval in May 2023 and remains the standard first-line antiviral for older and high-risk COVID-19 patients, though real-world use proved more nuanced than early headlines suggested: drug-interaction warnings (from its ritonavir component), &quot;Paxlovid rebound&quot; cases, and lower relative benefit in already-vaccinated, lower-risk people narrowed its routine use. Commercially, Pfizer rode a massive pandemic boom-and-bust—annual Paxlovid revenue fell from its 2022 pandemic peak to roughly $5.7 billion in 2024 and $2.36 billion in 2025. As of December 2026, Pfizer&#x27;s U.S. list price stands at $1,541 per five-day pack, and the federal patient-assistance program that keeps the drug free for eligible uninsured Americans is scheduled to expire on 31 December 2026.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=d0YYRzfA3tE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Pfizer Covid antiviral pill Paxlovid receives emergency authorization</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=m5h-e8ag9Jw" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Pfizer&#x27;s Covid drug reduced hospitalization, death risk by 89% in final results</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-10-anos" data-section="Hace 10 años" aria-labelledby="h-hace-10-anos">
+<header class="section-head">
+<h2 id="h-hace-10-anos">Hace 10 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-10-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>East Aleppo falls and tens of thousands are evacuated after a four-year siege</h3>
+<p class="summary-label">Qué pasó</p>
+<p>Between <strong>15 and 22 December 2016</strong>, following months of relentless Syrian government and Russian airstrikes that flattened hospitals and cut off food supplies, tens of thousands of civilians and rebel fighters were bused out of ruined eastern Aleppo under a Russian- and Turkish-brokered evacuation deal. The evacuation—repeatedly halted by militias and attacks on convoys—ended more than four years of brutal urban warfare in Syria&#x27;s largest pre-war city. The fall of East Aleppo was widely viewed as the decisive turning point of the Syrian civil war, cementing Bashar al-Assad&#x27;s military survival with backing from Russia and Iran while displacing most of the eastern city&#x27;s surviving residents to Idlib province.</p>
+<p>Sources: <a class="inline-link" href="https://www.reuters.com/world/two-years-after-assads-fall-syrians-rebuild-largely-their-own-2026-12-07/" target="_blank" rel="noopener noreferrer">Reuters, 7 Dec 2026</a> · <a class="inline-link" href="https://www.irishtimes.com/world/middle-east/2026/12/08/thousands-are-returning-home-to-syria-but-daunting-challenges-await/" target="_blank" rel="noopener noreferrer">The Irish Times, 8 Dec 2026</a> · <a class="inline-link" href="https://sana.sy/en/syria/2284734/" target="_blank" rel="noopener noreferrer">SANA, Dec 2025</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Ten years later, history has flipped completely. In late November 2024, opposition forces led by Hay&#x27;at Tahrir al-Sham launched a lightning offensive out of Idlib that recaptured Aleppo in days and toppled Bashar al-Assad&#x27;s regime on 8 December 2024, sending Assad into exile in Russia. In December 2026—marking both the tenth anniversary of the 2016 evacuation and the second anniversary of Assad&#x27;s fall—White Helmets rescuers marched openly through central Aleppo, and thousands of displaced Syrians have returned home. Yet reconstruction remains daunting: large swaths of eastern Aleppo still lie in rubble, international aid has lagged, and residents have relied heavily on community-led drives—including a local campaign that raised $426 million for basic service rehabilitation—to rebuild largely on their own.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=8jFHbo0Cgu8" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">For Sama (full documentary)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=K2pYmzKMdnw" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Syria Aleppo: Evacuation grinds to a halt</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=np4qbAfZAWA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Syria: Escape from Aleppo</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>IMF chief Christine Lagarde is convicted of negligence in France—and keeps her job</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>19 December 2016</strong>, France&#x27;s Cour de Justice de la République convicted International Monetary Fund Managing Director Christine Lagarde of criminal negligence for failing to challenge a €404 million state arbitration payout to businessman Bernard Tapie in 2008, when she was France&#x27;s finance minister. In an unusual twist, the court imposed no prison term, no fine, and no criminal record, citing her international standing and the pressures of the 2008 global financial crisis. Within hours, the IMF&#x27;s executive board reaffirmed its &quot;full confidence&quot; in Lagarde, allowing her to keep her post despite the guilty verdict.</p>
+<p>Sources: <a class="inline-link" href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html" target="_blank" rel="noopener noreferrer">ECB Press Release, 14 Dec 2026</a> · <a class="inline-link" href="https://www.bloomberg.com/news/articles/2026-12-16/de-cos-gets-eu-leaders-green-light-to-succeed-lagarde-at-ecb" target="_blank" rel="noopener noreferrer">Bloomberg, 16 Dec 2026</a> · <a class="inline-link" href="https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde" target="_blank" rel="noopener noreferrer">Axios, 16 Dec 2026</a> · <a class="inline-link" href="https://agenceurope.eu/en/bulletin/article/13971/1/christine-lagarde-announces-decision-to-step-down-from-monetary-institution-on-7-february-2027" target="_blank" rel="noopener noreferrer">Agence Europe, 29 Oct 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The conviction barely dented Lagarde&#x27;s career. She served at the IMF until 2019, when EU leaders tapped her to become the first woman president of the European Central Bank (ECB), where she steered the eurozone through the COVID-19 pandemic and the post-2022 inflation surge. Bernard Tapie, meanwhile, was later ordered to repay the state and died of cancer in October 2021 at age 78. Almost exactly ten years to the day after her Paris verdict, Lagarde&#x27;s ECB chapter is closing: after announcing in October 2026 that she will step down early on 7 February 2027, EU leaders formally approved former Bank of Spain governor Pablo Hernández de Cos on 16 December 2026 to succeed her.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=vu6k2sWcI2k" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Christine Lagarde: IMF chief convicted over payout</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=7dMonHSdmrs" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">IMF chief Christine Lagarde found guilty over tycoon payout</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>China seizes a U.S. Navy underwater drone in the South China Sea</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>15 December 2016</strong>—news that broke globally on 16 December—a Chinese Navy rescue vessel deployed a small boat and plucked an unclassified U.S. Navy oceanographic underwater glider out of international waters roughly 50 nautical miles northwest of Subic Bay, right in front of the American survey ship USNS <em>Bowditch</em>. The Pentagon condemned the seizure as unlawful under international maritime law and demanded its immediate return, while President-elect Donald Trump escalated the spat on Twitter—first misspelling &quot;unprecedented&quot; as &quot;unpresidented&quot; and then telling Beijing to &quot;keep the drone they stole.&quot; China returned the glider on <strong>20 December 2016</strong>, claiming it had removed an unidentified device to ensure navigational safety.</p>
+<p>Sources: <a class="inline-link" href="https://www.reuters.com/article/business/autos-transportation/corrected-update-5-china-seizes-us-underwater-drone-in-south-china-sea-idUSL1N1EB0VE/" target="_blank" rel="noopener noreferrer">Reuters, 16 Dec 2016</a> · <a class="inline-link" href="https://www.reuters.com/article/world/china-returns-underwater-drone-us-condemns-unlawful-seizure-idUSKBN1490ED/" target="_blank" rel="noopener noreferrer">Reuters, 20 Dec 2016</a> · <a class="inline-link" href="https://www.lawfaremedia.org/article/chinas-capture-us-underwater-drone-violates-law-sea" target="_blank" rel="noopener noreferrer">Lawfare, Dec 2016</a> · <a class="inline-link" href="https://www.nbr.org/publication/the-implications-of-chinas-seizure-of-a-u-s-navy-drone/" target="_blank" rel="noopener noreferrer">NBR Analysis</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>What looked at the time like a brief, bizarre diplomatic episode proved to be an early warning of a decade of intensifying gray-zone maritime rivalry in the South China Sea. Maritime-law scholars noted that the seizure tested legal boundaries around sovereign immunity for unmanned naval systems—a domain that has expanded dramatically over the past ten years as both Washington and Beijing deploy swarms of autonomous undersea and surface drones for surveillance and anti-submarine warfare. Ten years on, confrontations near the Philippines&#x27; exclusive economic zone—especially around Second Thomas and Sabina Shoals—have become routine, and unmanned undersea vehicles sit at the center of Indo-Pacific deterrence planning.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=T4eKWceXMW4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">The Motives Behind China&#x27;s U.S. Drone Seizure</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=426sFdv3Nz4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Pentagon: China will give back drone</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=RtUC9UHWnio" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">China, U.S. Seek to Resolve Drone Controversy</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+Fuente: <code>2026-12-18.md</code><br>
+Investigado por Past Minerva&#x27;s owl · Generado el 18 de diciembre de 2026, 09:27 (hora de Bogotá, UTC−5)
+</div>
+</footer>
+<script>
+(function(){
+  // Back-to-top: smooth scroll without leaving #top in the URL.
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a.top');
+    if(!a)return;
+    e.preventDefault();
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+    if(history.replaceState)history.replaceState(null,'',location.pathname+location.search);
+  });
+})();
+</script>
+</body>
+</html>
