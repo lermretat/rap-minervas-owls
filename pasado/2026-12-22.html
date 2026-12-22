@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)">
+<title>Noticias del pasado — Martes 22 de diciembre de 2026</title>
+<style>
+:root{
+  --paper:#f6f3ec; --card:#ffffff; --ink:#1c1a17; --ink-2:#3b3731; --muted:#6f695f;
+  --rule:#e3ddd1; --rule-strong:#1c1a17; --accent:#a3161b; --accent-soft:#f7e4e1;
+  --pill:#f3efe6; --pill-ink:#36322b; --pill-border:#e1dacb; --nav-bg:rgba(246,243,236,.92);
+  --shadow:0 1px 2px rgba(28,26,23,.05),0 6px 20px rgba(28,26,23,.05);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Georgia","Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#131211; --card:#1c1b19; --ink:#efebe3; --ink-2:#d6d0c5; --muted:#a39c90;
+    --rule:#2f2c28; --rule-strong:#efebe3; --accent:#ff7a6b; --accent-soft:#3a201d;
+    --pill:#262421; --pill-ink:#e6e0d5; --pill-border:#38342f; --nav-bg:rgba(19,18,17,.9);
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:17px;line-height:1.6;text-rendering:optimizeLegibility}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+/* masthead */
+.masthead{padding:34px 0 18px;text-align:center}
+.masthead .kicker{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 10px}
+.masthead h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.08;margin:0;
+  font-weight:700;letter-spacing:-.01em}
+.masthead .dek{max-width:720px;margin:14px auto 0;color:var(--ink-2);font-style:italic;font-size:1.06rem}
+.masthead .meta{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:12px;
+  letter-spacing:.02em}
+.masthead .meta span+span::before{content:"·";margin:0 .55em;color:var(--rule)}
+.rule-double{border:0;border-top:3px double var(--rule-strong);margin:0;opacity:.85}
+/* table of contents */
+.toc{position:sticky;top:0;z-index:10;background:var(--nav-bg);
+  -webkit-backdrop-filter:saturate(1.4) blur(8px);backdrop-filter:saturate(1.4) blur(8px);
+  border-bottom:1px solid var(--rule)}
+.toc .wrap{display:flex;align-items:center;gap:8px;padding-top:10px;padding-bottom:10px;
+  overflow-x:auto;scrollbar-width:none}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc .label{font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--muted);font-weight:700;margin-right:4px;white-space:nowrap}
+.toc a{font-family:var(--sans);font-size:.85rem;text-decoration:none;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+  border:1px solid var(--rule);background:var(--card);color:var(--ink-2);transition:border-color .15s,color .15s}
+.toc a:hover,.toc a:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.toc .count{font-size:.72rem;font-weight:700;min-width:1.5em;text-align:center;padding:1px 6px;
+  border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+@media (min-width:900px){.toc .wrap{flex-wrap:wrap;justify-content:center}}
+/* sections */
+main{padding:26px 0 10px}
+.section{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);
+  padding:22px 22px 24px;margin:0 0 26px;scroll-margin-top:70px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  border-bottom:2px solid var(--rule-strong);padding-bottom:10px;margin-bottom:18px}
+.section-head h2{margin:0;font-size:1.65rem;line-height:1.15;letter-spacing:-.005em;
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.section-head h2::before{content:"";display:inline-block;width:10px;height:10px;
+  background:var(--accent);border-radius:2px;transform:translateY(-2px)}
+.section-head .sub{font-family:var(--sans);font-size:.78rem;color:var(--muted);font-weight:500;letter-spacing:.02em}
+.section-head .top{font-family:var(--sans);font-size:.75rem;color:var(--muted);text-decoration:none;white-space:nowrap}
+.section-head .top:hover{color:var(--accent)}
+.stories{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:860px){
+  .stories{grid-template-columns:1fr 1fr}
+  .story.lead,.story.span{grid-column:1/-1}
+}
+.story{position:relative;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;
+  border:1px solid var(--rule);border-radius:10px;padding:16px 18px 16px 14px;
+  background:var(--card);scroll-margin-top:80px;transition:border-color .15s,box-shadow .15s}
+.story:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.story .num{font-size:2rem;line-height:1;font-weight:700;color:var(--accent);min-width:1.3em;
+  text-align:right;font-variant-numeric:lining-nums tabular-nums;padding-top:2px}
+.story .body{min-width:0}
+.story h3{margin:0 0 6px;font-size:1.16rem;line-height:1.3;font-weight:700}
+.story.lead{background:linear-gradient(180deg,var(--accent-soft),transparent 70%),var(--card)}
+.story.lead .num{font-size:2.8rem}
+.story.lead h3{font-size:1.5rem;line-height:1.22}
+.story p{margin:0 0 8px;color:var(--ink-2)}
+.story.lead p{font-size:1.04rem}
+.story p:last-child{margin-bottom:0}
+.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:0;list-style:none}
+.pill{font-family:var(--sans);font-size:.74rem;font-weight:600;line-height:1.2;text-decoration:none;
+  display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
+  background:var(--pill);color:var(--pill-ink);border:1px solid var(--pill-border);
+  transition:background .15s,color .15s,border-color .15s}
+.pill::after{content:"↗";font-size:.85em;opacity:.55}
+.pill:hover,.pill:focus-visible{background:var(--accent);color:#fff;border-color:var(--accent);outline:none}
+.pill:hover::after{opacity:.9}
+.inline-link{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+a.xref{color:var(--accent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--accent)}
+/* tracked / un-numbered items */
+.items{display:grid;gap:12px}
+.item{border-left:3px solid var(--accent);padding:6px 4px 6px 16px}
+.item h3{margin:0 0 4px;font-size:1.1rem;line-height:1.3}
+.item p{margin:0 0 6px;color:var(--ink-2)}
+.item p:last-child{margin-bottom:0}
+.section .note,.section .para{color:var(--ink-2);margin:0 0 12px}
+.section .note{font-style:italic;color:var(--muted)}
+.section h4.sub-h{font-size:1.05rem;margin:18px 0 10px;font-family:var(--sans);
+  text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.section blockquote{margin:0 0 12px;padding:4px 14px;border-left:3px solid var(--rule);color:var(--ink-2);font-style:italic}
+.section hr{border:0;border-top:1px solid var(--rule);margin:16px 0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.section table{border-collapse:collapse;margin:0 0 12px;font-family:var(--sans);font-size:.85rem;display:block;overflow-x:auto}
+.section th,.section td{border:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}
+.section th{background:var(--pill)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+  background:var(--pill);padding:1px 5px;border-radius:4px}
+/* footer */
+footer{border-top:1px solid var(--rule);margin-top:10px;padding:18px 0 34px;text-align:center;
+  font-family:var(--sans);font-size:.76rem;color:var(--muted);line-height:1.7}
+footer code{font-size:.95em}
+/* small screens */
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 12px}
+  .masthead{padding:24px 0 14px}
+  .section{padding:16px 14px 18px;border-radius:12px;margin-bottom:18px}
+  .section-head h2{font-size:1.4rem}
+  .story{padding:14px 14px 14px 10px;gap:2px 10px}
+  .story .num{font-size:1.6rem}
+  .story.lead .num{font-size:2.1rem}
+  .story.lead h3{font-size:1.28rem}
+}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:10px}
+.foot .sources{margin:0}
+@media print{
+  .toc,.section-head .top{display:none}
+  body{background:#fff;color:#000}
+  .section,.story{box-shadow:none;break-inside:avoid}
+  .pill::after{content:" (" attr(href) ")";opacity:1}
+}/* design-review: review.css applied */
+/* design-review: iPhone readability + tap targets */
+@media (max-width:560px){
+  .story{display:block;padding:14px}
+  .story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+  .story h3{font-size:1.12rem}
+  .story.lead h3{font-size:1.3rem}
+  .story p{font-size:1.02rem;line-height:1.55}
+  .masthead h1{font-size:1.9rem}
+  .masthead .dek{font-size:1rem}
+}
+@media (pointer:coarse){
+  .pill{min-height:44px;padding:10px 14px;font-size:.82rem}
+  .toc a{min-height:44px}
+  .section-head .top{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+  a.xref{padding:6px 0}
+}
+.toc{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+@media (min-width:900px){.toc{-webkit-mask-image:none;mask-image:none}}
+.story{scroll-margin-top:72px}
+
+/* past-news additions */
+.era{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.story .orig-date{display:block;font-family:var(--sans);font-size:.78rem;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
+.story .orig-date time{color:var(--accent)}
+.story h3{overflow-wrap:anywhere}
+.today{margin:12px 0 4px;padding:12px 14px;border-radius:10px;background:var(--accent-soft);border-left:4px solid var(--accent)}
+.today .today-label{display:flex;align-items:center;gap:6px;margin:0 0 4px;font-family:var(--sans);font-size:.72rem;
+  font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.today .today-label::before{content:"↻";font-size:1rem;letter-spacing:0}
+.today p{margin:0;color:var(--ink)}
+.story .today p.today-label{font-size:.72rem;line-height:1.3;margin:0 0 4px;color:var(--accent)}
+.story .orig-date{font-size:.78rem!important}
+.story p.summary-label,.story.lead p.summary-label{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.foot .src-label{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);width:100%}
+.placeholder{outline:2px dashed #c08a00;outline-offset:2px;background:repeating-linear-gradient(135deg,transparent 0 8px,rgba(192,138,0,.08) 8px 16px)}
+.ph-banner{font-family:var(--sans);font-size:.8rem;text-align:center;padding:8px 12px;background:#fff3cd;color:#5c4300;border-bottom:1px solid #e6cf7a}
+@media (prefers-color-scheme:dark){.ph-banner{background:#3a2f0f;color:#f5dd94;border-color:#5c4a18}}
+.empty{font-family:var(--sans);color:var(--muted);font-style:italic;margin:0}
+/* index */
+.days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media (min-width:860px){.days{grid-template-columns:1fr 1fr}}
+.day a{display:block;min-height:44px;text-decoration:none;border:1px solid var(--rule);border-radius:10px;padding:14px;background:var(--card);transition:border-color .15s}
+.day a:hover,.day a:focus-visible{border-color:var(--accent);outline:none}
+.day .d{display:block;font-weight:700;font-size:1.12rem;line-height:1.3}
+.day .lead{display:block;color:var(--ink-2);font-size:.98rem;margin-top:4px}
+.day .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.day .chip{font-family:var(--sans);font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--pill);border:1px solid var(--pill-border);color:var(--pill-ink)}
+.day.latest a{background:linear-gradient(180deg,var(--accent-soft),transparent 80%),var(--card)}
+.day .new{font-family:var(--sans);font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-left:6px}
+</style>
+<style>
+.videos{margin-top:12px;padding-top:10px;border-top:1px dashed var(--rule);font-family:var(--sans)}
+.videos-label{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.7rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.videos-label svg{width:14px;height:14px;flex:none;fill:currentColor}
+.videos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.videos li{min-width:0;max-width:100%}
+.vchip{display:flex;align-items:center;gap:10px;min-height:44pt;max-width:100%;padding:6px 14px 6px 8px;
+  border-radius:12px;text-decoration:none;background:var(--pill);color:var(--pill-ink);
+  border:1px solid var(--pill-border);transition:background .15s,color .15s,border-color .15s}
+.vchip .vplay{flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);
+  display:inline-flex;align-items:center;justify-content:center}
+.vchip .vplay svg{width:12px;height:12px;fill:#fff;margin-left:2px}
+.vchip .vtxt{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.vchip .vtitle{font-size:.86rem;font-weight:600;overflow-wrap:anywhere}
+.vchip .vhost{font-size:.7rem;color:var(--muted)}
+.vchip:hover,.vchip:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+@media (prefers-color-scheme:dark){.vchip .vplay svg{fill:var(--card)}}
+</style>
+<style>
+/* periodico: newspaper look */
+:root{--paper:#f2ebda;--nav-bg:rgba(242,235,218,.94);--np-rule:#c9bda4;--np-name:"Old English Text MT","Goudy Text MT",Didot,"Bodoni 72","Bodoni MT","Big Caslon",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--paper:#131211;--nav-bg:rgba(19,18,17,.94);--np-rule:#3b3732}}
+.masthead{padding:20px 0 0}
+.masthead .wrap{display:flex;flex-direction:column}
+.masthead .kicker{order:0;font:900 clamp(2.1rem,8.6vw,4.4rem)/1.05 var(--np-name);letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:0 0 12px}
+.masthead h1{order:1;font-size:1.05rem;line-height:1.3;font-weight:700;border-top:1px solid var(--ink);padding:8px 0 0}
+.masthead .dek+.meta{order:2;margin:4px 0 0;padding:0 0 8px;border-bottom:3px double var(--ink)}
+.masthead .dek{order:3;margin-top:10px;font-size:1rem}
+.masthead .meta+.meta{order:4;margin-top:4px}
+.rule-double{display:none}
+.toc{border-bottom:1px solid var(--np-rule)}
+.toc a,.pill,.today,.smap,.story,.section,.vchip{border-radius:3px}
+.toc a{background:none}
+main{padding-top:16px}
+.section{background:none;border:0;box-shadow:none;padding:0;margin:0 0 30px}
+.section-head{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin-bottom:14px}
+.section-head h2{text-transform:uppercase;letter-spacing:.06em;font-size:1.35rem}
+.section-head h2::before{display:none}
+.story{display:block;background:none;border:0;border-bottom:1px solid var(--np-rule);padding:0 0 14px}
+.story:last-child{border-bottom:0}
+.story.lead{background:none}
+.story:target{box-shadow:none;outline:2px solid var(--accent);outline-offset:4px}
+.story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+.story h3{font-weight:800;letter-spacing:-.005em}
+.story.lead h3{font-size:clamp(1.35rem,3.4vw,2.1rem);line-height:1.15}
+main>.section:first-child .lead h3+p:not([class])::first-letter,main>.section:first-child .lead .summary-label+p::first-letter{float:left;font-size:3.3em;line-height:.8;margin:.07em .07em 0 0;font-weight:700;color:var(--ink)}
+footer{border-top:3px double var(--ink)}
+@media (min-width:860px){
+.stories{display:block;columns:2;column-gap:34px;column-rule:1px solid var(--np-rule)}
+.story{break-inside:avoid;margin:0 0 14px}
+.story.lead,.story.span{column-span:all;border-bottom:1px solid var(--ink);padding-bottom:18px;margin-bottom:16px}
+.story.lead p:not([class]){columns:2 19em;column-gap:34px;column-rule:1px solid var(--np-rule)}
+}
+@media (min-width:1200px){.wrap{max-width:1240px}.stories{columns:3}.stories:not(:has(>:nth-child(3))){columns:2}}
+</style>
+</head>
+<body id="top">
+<header class="masthead">
+<div class="wrap">
+<p class="kicker">Noticias del pasado</p>
+<h1>Martes 22 de diciembre de 2026</h1>
+<p class="dek">Lo que importaba hace 1 mes, 1 año, 5 y 10 años, y cómo se conecta con hoy.</p>
+<p class="meta"><span>12 noticias</span><span>4 épocas</span><span>0 fuentes enlazadas</span></p>
+<p class="meta"><span><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px">← Volver al inicio</a></span></p>
+</div>
+</header>
+<hr class="rule-double">
+<nav class="toc" id="indice" aria-label="Índice de secciones">
+<div class="wrap"><span class="label">Índice</span><a href="#hace-1-mes">Hace 1 mes<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-1-ano">Hace 1 año<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-5-anos">Hace 5 años<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-10-anos">Hace 10 años<span class="count" aria-label="3 noticias">3</span></a></div>
+</nav>
+<main class="wrap">
+<section class="section" id="hace-1-mes" data-section="Hace 1 mes" aria-labelledby="h-hace-1-mes">
+<header class="section-head">
+<h2 id="h-hace-1-mes">Hace 1 mes<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-mes-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>COP31 climate talks in Antalya collapse without a final agreement</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>22 November 2026</strong>, the 31st UN Climate Change Conference (COP31) in Antalya, Turkey—hosted by Turkey with negotiations presided over by Australia—ended in deadlock after running two days past its scheduled close, becoming a rare UN climate summit to adjourn without an overarching political cover decision. The proposed &quot;Antalya Pact&quot; collapsed when the European Union, the United Kingdom, Panama, the Marshall Islands, and several developing-nation allies refused to adopt a draft text that omitted explicit language on transitioning away from fossil fuels. While some technical decisions survived, the breakdown exposed a deep rift between petrostates and high-ambition blocs over how to turn past pledges into binding emissions cuts and climate finance.</p>
+<p>Sources: <a class="inline-link" href="https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected" target="_blank" rel="noopener noreferrer">The Guardian, 22 Nov 2026</a> · <a class="inline-link" href="https://www.politico.com/news/2026/11/22/global-climate-talks-have-collapsed-heres-what-just-happened-01179721" target="_blank" rel="noopener noreferrer">POLITICO, 22 Nov 2026</a> · <a class="inline-link" href="https://www.bbc.co.uk/news/articles/cky970n83rvjo" target="_blank" rel="noopener noreferrer">BBC News</a> · <a class="inline-link" href="https://commonslibrary.parliament.uk/research-briefings/cbp-12303/" target="_blank" rel="noopener noreferrer">UK House of Commons Library, 15 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>One month on, governments and climate policy bodies—including a mid-December UK House of Commons Library briefing and analyses from the World Economic Forum and IISD—are treating the Antalya failure as a structural stress test for UN consensus diplomacy ahead of COP32. Rather than reopening the failed Antalya text, negotiators and multilateral banks are scrambling to rebuild trust through smaller &quot;coalitions of the willing&quot; on energy-transition finance and adaptation before the 2027 negotiating cycle begins, though the absence of a unified fossil-fuel roadmap leaves global climate governance noticeably weaker entering 2027.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=W9SqDdHtOdE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">How two words derailed the world&#x27;s biggest climate summit</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=k7rdzyGqtLE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">COP31 climate talks collapse over fossil fuel language</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=f2sn-EjuFB8" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Why did COP31 climate talks collapse without a deal?</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>ESA and JAXA&#x27;s BepiColombo spacecraft enters orbit around Mercury</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>21 November 2026</strong> (22 November JST), the joint European Space Agency (ESA) and Japan Aerospace Exploration Agency (JAXA) mission BepiColombo successfully inserted itself into orbit around Mercury, capping an eight-year interplanetary journey that began atop an Ariane 5 rocket in October 2018. Arriving about a year later than originally planned due to earlier electric-thruster power glitches, the composite spacecraft overcame a last-minute software anomaly that shortened its orbit-insertion burn, becoming only the third mission in history—and the first two-orbiter mission—to reach the Solar System&#x27;s innermost planet.</p>
+<p>Sources: <a class="inline-link" href="https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge" target="_blank" rel="noopener noreferrer">ESA, 23 Nov 2026</a> · <a class="inline-link" href="https://www.isas.jaxa.jp/en/topics/004702.html" target="_blank" rel="noopener noreferrer">JAXA ISAS</a> · <a class="inline-link" href="https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/" target="_blank" rel="noopener noreferrer">NASASpaceFlight, Dec 2026</a> · <a class="inline-link" href="https://eos.org/research-and-developments/bepicolombo-arrives-at-mercury" target="_blank" rel="noopener noreferrer">Eos</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>One month after capture, the mission has cleared its next major engineering hurdle: in December 2026, ESA&#x27;s Mercury Planetary Orbiter (MPO) and JAXA&#x27;s Mercury Magnetospheric Orbiter (Mio) successfully separated into two independent spacecraft, and Mio was scheduled to jettison its protective sunshield (MOSIF) on 16 December. Both orbiters are reported healthy and undergoing instrument commissioning as they maneuver into their final science orbits ahead of full science operations in 2027, when they will jointly map Mercury&#x27;s magnetic field, interior structure, and polar ice deposits.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=WY_u83BlGtg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">BepiColombo entering orbit around Mercury</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=ZsrJxAJLUyc" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">The BepiColombo mission, explained</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=TE5mBCoHuuU" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">BepiColombo separation confirmed!</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Ukrainian naval drones sink the Russian corvette <em>Merkury</em> in Benghazi, Libya</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>22 November 2026</strong>, Ukrainian uncrewed naval drones struck and sank the Russian Navy corvette <em>Merkury</em>—one of Russia&#x27;s newer Project 20380 warships, commissioned in 2023—while it was moored at the port of Benghazi in eastern Libya, also hitting the Russian-flagged cargo vessel <em>M/V Angara</em> off the Libyan coast. President Volodymyr Zelenskyy confirmed the joint operation by Ukraine&#x27;s Security Service (SBU) and Defense Forces, saying seven sea drones took part and destroyed a Ka-27 helicopter aboard the corvette. Two Libyan naval officers later died of injuries sustained in the blast, turning the strike into a dramatic extension of Ukraine&#x27;s maritime war into the central Mediterranean.</p>
+<p>Sources: <a class="inline-link" href="https://www.theguardian.com/world/2026/nov/23/ukraine-naval-drones-strike-russian-warship-libya" target="_blank" rel="noopener noreferrer">The Guardian, 23 Nov 2026</a> · <a class="inline-link" href="https://www.defensenews.com/global/mideast-africa/2026/11/23/ukraine-confirms-it-sank-russian-corvette-in-libyan-port/" target="_blank" rel="noopener noreferrer">Defense News, 23 Nov 2026</a> · <a class="inline-link" href="https://www.reuters.com/world/ukrainian-foreign-minister-says-military-action-was-never-directed-against-libya-2026-11-26/" target="_blank" rel="noopener noreferrer">Reuters, 26 Nov 2026</a> · <a class="inline-link" href="https://www.irishtimes.com/world/europe/2026/12/02/ukraines-covert-campaign-against-russia-in-libya-raises-stakes-for-europe/" target="_blank" rel="noopener noreferrer">The Irish Times, 2 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Four weeks later, the diplomatic fallout continues to reverberate across North Africa and Europe. Both Libya&#x27;s rival Tripoli-based government and eastern authorities condemned the violation of Libyan territory, prompting Ukraine&#x27;s foreign minister to insist publicly that Kyiv&#x27;s military action was never directed against Libya. European security analysts warn that Russia and Ukraine&#x27;s covert maritime shadow war has now spilled squarely into Mediterranean shipping lanes and Libyan ports, complicating already fragile international efforts to stabilize Libya&#x27;s east-west divide.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=LeJBrQQs_sA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">How Ukraine destroyed one of Russia&#x27;s newest warships</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=TOSvCFERkGE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">WATCH: Libyan Naval Vessels Seen At Benghazi Following Reported Sinking Of Russian Warship</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=a6T_I_ES6DI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Satellite Imagery Shows Project 20380 Corvette Merkury Burning Heavily in Benghazi, Libya</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-1-ano" data-section="Hace 1 año" aria-labelledby="h-hace-1-ano">
+<header class="section-head">
+<h2 id="h-hace-1-ano">Hace 1 año<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-ano-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Niigata approves the restart of Kashiwazaki-Kariwa, the world&#x27;s largest nuclear plant</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>22 December 2025</strong>, the Niigata prefectural assembly in Japan granted crucial local consent to restart the Kashiwazaki-Kariwa Nuclear Power Plant, clearing the final political hurdle for Tokyo Electric Power Company (TEPCO) to bring reactors back online at the world&#x27;s largest nuclear facility by capacity. The vote marked a historic turning point nearly 15 years after the 2011 Fukushima Daiichi meltdown—also operated by TEPCO—triggered the shutdown of Japan&#x27;s entire nuclear fleet and deep public distrust of the utility.</p>
+<p>Sources: <a class="inline-link" href="https://apnews.com/article/japan-nuclear-energy-tepco-fukushima-31203a9b83c709ddfaff21ef170f9e88" target="_blank" rel="noopener noreferrer">AP News, 22 Dec 2025</a> · <a class="inline-link" href="https://www.world-nuclear-news.org/articles/restart-of-kashiwazaki-kariwa-reactors-approved-by-regional-assembly" target="_blank" rel="noopener noreferrer">World Nuclear News, Dec 2025</a> · <a class="inline-link" href="https://www.jaif.or.jp/en/news/8132" target="_blank" rel="noopener noreferrer">JAIF, 11 Dec 2026</a> · <a class="inline-link" href="https://www.gem.wiki/Kashiwazaki_Kariwa_nuclear_power_plant" target="_blank" rel="noopener noreferrer">Global Energy Monitor</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>One year later, the restart is no longer theoretical. Following initial startup steps in early 2026, TEPCO brought Kashiwazaki-Kariwa Unit 6 (a 1,356 MW advanced boiling-water reactor) back into commercial operation in April 2026 after roughly 14 years offline. On 10 December 2026, plant superintendent Takeyuki Inagaki addressed an International Atomic Energy Agency (IAEA) conference on nuclear plant life management to share lessons from managing equipment ageing and regulatory compliance during an extended post-disaster shutdown. The plant&#x27;s return cements Japan&#x27;s broader pivot back toward nuclear power to curb fossil-fuel imports and meet rising electricity demand from industry and data centers, even as local anti-nuclear groups remain vocal.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=gyr88QyM1rg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Japan nuclear power: Largest plant reopens years after Fukushima disaster</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=w5ScOC6dSBE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Will the World’s Biggest Nuclear Power Plant Get a Restart? | Big Take Asia</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=4PMDx-eTrlU" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Japan to reopen its largest nuclear plant after vote</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>The U.S. imposes visa bans on former EU commissioner Thierry Breton and four European digital-rights figures</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>23 December 2025</strong>, the U.S. State Department announced visa bans barring five Europeans from entering the United States over their roles in regulating or monitoring online hate speech and disinformation: former European Commissioner for the Internal Market Thierry Breton—architect of the EU&#x27;s Digital Services Act (DSA)—alongside Center for Countering Digital Hate CEO Imran Ahmed, Global Disinformation Index co-founder Clare Melford, and HateAid co-CEOs Josephine Ballon and Anna-Lena von Hodenberg. Washington framed European content-moderation rules as &quot;extraterritorial censorship&quot; of American platforms; Breton denounced the move as a &quot;McCarthyite&quot; attack, and European leaders swiftly condemned the sanctions.</p>
+<p>Sources: <a class="inline-link" href="https://www.reuters.com/legal/government/us-targets-former-eu-commissioner-activists-with-visa-bans-over-alleged-2025-12-23/" target="_blank" rel="noopener noreferrer">Reuters, 23 Dec 2025</a> · <a class="inline-link" href="https://www.politico.eu/article/us-sanctions-former-eu-commissioner-thierry-breton-for-curbing-online-hate-speech/" target="_blank" rel="noopener noreferrer">POLITICO Europe, 24 Dec 2025</a> · <a class="inline-link" href="https://www.reuters.com/world/judge-grants-injunction-blocking-us-detaining-british-anti-disinformation-2025-12-25/" target="_blank" rel="noopener noreferrer">Reuters, 25 Dec 2025</a> · <a class="inline-link" href="https://www.courtlistener.com/docket/72379411/1/coalition-for-independent-technology-research-v-rubio/" target="_blank" rel="noopener noreferrer">CourtListener, 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>A year later, the bans have spurred both court battles and a wider transatlantic confrontation over tech sovereignty. Within days of the announcement, a U.S. federal judge granted an injunction blocking U.S. authorities from detaining Ahmed, who resides in the United States, and in 2026 research groups filed <em>Coalition for Independent Technology Research v. Rubio</em> in federal court in Washington, D.C., challenging the administration&#x27;s use of visa restrictions against disinformation researchers. Meanwhile, the broader U.S.–EU tech rift has only deepened, with Brussels defending the DSA and clashing with Washington in December 2026 over new U.S. extraterritorial hardware export rules.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=ZQWJ39_Heo0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">US bars former EU commissioner, activists over alleged censorship</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=NleFcXyd8sg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">France slams US visa ban as row over European &#x27;censorship&#x27; deepens</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=9-ndiN-zPGc" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">US visa ban targets former EU Commissioner Breton over alleged social media censorship</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>A Malaysian court rejects ex-PM Najib Razak&#x27;s house-arrest bid in the 1MDB saga</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>22 December 2025</strong>, the Kuala Lumpur High Court rejected former Malaysian prime minister Najib Razak&#x27;s bid to serve the remainder of his prison sentence under house arrest, ruling that a purported &quot;royal addendum&quot; issued by Malaysia&#x27;s former king was not legally valid because it had not been formally deliberated by the Pardons Board. Four days later, on 26 December 2025, Najib suffered an even heavier blow when the High Court convicted him on all 25 counts of abuse of power and money laundering in his main 1MDB-Tanore trial, sentencing him to 15 additional years in prison and a record RM11.38 billion (roughly US$2.8 billion) fine.</p>
+<p>Sources: <a class="inline-link" href="https://apnews.com/article/malaysia-corruption-najib-house-arrest-f762023a3e5ddcaa5496e33a63b3d368" target="_blank" rel="noopener noreferrer">AP News, 22 Dec 2025</a> · <a class="inline-link" href="https://www.channelnewsasia.com/asia/malaysia-najib-razak-1mdb-trial-corruption-money-laundering-kuala-lumpur-high-court-5707971" target="_blank" rel="noopener noreferrer">Channel NewsAsia, 26 Dec 2025</a> · <a class="inline-link" href="https://theedgemalaysia.com/node/825165" target="_blank" rel="noopener noreferrer">The Edge Malaysia, 10 Nov 2026</a> · <a class="inline-link" href="https://www.thestar.com.my/news/nation/2026/12/02/najib-gets-90-day-extension-to-file-petition-of-appeal-in-1mdb-case" target="_blank" rel="noopener noreferrer">The Star, 2 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>One year on, Najib&#x27;s legal fortunes have taken another dramatic twist that continues to test Malaysia&#x27;s political coalition. Following a fresh royal clemency decision by Malaysia&#x27;s king, a Malaysian court in November 2026 cleared the way for Najib to serve the remainder of his earlier SRC International sentence under house arrest, though the Attorney General&#x27;s Chambers moved to challenge or delay implementation. Separately, on 2 December 2026, Najib was granted a 90-day extension to file his petition of appeal against his 15-year 1MDB-Tanore conviction because full appeal records were not yet ready—ensuring the decade-old 1MDB scandal remains unresolved at the center of Malaysian politics.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=p4lj6lC4lrk" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Jho Low: Hunt for a Fugitive (Part 1)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=w0MjT7aeMeo" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Najib Razak speaks about the 1MDB scandal</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=BOXKW3xugZY" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Malaysian court clears former PM Najib Razak for house arrest transfer</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-5-anos" data-section="Hace 5 años" aria-labelledby="h-hace-5-anos">
+<header class="section-head">
+<h2 id="h-hace-5-anos">Hace 5 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-5-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>The James Webb Space Telescope launches on Christmas Day</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>25 December 2021</strong>, the James Webb Space Telescope (JWST)—a US$10 billion infrared observatory built jointly by NASA, ESA, and the Canadian Space Agency—launched aboard an Ariane 5 rocket from Kourou, French Guiana, after more than two decades of delays and cost overruns. Scientists held their breath through 344 single-point-of-failure deployments as Webb unfolded its tennis-court-sized sunshield and 6.5-meter gold-coated primary mirror en route to the Sun–Earth L2 point a million miles from Earth, where it arrived in January 2022.</p>
+<p>Sources: <a class="inline-link" href="https://science.nasa.gov/mission/webb/" target="_blank" rel="noopener noreferrer">NASA Science — Webb</a> · <a class="inline-link" href="https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/" target="_blank" rel="noopener noreferrer">NASA Science, 28 Jan 2026</a> · <a class="inline-link" href="https://www.skyatnightmagazine.com/news/webb-galaxy-mom-z14" target="_blank" rel="noopener noreferrer">BBC Sky at Night Magazine, Sep 2026</a> · <a class="inline-link" href="https://www.stsci.edu/jwst" target="_blank" rel="noopener noreferrer">STScI</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Marking five years in space this week, JWST has exceeded almost every engineering and scientific expectation. The Ariane 5 launch was so precise that it conserved enough propellant to roughly double the observatory&#x27;s planned operating lifespan toward 20 years. Scientifically, Webb has repeatedly pushed back the frontier of the observable universe—most recently confirming the galaxy MoM-z14 in 2026, seen just 280 million years after the Big Bang—while revealing unexpectedly mature early galaxies, probing exoplanet atmospheres for carbon-bearing molecules, and reshaping cosmology&#x27;s models of how the first stars and black holes formed.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=hF-7eKtzAHM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Ultimate Space Telescope</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=shPwW11MEHg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">How NASA’s Webb Telescope Will Transform Our Place in the Universe</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=AvioLeO8Weo" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Incredible Discoveries Of The James Webb Telescope</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>President Biden signs the Uyghur Forced Labor Prevention Act into law</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>23 December 2021</strong>, U.S. President Joe Biden signed the Uyghur Forced Labor Prevention Act (UFLPA) into law after it passed Congress with overwhelming bipartisan support. Taking effect in June 2022, the law established a &quot;rebuttable presumption&quot; that any goods mined, produced, or manufactured wholly or in part in China&#x27;s Xinjiang Uyghur Autonomous Region—or by designated entities linked to state labor-transfer programs—were made with forced labor and are barred from entering the United States unless importers prove otherwise with clear and convincing evidence. Beijing condemned the law as politically motivated interference and denied forced labor in Xinjiang.</p>
+<p>Sources: <a class="inline-link" href="https://www.cbp.gov/newsroom/stats/trade/uyghur-forced-labor-prevention-act-statistics" target="_blank" rel="noopener noreferrer">U.S. Customs and Border Protection — UFLPA Statistics</a> · <a class="inline-link" href="https://www.cbp.gov/trade/forced-labor/enforcement" target="_blank" rel="noopener noreferrer">CBP Forced Labor Enforcement</a> · <a class="inline-link" href="https://www.mallorygroup.com/blog-posts/uflpa-entity-list-hits-187-entities-largest-ever-expansion-includes-companies-located-outside-xinjiang" target="_blank" rel="noopener noreferrer">Mallory Alexander, 31 Jul 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Five years after enactment, the UFLPA has become one of the most consequential supply-chain laws in modern trade policy and has continued to expand across administrations. On 31 July 2026, the Department of Homeland Security added 43 Chinese firms in its largest single expansion yet, lifting the UFLPA Entity List to 187 companies across solar polysilicon, cotton, aluminum, battery materials, copper, titanium, pharmaceuticals, and food—including facilities located outside Xinjiang tied to labor transfers. U.S. Customs and Border Protection has detained tens of thousands of shipments worth billions of dollars in cumulative cargo value, forcing global automakers, apparel brands, and solar developers to bifurcate their supply chains.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=dtv_1eafJn4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Blood on the Shelves: The Secrets of Xinjiang’s Tomato Industry</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=uEVMTwx3sHo" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Why Secrecy Haunts China’s Solar Factories in Xinjiang</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=cfxJFCVX7_Q" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Uyghurs In Seafood</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>The University of Hong Kong removes the &quot;Pillar of Shame&quot; Tiananmen monument overnight</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>22–23 December 2021</strong>, workers behind barricades and tarpaulins dismantled and removed the <em>Pillar of Shame</em> from the University of Hong Kong (HKU) campus overnight. Created by Danish sculptor Jens Galschiøt and standing eight meters tall with 50 contorted figures, the statue had commemorated the victims of China&#x27;s 1989 Tiananmen Square crackdown on campus for 24 years. HKU&#x27;s Council cited legal risks and &quot;ageing&quot; structural safety concerns; within days, two other Hong Kong universities removed their own Tiananmen memorials, erasing the last prominent public monuments to June 4 on Chinese soil.</p>
+<p>Sources: <a class="inline-link" href="https://hku.hk/press/news_detail_23802.html" target="_blank" rel="noopener noreferrer">HKU Press Release, 23 Dec 2021</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2021/12/23/hong-kong-university-tiananmen-massacre-statue-pillar-shame" target="_blank" rel="noopener noreferrer">Al Jazeera, 23 Dec 2021</a> · <a class="inline-link" href="https://hongkongfp.com/2026/09/01/danish-sculptor-writes-to-hong-kong-court-asking-for-return-of-tiananmen-crackdown-monument/" target="_blank" rel="noopener noreferrer">Hong Kong Free Press, 1 Sep 2026</a> · <a class="inline-link" href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3367259/pillar-shame-sculptor-ask-denmark-negotiate-artworks-return" target="_blank" rel="noopener noreferrer">South China Morning Post, 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Five years later, the sculpture remains locked away in police custody in Hong Kong, where national security officers seized it in May 2023 as &quot;evidence&quot; in a subversion case. In September 2026, Galschiøt—who is still alive and active in Denmark—wrote formally to Hong Kong&#x27;s High Court demanding the return of his artwork following the national security convictions of former Hong Kong Alliance leaders Chow Hang-tung and Lee Cheuk-yan, who organized the city&#x27;s banned Victoria Park Tiananmen vigils and received multi-year prison sentences. Replicas and 3D-printed versions of the <em>Pillar of Shame</em> have since been displayed in Taiwan, Europe, and North America, turning the dismantled statue into an international symbol of Hong Kong&#x27;s vanished civic space.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=ijC8n6_Z2Ec" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Hong Kong university removes Tiananmen massacre statue</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=NJDTNrJSYKw" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Hong Kong university removes Tiananmen sculpture</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=9D9jhViqWjE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">University of Hong Kong removes ‘Pillar of Shame’ sculpture marking Tiananmen crackdown</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-10-anos" data-section="Hace 10 años" aria-labelledby="h-hace-10-anos">
+<header class="section-head">
+<h2 id="h-hace-10-anos">Hace 10 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-10-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>The UN Security Council passes Resolution 2334 condemning Israeli settlements after the U.S. abstains</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>23 December 2016</strong>, the UN Security Council adopted Resolution 2334 by a 14–0 vote after U.S. Ambassador Samantha Power abstained rather than casting Washington&#x27;s customary veto—a dramatic final-month break by the outgoing Obama administration with Israeli Prime Minister Benjamin Netanyahu. The resolution declared that Israeli settlements in the occupied West Bank and East Jerusalem have &quot;no legal validity,&quot; constitute a &quot;flagrant violation under international law,&quot; and demanded an immediate halt to all settlement activity. Netanyahu denounced the vote as shameful and recalled ambassadors from co-sponsoring countries, while President-elect Donald Trump vowed things at the UN would change once he took office.</p>
+<p>Sources: <a class="inline-link" href="https://www.timesofisrael.com/full-text-of-unsc-resolution-approved-dec-23-demanding-israel-stop-all-settlement-activity/" target="_blank" rel="noopener noreferrer">Times of Israel, 23 Dec 2016</a> · <a class="inline-link" href="https://www.justsecurity.org/35841/security-council-resolution-2334-u-s-abstained/" target="_blank" rel="noopener noreferrer">Just Security, Dec 2016</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units" target="_blank" rel="noopener noreferrer">Al Jazeera, 17 Dec 2026</a> · <a class="inline-link" href="https://www.securitycouncilreport.org/whatsinblue/2026/12/the-middle-east-including-the-palestinian-question-briefing-and-consultations-28.php" target="_blank" rel="noopener noreferrer">Security Council Report, Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Ten years on, Resolution 2334 remains legally binding in theory and almost wholly unheeded on the ground. In July 2024, the International Court of Justice reinforced its core premise with a landmark advisory opinion stating that Israel&#x27;s continued occupation and settlement regime are unlawful and must end as rapidly as possible. Yet settlement construction has accelerated across successive Israeli governments: on 17 December 2026, Israel&#x27;s newly sworn-in government under Prime Minister Gadi Eisenkot and Defence Minister Avigdor Lieberman advanced plans for more than 3,000 additional West Bank settlement units, prompting fresh UN warnings that a contiguous Palestinian state is slipping out of reach. Samantha Power later led USAID during the Biden administration and remains active in U.S. foreign-policy circles.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=KUhsYcc8bcg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">NRC Briefing at the UN Security Council Debate on Resolution 2334</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=mfGsY6zyU-Y" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">UNSC briefing on Israeli occupation: Resolution demands end to settler violence</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=43OMi-5KQoE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Nikki Haley UNSC Resolution 2334 Speech</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Odebrecht and Braskem plead guilty in a record $3.5 billion global bribery settlement</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>21 December 2016</strong>, Brazilian construction giant Odebrecht S.A. and its petrochemical affiliate Braskem pleaded guilty in U.S. federal court and agreed to pay at least US$3.5 billion in combined penalties to authorities in the United States, Brazil, and Switzerland—then the largest foreign-bribery resolution in history. Spinning out of Brazil&#x27;s <em>Lava Jato</em> (Operation Car Wash) probe, Odebrecht admitted running a dedicated &quot;Division of Structured Operations&quot; that paid roughly US$788 million in bribes between 2001 and 2016 across 12 countries—ten in Latin America, including Brazil, Peru, Colombia, Panama, and Venezuela, plus Angola and Mozambique—to win public infrastructure contracts.</p>
+<p>Sources: <a class="inline-link" href="https://www.transparency.org/en/news/odebrecht-bribery-scandal-ten-years-on" target="_blank" rel="noopener noreferrer">Transparency International, 25 Nov 2026</a> · <a class="inline-link" href="https://lavajatooutcomes.org/" target="_blank" rel="noopener noreferrer">Lava Jato Outcomes</a> · <a class="inline-link" href="https://obrasilianista.com.br/2026/12/15/justica/odebrecht-disputa-leilao-de-r-143-bilhoes-relembre-os-escandalos/" target="_blank" rel="noopener noreferrer">O Brasilianista, 15 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>A decade later, the scandal&#x27;s legacy is a stark study in unfinished accountability, as Transparency International underscored in a November 2026 ten-year assessment. While Odebrecht&#x27;s confessions toppled or imprisoned presidents and senior officials across Peru, Panama, Colombia, and Brazil, judicial rollbacks in Brazil dramatically reversed much of <em>Lava Jato</em>: Brazil&#x27;s Supreme Federal Court (STF) annulled the Curitiba court&#x27;s proceedings against former CEO Marcelo Odebrecht—who served prison and house-arrest time before his cases collapsed—and President Luiz Inácio Lula da Silva, whose earlier convictions were voided, won re-election in October 2026. Rebranded as Novonor in 2020 (with its engineering arm retaining the Odebrecht name), the group survived bankruptcy restructuring and in December 2026 was even competing again for multibillion-real Brazilian infrastructure auctions, while many Latin American countries still wrestle with stalled public works and unpaid reparations.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=boK0Mh2T5nk" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Brazil: The Car Wash Scandal | People and Power</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=1mKrbuZabag" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Brazil&#x27;s &#x27;Car Wash&#x27; corruption scandal explained</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=R74UrPjZj_I" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Odebrecht and Lava Jato: The Bribery Division</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Final trial results show an Ebola vaccine is up to 100% effective in Guinea</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>22–23 December 2016</strong>, <em>The Lancet</em> and the World Health Organization published final results from a landmark ring-vaccination trial in Guinea showing that the experimental Ebola vaccine rVSV-ZEBOV provided near-complete protection against the deadly Zaire ebolavirus. Among 5,837 people who received the single-dose vaccine during the tail end of West Africa&#x27;s catastrophic 2014–2016 epidemic—which killed more than 11,300 people—zero Ebola cases occurred 10 or more days after vaccination, compared with 23 cases among unvaccinated contacts. It was the first proven vaccine against a hemorrhagic fever that had terrified epidemiologists since 1976.</p>
+<p>Sources: <a class="inline-link" href="https://www.who.int/news/item/23-12-2016-final-trial-results-confirm-ebola-vaccine-provides-high-protection-against-disease" target="_blank" rel="noopener noreferrer">WHO, 23 Dec 2016</a> · <a class="inline-link" href="https://www.reuters.com/article/world/guinea-trial-shows-historic-success-for-ebola-vaccine-idUSKBN14C0HR/" target="_blank" rel="noopener noreferrer">Reuters, 23 Dec 2016</a> · <a class="inline-link" href="https://www.nejm.org/doi/full/10.1056/NEJMc2609139" target="_blank" rel="noopener noreferrer">New England Journal of Medicine, 16 Dec 2026</a> · <a class="inline-link" href="https://www.who.int/news-room/questions-and-answers/item/ebola-vaccines" target="_blank" rel="noopener noreferrer">WHO Ebola Vaccines</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Ten years later, rVSV-ZEBOV—licensed by Merck as Ervebo and prequalified by the WHO in 2019—has fundamentally changed how the world fights Ebola outbreaks. Backed by a WHO- and UNICEF-managed global emergency stockpile, Ervebo has been deployed to hundreds of thousands of frontline health workers and high-risk contacts across repeated outbreaks in the Democratic Republic of the Congo and neighboring states, sharply cutting mortality and helping extinguish flare-ups before they spiral into regional crises. On 16 December 2026, <em>The New England Journal of Medicine</em> published five-year follow-up trial data confirming durable immune responses from Zaire Ebola vaccine regimens, even as researchers in the DRC&#x27;s Ituri province run new trials in December 2026 to widen protection against other filovirus strains—such as Sudan ebolavirus—that Ervebo does not cover.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=5WQ9a4pbo04" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">WHO urges Ervebo vaccine trial in DR Congo Ebola outbreak</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=VPfJToBHk7g" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Effectiveness of rVSV-ZEBOV vaccination during the 10th Ebola virus disease epidemic</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=XMpsBOfUI2c" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Health authorities launch improved vaccination program in Beni amid Congo Ebola outbreak</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+Fuente: <code>2026-12-22.md</code><br>
+Investigado por Past Minerva&#x27;s owl · Generado el 22 de diciembre de 2026, 09:26 (hora de Bogotá, UTC−5)
+</div>
+</footer>
+<script>
+(function(){
+  // Back-to-top: smooth scroll without leaving #top in the URL.
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a.top');
+    if(!a)return;
+    e.preventDefault();
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+    if(history.replaceState)history.replaceState(null,'',location.pathname+location.search);
+  });
+})();
+</script>
+</body>
+</html>
