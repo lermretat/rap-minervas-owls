@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)">
+<title>Noticias del pasado — Viernes 25 de diciembre de 2026</title>
+<style>
+:root{
+  --paper:#f6f3ec; --card:#ffffff; --ink:#1c1a17; --ink-2:#3b3731; --muted:#6f695f;
+  --rule:#e3ddd1; --rule-strong:#1c1a17; --accent:#a3161b; --accent-soft:#f7e4e1;
+  --pill:#f3efe6; --pill-ink:#36322b; --pill-border:#e1dacb; --nav-bg:rgba(246,243,236,.92);
+  --shadow:0 1px 2px rgba(28,26,23,.05),0 6px 20px rgba(28,26,23,.05);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Georgia","Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#131211; --card:#1c1b19; --ink:#efebe3; --ink-2:#d6d0c5; --muted:#a39c90;
+    --rule:#2f2c28; --rule-strong:#efebe3; --accent:#ff7a6b; --accent-soft:#3a201d;
+    --pill:#262421; --pill-ink:#e6e0d5; --pill-border:#38342f; --nav-bg:rgba(19,18,17,.9);
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:17px;line-height:1.6;text-rendering:optimizeLegibility}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+/* masthead */
+.masthead{padding:34px 0 18px;text-align:center}
+.masthead .kicker{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 10px}
+.masthead h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.08;margin:0;
+  font-weight:700;letter-spacing:-.01em}
+.masthead .dek{max-width:720px;margin:14px auto 0;color:var(--ink-2);font-style:italic;font-size:1.06rem}
+.masthead .meta{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:12px;
+  letter-spacing:.02em}
+.masthead .meta span+span::before{content:"·";margin:0 .55em;color:var(--rule)}
+.rule-double{border:0;border-top:3px double var(--rule-strong);margin:0;opacity:.85}
+/* table of contents */
+.toc{position:sticky;top:0;z-index:10;background:var(--nav-bg);
+  -webkit-backdrop-filter:saturate(1.4) blur(8px);backdrop-filter:saturate(1.4) blur(8px);
+  border-bottom:1px solid var(--rule)}
+.toc .wrap{display:flex;align-items:center;gap:8px;padding-top:10px;padding-bottom:10px;
+  overflow-x:auto;scrollbar-width:none}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc .label{font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--muted);font-weight:700;margin-right:4px;white-space:nowrap}
+.toc a{font-family:var(--sans);font-size:.85rem;text-decoration:none;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+  border:1px solid var(--rule);background:var(--card);color:var(--ink-2);transition:border-color .15s,color .15s}
+.toc a:hover,.toc a:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.toc .count{font-size:.72rem;font-weight:700;min-width:1.5em;text-align:center;padding:1px 6px;
+  border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+@media (min-width:900px){.toc .wrap{flex-wrap:wrap;justify-content:center}}
+/* sections */
+main{padding:26px 0 10px}
+.section{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);
+  padding:22px 22px 24px;margin:0 0 26px;scroll-margin-top:70px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  border-bottom:2px solid var(--rule-strong);padding-bottom:10px;margin-bottom:18px}
+.section-head h2{margin:0;font-size:1.65rem;line-height:1.15;letter-spacing:-.005em;
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.section-head h2::before{content:"";display:inline-block;width:10px;height:10px;
+  background:var(--accent);border-radius:2px;transform:translateY(-2px)}
+.section-head .sub{font-family:var(--sans);font-size:.78rem;color:var(--muted);font-weight:500;letter-spacing:.02em}
+.section-head .top{font-family:var(--sans);font-size:.75rem;color:var(--muted);text-decoration:none;white-space:nowrap}
+.section-head .top:hover{color:var(--accent)}
+.stories{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:860px){
+  .stories{grid-template-columns:1fr 1fr}
+  .story.lead,.story.span{grid-column:1/-1}
+}
+.story{position:relative;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;
+  border:1px solid var(--rule);border-radius:10px;padding:16px 18px 16px 14px;
+  background:var(--card);scroll-margin-top:80px;transition:border-color .15s,box-shadow .15s}
+.story:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.story .num{font-size:2rem;line-height:1;font-weight:700;color:var(--accent);min-width:1.3em;
+  text-align:right;font-variant-numeric:lining-nums tabular-nums;padding-top:2px}
+.story .body{min-width:0}
+.story h3{margin:0 0 6px;font-size:1.16rem;line-height:1.3;font-weight:700}
+.story.lead{background:linear-gradient(180deg,var(--accent-soft),transparent 70%),var(--card)}
+.story.lead .num{font-size:2.8rem}
+.story.lead h3{font-size:1.5rem;line-height:1.22}
+.story p{margin:0 0 8px;color:var(--ink-2)}
+.story.lead p{font-size:1.04rem}
+.story p:last-child{margin-bottom:0}
+.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:0;list-style:none}
+.pill{font-family:var(--sans);font-size:.74rem;font-weight:600;line-height:1.2;text-decoration:none;
+  display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
+  background:var(--pill);color:var(--pill-ink);border:1px solid var(--pill-border);
+  transition:background .15s,color .15s,border-color .15s}
+.pill::after{content:"↗";font-size:.85em;opacity:.55}
+.pill:hover,.pill:focus-visible{background:var(--accent);color:#fff;border-color:var(--accent);outline:none}
+.pill:hover::after{opacity:.9}
+.inline-link{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+a.xref{color:var(--accent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--accent)}
+/* tracked / un-numbered items */
+.items{display:grid;gap:12px}
+.item{border-left:3px solid var(--accent);padding:6px 4px 6px 16px}
+.item h3{margin:0 0 4px;font-size:1.1rem;line-height:1.3}
+.item p{margin:0 0 6px;color:var(--ink-2)}
+.item p:last-child{margin-bottom:0}
+.section .note,.section .para{color:var(--ink-2);margin:0 0 12px}
+.section .note{font-style:italic;color:var(--muted)}
+.section h4.sub-h{font-size:1.05rem;margin:18px 0 10px;font-family:var(--sans);
+  text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.section blockquote{margin:0 0 12px;padding:4px 14px;border-left:3px solid var(--rule);color:var(--ink-2);font-style:italic}
+.section hr{border:0;border-top:1px solid var(--rule);margin:16px 0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.section table{border-collapse:collapse;margin:0 0 12px;font-family:var(--sans);font-size:.85rem;display:block;overflow-x:auto}
+.section th,.section td{border:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}
+.section th{background:var(--pill)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+  background:var(--pill);padding:1px 5px;border-radius:4px}
+/* footer */
+footer{border-top:1px solid var(--rule);margin-top:10px;padding:18px 0 34px;text-align:center;
+  font-family:var(--sans);font-size:.76rem;color:var(--muted);line-height:1.7}
+footer code{font-size:.95em}
+/* small screens */
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 12px}
+  .masthead{padding:24px 0 14px}
+  .section{padding:16px 14px 18px;border-radius:12px;margin-bottom:18px}
+  .section-head h2{font-size:1.4rem}
+  .story{padding:14px 14px 14px 10px;gap:2px 10px}
+  .story .num{font-size:1.6rem}
+  .story.lead .num{font-size:2.1rem}
+  .story.lead h3{font-size:1.28rem}
+}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:10px}
+.foot .sources{margin:0}
+@media print{
+  .toc,.section-head .top{display:none}
+  body{background:#fff;color:#000}
+  .section,.story{box-shadow:none;break-inside:avoid}
+  .pill::after{content:" (" attr(href) ")";opacity:1}
+}/* design-review: review.css applied */
+/* design-review: iPhone readability + tap targets */
+@media (max-width:560px){
+  .story{display:block;padding:14px}
+  .story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+  .story h3{font-size:1.12rem}
+  .story.lead h3{font-size:1.3rem}
+  .story p{font-size:1.02rem;line-height:1.55}
+  .masthead h1{font-size:1.9rem}
+  .masthead .dek{font-size:1rem}
+}
+@media (pointer:coarse){
+  .pill{min-height:44px;padding:10px 14px;font-size:.82rem}
+  .toc a{min-height:44px}
+  .section-head .top{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+  a.xref{padding:6px 0}
+}
+.toc{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+@media (min-width:900px){.toc{-webkit-mask-image:none;mask-image:none}}
+.story{scroll-margin-top:72px}
+
+/* past-news additions */
+.era{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.story .orig-date{display:block;font-family:var(--sans);font-size:.78rem;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
+.story .orig-date time{color:var(--accent)}
+.story h3{overflow-wrap:anywhere}
+.today{margin:12px 0 4px;padding:12px 14px;border-radius:10px;background:var(--accent-soft);border-left:4px solid var(--accent)}
+.today .today-label{display:flex;align-items:center;gap:6px;margin:0 0 4px;font-family:var(--sans);font-size:.72rem;
+  font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.today .today-label::before{content:"↻";font-size:1rem;letter-spacing:0}
+.today p{margin:0;color:var(--ink)}
+.story .today p.today-label{font-size:.72rem;line-height:1.3;margin:0 0 4px;color:var(--accent)}
+.story .orig-date{font-size:.78rem!important}
+.story p.summary-label,.story.lead p.summary-label{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.foot .src-label{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);width:100%}
+.placeholder{outline:2px dashed #c08a00;outline-offset:2px;background:repeating-linear-gradient(135deg,transparent 0 8px,rgba(192,138,0,.08) 8px 16px)}
+.ph-banner{font-family:var(--sans);font-size:.8rem;text-align:center;padding:8px 12px;background:#fff3cd;color:#5c4300;border-bottom:1px solid #e6cf7a}
+@media (prefers-color-scheme:dark){.ph-banner{background:#3a2f0f;color:#f5dd94;border-color:#5c4a18}}
+.empty{font-family:var(--sans);color:var(--muted);font-style:italic;margin:0}
+/* index */
+.days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media (min-width:860px){.days{grid-template-columns:1fr 1fr}}
+.day a{display:block;min-height:44px;text-decoration:none;border:1px solid var(--rule);border-radius:10px;padding:14px;background:var(--card);transition:border-color .15s}
+.day a:hover,.day a:focus-visible{border-color:var(--accent);outline:none}
+.day .d{display:block;font-weight:700;font-size:1.12rem;line-height:1.3}
+.day .lead{display:block;color:var(--ink-2);font-size:.98rem;margin-top:4px}
+.day .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.day .chip{font-family:var(--sans);font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--pill);border:1px solid var(--pill-border);color:var(--pill-ink)}
+.day.latest a{background:linear-gradient(180deg,var(--accent-soft),transparent 80%),var(--card)}
+.day .new{font-family:var(--sans);font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-left:6px}
+</style>
+<style>
+.videos{margin-top:12px;padding-top:10px;border-top:1px dashed var(--rule);font-family:var(--sans)}
+.videos-label{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.7rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.videos-label svg{width:14px;height:14px;flex:none;fill:currentColor}
+.videos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.videos li{min-width:0;max-width:100%}
+.vchip{display:flex;align-items:center;gap:10px;min-height:44pt;max-width:100%;padding:6px 14px 6px 8px;
+  border-radius:12px;text-decoration:none;background:var(--pill);color:var(--pill-ink);
+  border:1px solid var(--pill-border);transition:background .15s,color .15s,border-color .15s}
+.vchip .vplay{flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);
+  display:inline-flex;align-items:center;justify-content:center}
+.vchip .vplay svg{width:12px;height:12px;fill:#fff;margin-left:2px}
+.vchip .vtxt{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.vchip .vtitle{font-size:.86rem;font-weight:600;overflow-wrap:anywhere}
+.vchip .vhost{font-size:.7rem;color:var(--muted)}
+.vchip:hover,.vchip:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+@media (prefers-color-scheme:dark){.vchip .vplay svg{fill:var(--card)}}
+</style>
+<style>
+/* periodico: newspaper look */
+:root{--paper:#f2ebda;--nav-bg:rgba(242,235,218,.94);--np-rule:#c9bda4;--np-name:"Old English Text MT","Goudy Text MT",Didot,"Bodoni 72","Bodoni MT","Big Caslon",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--paper:#131211;--nav-bg:rgba(19,18,17,.94);--np-rule:#3b3732}}
+.masthead{padding:20px 0 0}
+.masthead .wrap{display:flex;flex-direction:column}
+.masthead .kicker{order:0;font:900 clamp(2.1rem,8.6vw,4.4rem)/1.05 var(--np-name);letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:0 0 12px}
+.masthead h1{order:1;font-size:1.05rem;line-height:1.3;font-weight:700;border-top:1px solid var(--ink);padding:8px 0 0}
+.masthead .dek+.meta{order:2;margin:4px 0 0;padding:0 0 8px;border-bottom:3px double var(--ink)}
+.masthead .dek{order:3;margin-top:10px;font-size:1rem}
+.masthead .meta+.meta{order:4;margin-top:4px}
+.rule-double{display:none}
+.toc{border-bottom:1px solid var(--np-rule)}
+.toc a,.pill,.today,.smap,.story,.section,.vchip{border-radius:3px}
+.toc a{background:none}
+main{padding-top:16px}
+.section{background:none;border:0;box-shadow:none;padding:0;margin:0 0 30px}
+.section-head{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin-bottom:14px}
+.section-head h2{text-transform:uppercase;letter-spacing:.06em;font-size:1.35rem}
+.section-head h2::before{display:none}
+.story{display:block;background:none;border:0;border-bottom:1px solid var(--np-rule);padding:0 0 14px}
+.story:last-child{border-bottom:0}
+.story.lead{background:none}
+.story:target{box-shadow:none;outline:2px solid var(--accent);outline-offset:4px}
+.story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+.story h3{font-weight:800;letter-spacing:-.005em}
+.story.lead h3{font-size:clamp(1.35rem,3.4vw,2.1rem);line-height:1.15}
+main>.section:first-child .lead h3+p:not([class])::first-letter,main>.section:first-child .lead .summary-label+p::first-letter{float:left;font-size:3.3em;line-height:.8;margin:.07em .07em 0 0;font-weight:700;color:var(--ink)}
+footer{border-top:3px double var(--ink)}
+@media (min-width:860px){
+.stories{display:block;columns:2;column-gap:34px;column-rule:1px solid var(--np-rule)}
+.story{break-inside:avoid;margin:0 0 14px}
+.story.lead,.story.span{column-span:all;border-bottom:1px solid var(--ink);padding-bottom:18px;margin-bottom:16px}
+.story.lead p:not([class]){columns:2 19em;column-gap:34px;column-rule:1px solid var(--np-rule)}
+}
+@media (min-width:1200px){.wrap{max-width:1240px}.stories{columns:3}.stories:not(:has(>:nth-child(3))){columns:2}}
+</style>
+</head>
+<body id="top">
+<header class="masthead">
+<div class="wrap">
+<p class="kicker">Noticias del pasado</p>
+<h1>Viernes 25 de diciembre de 2026</h1>
+<p class="dek">Lo que importaba hace 1 mes, 1 año, 5 y 10 años, y cómo se conecta con hoy.</p>
+<p class="meta"><span>12 noticias</span><span>4 épocas</span><span>0 fuentes enlazadas</span></p>
+<p class="meta"><span><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px">← Volver al inicio</a></span></p>
+</div>
+</header>
+<hr class="rule-double">
+<nav class="toc" id="indice" aria-label="Índice de secciones">
+<div class="wrap"><span class="label">Índice</span><a href="#hace-1-mes">Hace 1 mes<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-1-ano">Hace 1 año<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-5-anos">Hace 5 años<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-10-anos">Hace 10 años<span class="count" aria-label="3 noticias">3</span></a></div>
+</nav>
+<main class="wrap">
+<section class="section" id="hace-1-mes" data-section="Hace 1 mes" aria-labelledby="h-hace-1-mes">
+<header class="section-head">
+<h2 id="h-hace-1-mes">Hace 1 mes<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-mes-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Spain&#x27;s Supreme Court grants amnesty to Carles Puigdemont, closing the 2017 <em>procés</em> case</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>23 November 2026</strong>, Spain&#x27;s Supreme Court applied the country&#x27;s amnesty law to former Catalan president Carles Puigdemont, closing the criminal proceedings stemming from Catalonia&#x27;s October 2017 independence referendum and unilateral declaration of independence. The ruling lifted the last legal obstacle keeping Puigdemont in self-imposed exile in Belgium, where he had lived for nine years to evade arrest on charges tied to the 2017 constitutional crisis.</p>
+<p>Sources: <a class="inline-link" href="https://elpais.com/espana/elecciones-generales/2026-11-23/el-supremo-aplica-la-amnistia-a-puigdemont-y-cierra-la-causa-del-proces.html" target="_blank" rel="noopener noreferrer">EL PAÍS, 23 Nov 2026</a> · <a class="inline-link" href="https://www.cnn.com/2026/11/23/europe/spanish-court-carles-puigdemont-exile-intl" target="_blank" rel="noopener noreferrer">CNN, 23 Nov 2026</a> · <a class="inline-link" href="https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile" target="_blank" rel="noopener noreferrer">The Guardian, 12 Dec 2026</a> · <a class="inline-link" href="https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html" target="_blank" rel="noopener noreferrer">EL PAÍS, 12 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>One month later, Puigdemont has made his return. On 12 December 2026, he crossed back into Catalonia and was greeted in Barcelona by thousands of supporters waving pro-independence flags, reiterating his call for Catalan independence even as the legal chapter of the <em>procés</em> closed. While the amnesty formally ended a nine-year courtroom standoff, Puigdemont&#x27;s return has revived the political debate in Madrid and Barcelona over the amnesty&#x27;s long-term cost to Spanish coalition politics and whether Catalonia&#x27;s separatist movement can rebuild momentum without the rallying cry of exile.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=g74_3LBmzM0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Top Spanish court closes case against Catalan separatist leader</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=TMcbvwKWlB0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Puigdemont anuncia en Bruselas que regresará a Cataluña el 12 de diciembre</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=PSFCChshLa8" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Després de 9 anys d&#x27;exili, tornaré a Catalunya el dissabte 12 de desembre de 2026</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Houthi strikes hit Saudi Arabia&#x27;s Ras Tanura refinery and Riyadh, triggering Saudi airstrikes in Yemen</h3>
+<p class="summary-label">Qué pasó</p>
+<p>Between <strong>24 and 26 November 2026</strong>, Yemen&#x27;s Iran-backed Houthi rebels escalated direct attacks on Saudi Arabia, striking the Public Investment Fund Tower in Riyadh—injuring 11 people—and damaging the coastal Ras Tanura complex, Saudi Arabia&#x27;s largest oil refinery. Satellite imagery confirmed a heavy plume of black smoke rising from Ras Tanura as fires temporarily halted some operations, and Saudi Arabia retaliated on 26 November with airstrikes that it said destroyed 50 Houthi military targets across Sanaa, Al Hudaydah, and Saada.</p>
+<p>Sources: <a class="inline-link" href="https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-financial-district-2026-11-25/" target="_blank" rel="noopener noreferrer">Reuters, 25 Nov 2026</a> · <a class="inline-link" href="https://www.cnn.com/2026/11/26/middleeast/houthi-saudi-oil-refinery-strike-satellite-imagery-intl" target="_blank" rel="noopener noreferrer">CNN, 26 Nov 2026</a> · <a class="inline-link" href="https://maritime-executive.com/article/strike-damage-confirmed-at-giant-saudi-refinery-complex" target="_blank" rel="noopener noreferrer">The Maritime Executive, Nov 2026</a> · <a class="inline-link" href="https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/" target="_blank" rel="noopener noreferrer">Reuters, 24 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The exchange shattered any remaining illusion that the Houthi–Saudi front could stay insulated from the wider Middle Eastern crisis. Damage at Ras Tanura underscored the ongoing vulnerability of Gulf energy infrastructure, and the cross-border confrontation has not subsided: as recently as 24 December 2026, the Saudi-led coalition reported intercepting another Houthi missile as the group claimed fresh attacks on the kingdom, keeping energy markets and regional shipping on edge heading into 2027.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=_ppHYGbMCkQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Yemen&#x27;s Houthis attack Saudi Arabia&#x27;s largest oil refinery</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=50sxxVbaWoc" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Middle East Conflict: Houthis &#x27;Attack&#x27; Ras Tanura Refinery</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Bangladesh&#x27;s garment workers reject a 36% minimum-wage hike, paralyzing hundreds of factories</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>24–25 November 2026</strong>, after weeks of unrest across industrial hubs in Gazipur, Savar, and Ashulia that halted production at hundreds of garment factories, Bangladesh&#x27;s Minimum Wage Board voted 4–2 to raise the monthly minimum wage for apparel workers by 36%, from 12,500 taka to 17,000 taka. Labor unions rejected the increase—having demanded at least 18,000 taka to keep pace with inflation—sparking fresh highway blockades, closures at more than 140 factories, and clashes in which police fired tear gas and stun grenades while Border Guard Bangladesh deployed over 100 platoons.</p>
+<p>Sources: <a class="inline-link" href="https://www.reuters.com/business/world-at-work/bangladesh-raises-garment-workers-minimum-wage-36-after-protests-2026-11-25/" target="_blank" rel="noopener noreferrer">Reuters, 25 Nov 2026</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2026/11/25/bangladesh-garment-workers-win-36-pay-rise-after-weeks-of-protest" target="_blank" rel="noopener noreferrer">Al Jazeera, 25 Nov 2026</a> · <a class="inline-link" href="https://www.reuters.com/business/world-at-work/bangladesh-garment-workers-return-factories-protests-ease-2026-11-30/" target="_blank" rel="noopener noreferrer">Reuters, 30 Nov 2026</a> · <a class="inline-link" href="https://www.reuters.com/business/world-at-work/bangladesh-garment-workers-fired-or-suspended-after-wage-protests-2026-12-08/" target="_blank" rel="noopener noreferrer">Reuters, 8 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The street protests subsided by 30 November as workers returned to factory floors, but the dispute has shifted into a tense post-protest crackdown. In early December 2026, Reuters reported that garment factories began firing and suspending workers who had taken part in the demonstrations, while unions continue to press for an 18,000-taka floor. Because ready-made garments account for the vast majority of Bangladesh&#x27;s export earnings and supply major global apparel brands, the unresolved wage-and-reprisal dispute remains a major test for the country&#x27;s post-uprising stability.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=adrJ4_w8cW0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Garment workers clash with riot police in Dhaka wage protest</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=gvJL2qwNeSo" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Bangladeshi garment workers protest minimum wage</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-1-ano" data-section="Hace 1 año" aria-labelledby="h-hace-1-ano">
+<header class="section-head">
+<h2 id="h-hace-1-ano">Hace 1 año<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-ano-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Israel becomes the first country to recognize Somaliland as an independent state</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>26 December 2025</strong>, Israel became the first United Nations member state to formally recognize the Republic of Somaliland as an independent and sovereign country, breaking a 34-year international consensus since Somaliland declared independence from Somalia in 1991. The move drew swift condemnation from Mogadishu and criticism at the UN Security Council, where members warned that unilateral recognition could destabilize the Horn of Africa and the Red Sea corridor.</p>
+<p>Sources: <a class="inline-link" href="https://www.timesofisrael.com/israel-becomes-first-country-to-recognize-breakaway-somaliland-as-independent-state/" target="_blank" rel="noopener noreferrer">The Times of Israel, 26 Dec 2025</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2026/11/1/israels-first-ambassador-to-somaliland-presents-credentials-in-hargeisa" target="_blank" rel="noopener noreferrer">Al Jazeera, 1 Nov 2026</a> · <a class="inline-link" href="https://allafrica.com/stories/202612240116.html" target="_blank" rel="noopener noreferrer">allAfrica, 24 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>One year on, Israel and Somaliland have moved well beyond a symbolic declaration into formal diplomatic institutions. In late October 2026 (announced 1 November), Israel&#x27;s first ambassador to Somaliland, Michael Lotem, presented his credentials to Somaliland President Abdirahman Mohamed Abdullahi (known as Cirro) in Hargeisa, where officials laid the cornerstone for an Israeli embassy; Israel has also extended visa privileges, and senior officials from both sides held talks in late December 2026 on deepening security and economic cooperation. Still, no cascade of broader UN-member recognitions has followed, and Somalia continues to reject the arrangement as a violation of its territorial integrity.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=zFkIsT-K0Vs" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Israel’s Recognition of “Somaliland” as an Independent State – Security Council</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=oi_AhmTPh2g" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">UN Security Council members condemn Israel’s recognition of Somaliland</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=VARBPnPtV00" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Israel sends first ambassador to Somaliland</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>The U.S. launches Christmas Day airstrikes against ISIS-linked camps in Sokoto State, Nigeria</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>25 December 2025</strong>, U.S. forces carried out Christmas Day airstrikes in Sokoto State in northwestern Nigeria on President Donald Trump&#x27;s orders, targeting camps that Washington and Abuja described as Islamic State-linked militant strongholds. Nigerian authorities said U.S. drones launched 16 missiles in a coordinated operation and initially claimed militants were killed, while acknowledging that missile debris landed in Jabo and Kwara State.</p>
+<p>Sources: <a class="inline-link" href="https://www.reuters.com/world/africa/us-backed-airstrikes-nigeria-hit-two-isis-linked-camps-government-says-2025-12-27/" target="_blank" rel="noopener noreferrer">Reuters, 27 Dec 2025</a> · <a class="inline-link" href="https://www.vanguardngr.com/2025/12/us-used-drones-to-launch-16-missiles-at-isis-in-sokoto-only-debris-landed-in-jabo-kwara-fg/" target="_blank" rel="noopener noreferrer">Vanguard News, Dec 2025</a> · <a class="inline-link" href="https://humanglemedia.com/the-performative-us-airstrike-that-may-have-killed-no-terrorists-in-nigeria" target="_blank" rel="noopener noreferrer">HumAngle, 10 Jan 2026</a> · <a class="inline-link" href="https://allafrica.com/stories/202612230127.html" target="_blank" rel="noopener noreferrer">allAfrica, 23 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The initial triumphalist claims did not hold up cleanly under scrutiny. A January 2026 on-the-ground and satellite-imagery investigation by Nigerian outlet <em>HumAngle</em> found that a hovering helicopter had alerted local Lakurawa militants hours beforehand and questioned whether any terrorists were actually killed in the strikes, describing the operation as largely performative. One year later, armed groups remain active across northern and central Nigeria—with the U.S. warning Nigeria in late December 2026 of fresh imminent attacks in Plateau and Kogi states—highlighting the limits of stand-off airstrikes without sustained local security capacity.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=4ihjsRIfe6c" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">US launches strikes against Islamic State in Nigeria</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=LIiN6yNLGYE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">US warns of more strikes on Islamic State group in Nigeria</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=ta-EsqN7xoQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Nigeria confirms US help in fight against terrorism</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Chile&#x27;s Codelco and SQM seal a landmark Atacama lithium joint venture running to 2060</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>27 December 2025</strong>, Chilean state copper giant Codelco and private lithium producer SQM finalized their long-negotiated joint venture—<strong>NovaAndino Litio</strong>—to operate lithium extraction in the Salar de Atacama through 2060. Under the agreement, the Chilean state secured a majority share of operating margins in exchange for extending SQM&#x27;s operating horizon beyond its 2030 lease expiration, turning President Gabriel Boric&#x27;s National Lithium Strategy from a contested policy blueprint into an operational public-private partnership.</p>
+<p>Sources: <a class="inline-link" href="https://www.bloomberg.com/news/articles/2025-12-27/codelco-sqm-seal-lithium-venture-in-chile-s-atacama-desert" target="_blank" rel="noopener noreferrer">Bloomberg, 27 Dec 2025</a> · <a class="inline-link" href="https://www.diarioestrategia.cl/texto-diario/mostrar/5717719/codelco-sqm-forman-novaandino-litio-sociedad-conjunta-desarrollo-litio-salar-atacama" target="_blank" rel="noopener noreferrer">Diario Estrategia, Dec 2025</a> · <a class="inline-link" href="https://chilepaisminero.com/moodys-baja-a-baa2-deuda-de-sqm-y-deja-perspectiva-estable/" target="_blank" rel="noopener noreferrer">Chile País Minero, 2026</a> · <a class="inline-link" href="https://larazon.bo/economia-y-empresa/2026/12/24/chile-avanza-en-su-plan-de-exploracion-de-litio-en-el-salar-de-maricunga/" target="_blank" rel="noopener noreferrer">La Razón, 24 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>One year into the venture, NovaAndino Litio is operating as one of the two dominant brine producers in the Atacama salt flat, advancing multi-billion-dollar plans to scale lithium carbonate equivalent output toward 280,000–300,000 tonnes annually while Chile expands exploration into the neighboring Salar de Maricunga (with fresh exploration milestones reported in late December 2026). Even so, softer global lithium prices and heavy capital commitments have weighed on corporate balance sheets—Moody&#x27;s downgraded SQM&#x27;s debt to Baa2 in 2026—showing that state-backed control over critical minerals does not insulate producers from battery-market cycles.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=S-KBsPOZJF8" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Inside the global race for lithium batteries</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=O9T3s2MkeoA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Minería 360: Litio en Chile: Qué hay detrás del histórico acuerdo entre SQM y Codelco</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=-hvyM9BRi6Q" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Alianza Codelco-SQM avanza con proyecto clave de litio en Atacama</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-5-anos" data-section="Hace 5 años" aria-labelledby="h-hace-5-anos">
+<header class="section-head">
+<h2 id="h-hace-5-anos">Hace 5 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-5-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Russia&#x27;s Supreme Court orders the liquidation of human rights group Memorial</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>28 December 2021</strong>, Russia&#x27;s Supreme Court ordered the liquidation of International Memorial, the country&#x27;s oldest and most prominent human rights and historical-memory organization, founded in the late Soviet era to document Stalinist repression and modern political prisoners. Prosecutors accused the group of violating Russia&#x27;s &quot;foreign agent&quot; law and of &quot;creating a false image of the USSR as a terrorist state&quot;—a ruling widely seen at the time as a stark warning of deeper authoritarianism just two months before Russia&#x27;s full-scale invasion of Ukraine.</p>
+<p>Sources: <a class="inline-link" href="https://apnews.com/article/russia-crackdown-memorial-nobel-prize-human-rights-e309617651a15a64ed4929bddac7c464" target="_blank" rel="noopener noreferrer">AP News, 9 Apr 2026</a> · <a class="inline-link" href="https://www.reuters.com/world/russia-labels-nobel-winning-rights-group-memorial-an-extremist-movement-tass-2026-04-09/" target="_blank" rel="noopener noreferrer">Reuters, 9 Apr 2026</a> · <a class="inline-link" href="https://www.rferl.org/a/nobel-memorial-extremist-russia/33728508.html" target="_blank" rel="noopener noreferrer">RFE/RL, 9 Apr 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Those warnings proved understated. Memorial went on to share the 2022 Nobel Peace Prize, yet Moscow only tightened the vise: veteran co-chair Oleg Orlov was imprisoned for criticizing the Ukraine war before being freed in the August 2024 East–West prisoner swap and continuing his documentation work from abroad, while on 9 April 2026 Russia&#x27;s Supreme Court went a step further and branded Memorial an &quot;extremist movement,&quot; effectively criminalizing any participation in or support for its work inside Russia. Five years after its liquidation, Memorial&#x27;s archives and staff survive largely in exile, underscoring how completely independent civil society has been driven underground in wartime Russia.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=-YaH_k00lqQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Russian court shuts down country’s oldest human rights group, Memorial International</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=ny4whNH-Nr0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Interview with Grigory Vaypan, senior lawyer at Memorial: &quot;We will prevail&quot;</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=pNarqlYy0gY" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Russian court criminalizes activities of Nobel Prize-winning rights group Memorial</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>The Cumbre Vieja volcanic eruption on La Palma is officially declared over after 85 days</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>25 December 2021</strong>, the scientific committee (PEVOLCA) of Spain&#x27;s Canary Islands declared that the Cumbre Vieja eruption—later named the <strong>Tajogaite</strong> volcano—on the island of La Palma had officially ended after ten consecutive days without eruptive activity. Over 85 days starting in September 2021, lava flows buried more than 1,200 hectares of land, destroyed roughly 3,000 buildings and vast banana plantations, and forced thousands of residents from their homes, making it the longest and most destructive eruption on La Palma in centuries—miraculously with no direct lava fatalities.</p>
+<p>Sources: <a class="inline-link" href="https://www.reuters.com/world/europe/la-palma-volcano-eruption-declared-over-after-three-months-destruction-2021-12-25/" target="_blank" rel="noopener noreferrer">Reuters, 25 Dec 2021</a> · <a class="inline-link" href="https://www.canarias7.es/sociedad/ciencia/erupcion-terminado-cinco-anos-frase-puso-fin-20261225105250-nt.html" target="_blank" rel="noopener noreferrer">Canarias7, 25 Dec 2026</a> · <a class="inline-link" href="https://www.eldiario.es/canariasahora/lapalmaahora/sociedad/volcan-palma-apago-85-dias-reconstruccion-sigue-cinco-anos-despues_1_13756833.html" target="_blank" rel="noopener noreferrer">elDiario.es, Dec 2026</a> · <a class="inline-link" href="https://www.lavozdegalicia.es/noticia/sociedad/2026/12/22/huella-invisible-volcan-palma-alteraciones-pulmonares-inflamacion-ansioliticos-cinco-anos-despues/00031797948744119800879.htm" target="_blank" rel="noopener noreferrer">La Voz de Galicia, 22 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Five years to the day after the &quot;eruption is over&quot; announcement, La Palma is still living with its physical, political, and medical aftermath. Fifth-anniversary reporting in December 2026 highlights that reconstruction remains unfinished, with Canary Islands officials and Spain&#x27;s central government publicly trading blame over aid delays and housing bottlenecks, while new medical findings published in December 2026 document lasting respiratory and inflammatory lung alterations alongside elevated anxiety-medication use among exposed residents. The solidified lava delta has become both a permanent scar across the Aridane Valley and a somber draw for volcanic tourism.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=ZBluaccS4j4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Spain: Eruption on the island of La Palma</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=HXMDuKXh1rA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Volcano La Palma&#x27;s Deadliest Recorded Eruption</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=I_-U0ZaP8w8" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">La Palma After the Eruption: Tajogaite Volcano &amp; The Last House</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Myanmar junta troops massacre more than 30 civilians on Christmas Eve in Kayah State</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>24–25 December 2021</strong>, local resistance groups, human rights monitors, and international media uncovered a mass killing near Mo So village in Hpruso Township, Kayah (Karenni) State, Myanmar, where military junta troops detained, killed, and burned at least 35 to 40 civilians—including women, children, elderly villagers, and two staff members of Save the Children. The junta initially claimed its troops had engaged &quot;armed terrorists,&quot; a narrative swiftly contradicted by charred civilian vehicles, witness accounts, and subsequent investigations that found the victims were displaced civilians and humanitarian workers.</p>
+<p>Sources: <a class="inline-link" href="https://apnews.com/article/myanmar-massacres-58b0fde7d19a8052f4ab8cc7bbaeae3a" target="_blank" rel="noopener noreferrer">AP News, 25 Dec 2021</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/Mo_So_massacre" target="_blank" rel="noopener noreferrer">Mo So massacre – Wikipedia</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Five years later, the Mo So massacre has become an emblem of the total impunity at the heart of Myanmar&#x27;s post-coup civil war. No military commander or soldier has been held accountable in any domestic or international court, and the violence in Karenni State has never stopped: fifth-anniversary memorials on 24 December 2026 took place just days after fresh junta airstrikes hit the same state on 20 and 22 December. Despite losing ground across large stretches of the country to ethnic armed organizations and resistance forces, Myanmar&#x27;s military continues to rely on airpower and collective punishment against civilian areas.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=wT-GQpnZI6w" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Christmas Eve Myanmar massacre has &#x27;all the hallmarks of a war crime&#x27;</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=3dnC7HMgewg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">DVB Peace Doc: Karenni</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=BqQ1vbhXL7U" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">More than 30 killed, bodies burned in Myanmar’s Kayah state</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-10-anos" data-section="Hace 10 años" aria-labelledby="h-hace-10-anos">
+<header class="section-head">
+<h2 id="h-hace-10-anos">Hace 10 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-10-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>A Russian military Tu-154 crashes into the Black Sea en route to Syria, killing 92 including the Alexandrov Ensemble</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>25 December 2016</strong>, a Russian Defense Ministry Tupolev Tu-154 aircraft bound for Russia&#x27;s Khmeimim air base in Syria crashed into the Black Sea minutes after taking off from Sochi, killing all 92 people on board. Among the dead were 64 members of the famed Alexandrov Ensemble (the Red Army Choir), its conductor Valery Khalilov, prominent Russian humanitarian doctor Elizaveta Glinka (&quot;Dr. Liza&quot;), military officers, and journalists traveling to perform a New Year&#x27;s concert for Russian troops deployed in the Syrian civil war.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.co.uk/news/world-europe-38445258" target="_blank" rel="noopener noreferrer">BBC News, 26 Dec 2016</a> · <a class="inline-link" href="https://www.usatoday.com/story/news/world/2016/12/29/russian-plane-crash-probe-rules-out-explosion/95951960/" target="_blank" rel="noopener noreferrer">USA Today, 29 Dec 2016</a> · <a class="inline-link" href="https://www.bbc.co.uk/news/world-europe-40117209" target="_blank" rel="noopener noreferrer">BBC News, 1 Jun 2017</a> · <a class="inline-link" href="https://www.rbth.com/defence/2017/06/02/inquiry-into-fatal-crash-of-russian-military-airliner-blames-crew-captain_775450" target="_blank" rel="noopener noreferrer">Russia Beyond, 2 Jun 2017</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Initial speculation centered on a possible terrorist bombing, but Russia&#x27;s Defense Ministry investigation concluded in June 2017 that there had been no explosion or technical failure, attributing the disaster instead to pilot spatial disorientation and crew error during climb-out. The Alexandrov Ensemble was rapidly reconstituted with new performers and resumed touring, yet a decade later the geopolitical backdrop of the flight has been upended: Bashar al-Assad&#x27;s regime—the ally those Russian troops in Khmeimim were propping up—collapsed in December 2024, while Russia&#x27;s armed forces have been overwhelmingly consumed by the war in Ukraine.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=qvFJte2WZVg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Russian plane crash: No sign of survivors</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=xFrQbdg6yew" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Russian plane crash: A closer look at the Alexandrov Ensemble</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=4vVVgKDR9kM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">The Last Concert of the Alexandrov Red Army Choir (2016)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Japanese Prime Minister Shinzō Abe and President Barack Obama make a historic visit to Pearl Harbor</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>27 December 2016</strong>, Japanese Prime Minister Shinzō Abe stood alongside U.S. President Barack Obama at the USS <em>Arizona</em> Memorial in Pearl Harbor, Hawaii, becoming the first sitting Japanese leader to visit the site with a U.S. president since Japan&#x27;s 7 December 1941 attack. Reciprocating Obama&#x27;s May 2016 visit to Hiroshima, Abe did not issue a formal apology, but offered &quot;sincere and everlasting condolences&quot; to the victims and pledged that Japan &quot;must never repeat the horrors of war again,&quot; framing the moment around what both leaders called the &quot;power of reconciliation.&quot;</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.co.uk/news/world-asia-38438714" target="_blank" rel="noopener noreferrer">BBC News, 27 Dec 2016</a> · <a class="inline-link" href="https://www.theguardian.com/world/2016/dec/27/shinzo-abe-pearl-harbor-visit-obama-japan" target="_blank" rel="noopener noreferrer">The Guardian, 27 Dec 2016</a> · <a class="inline-link" href="https://apnews.com/general-news-united-states-government-5fb9525df791439ea061f7b8718a6025" target="_blank" rel="noopener noreferrer">AP News, 28 Dec 2016</a> · <a class="inline-link" href="https://www.bbc.co.uk/news/articles/c86v5lj39zpo" target="_blank" rel="noopener noreferrer">BBC News, 20 Jan 2026</a> · <a class="inline-link" href="https://www.reuters.com/world/asia-pacific/japan-court-rule-trial-man-charged-with-killing-ex-pm-abe-2026-01-20/" target="_blank" rel="noopener noreferrer">Reuters, 20 Jan 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Ten years on, the U.S.–Japan alliance that Abe and Obama sought to cement has grown into the central security pillar of the Indo-Pacific, even as Abe&#x27;s own life ended violently. Abe stepped down in 2020 for health reasons and was assassinated on 8 July 2022 while campaigning in Nara; on 20 January 2026, the Nara District Court sentenced his killer, Tetsuya Yamagami—who testified he targeted Abe over the former leader&#x27;s ties to the Unification Church, which had bankrupted his family—to life in prison. Barack Obama remains active in public life through the Obama Foundation, while Abe&#x27;s political legacy continues to shape Japan&#x27;s defense buildup and conservative politics a decade after Pearl Harbor.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=7XDiPBZHzFA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">President Obama and Japanese Prime Minister Abe&#x27;s Historic Visit to Pearl Harbor</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=P5yYX1cgzyE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Japan PM offers Pearl Harbor condolences</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=XZu8R3HDOls" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Life sentence for man who killed Japan&#x27;s ex-PM Shinzo Abe</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Former Argentine President Cristina Fernández de Kirchner is indicted on public-works corruption charges</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>27 December 2016</strong>, an Argentine federal judge indicted former president Cristina Fernández de Kirchner on corruption charges in what became known as the <strong>Vialidad</strong> case, accusing her of steering billions of pesos in public road-construction contracts in Santa Cruz province to construction magnate Lázaro Báez during her 2007–2015 presidency. Fernández de Kirchner dismissed the indictment as political persecution (&quot;lawfare&quot;) orchestrated by President Mauricio Macri&#x27;s government, launching a decade-long legal and political battle that repeatedly polarized Argentina.</p>
+<p>Sources: <a class="inline-link" href="https://claimandresponse.com/subjects/cristina-fernandez-de-kirchner/cristina-kirchner-vialidad-conviction/" target="_blank" rel="noopener noreferrer">Claim &amp; Response, 30 Oct 2026</a> · <a class="inline-link" href="https://www.lanacion.com.ar/politica/casacion-planea-resolver-antes-de-fin-de-ano-si-cristina-kirchner-sigue-con-tobillera-electronica-nid17122026/" target="_blank" rel="noopener noreferrer">LA NACION, 17 Dec 2026</a> · <a class="inline-link" href="https://www.infobae.com/opinion/2026/12/18/cristina-kirchner-sin-tobillera-la-condena-firme-y-los-limites-de-la-ejecucion-penal/" target="_blank" rel="noopener noreferrer">Infobae, 18 Dec 2026</a> · <a class="inline-link" href="https://www.clarin.com/politica/caso-vialidad-fiscalia-evalua-ir-corte-suprema-coloquen-nuevo-tobillera-cristina-kirchner_0_jpV4yoIz6q.html" target="_blank" rel="noopener noreferrer">Clarín, Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The case that began with that December 2016 indictment ultimately reached the highest court in the land—and is still making headlines ten years later. Despite returning to power as Vice President (2019–2023) and surviving a 2022 assassination attempt, Fernández de Kirchner was convicted in December 2022 of fraudulent administration; on 10 June 2025, Argentina&#x27;s Supreme Court rejected her appeals, making her six-year prison sentence and lifetime ban from public office final. Now 73 and serving her sentence under house arrest in Buenos Aires, she won a notable procedural easing on 17 December 2026, when Argentina&#x27;s Federal Cassation Court ordered her electronic ankle monitor removed and lifted visitor restrictions—a split ruling that prosecutors are weighing appealing to the Supreme Court.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=Z1h0eGMO1bg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">La Cámara de Casación da a conocer el fallo en la causa Vialidad que involucra a Cristina Kirchner</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=LB-1s_wD2N4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">“Let This Conviction Fall” — Kirchner’s Lawyer Seeks Review of Vialidad Ruling</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=2yjMChL-34A" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Cristina Kirchner sin tobillera: qué puede pasar ahora y por qué podría intervenir la Corte</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+Fuente: <code>2026-12-25.md</code><br>
+Investigado por Past Minerva&#x27;s owl · Generado el 25 de diciembre de 2026, 09:27 (hora de Bogotá, UTC−5)
+</div>
+</footer>
+<script>
+(function(){
+  // Back-to-top: smooth scroll without leaving #top in the URL.
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a.top');
+    if(!a)return;
+    e.preventDefault();
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+    if(history.replaceState)history.replaceState(null,'',location.pathname+location.search);
+  });
+})();
+</script>
+</body>
+</html>
