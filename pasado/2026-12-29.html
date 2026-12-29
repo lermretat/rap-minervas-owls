@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)">
+<title>Noticias del pasado — Martes 29 de diciembre de 2026</title>
+<style>
+:root{
+  --paper:#f6f3ec; --card:#ffffff; --ink:#1c1a17; --ink-2:#3b3731; --muted:#6f695f;
+  --rule:#e3ddd1; --rule-strong:#1c1a17; --accent:#a3161b; --accent-soft:#f7e4e1;
+  --pill:#f3efe6; --pill-ink:#36322b; --pill-border:#e1dacb; --nav-bg:rgba(246,243,236,.92);
+  --shadow:0 1px 2px rgba(28,26,23,.05),0 6px 20px rgba(28,26,23,.05);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Georgia","Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#131211; --card:#1c1b19; --ink:#efebe3; --ink-2:#d6d0c5; --muted:#a39c90;
+    --rule:#2f2c28; --rule-strong:#efebe3; --accent:#ff7a6b; --accent-soft:#3a201d;
+    --pill:#262421; --pill-ink:#e6e0d5; --pill-border:#38342f; --nav-bg:rgba(19,18,17,.9);
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:17px;line-height:1.6;text-rendering:optimizeLegibility}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+/* masthead */
+.masthead{padding:34px 0 18px;text-align:center}
+.masthead .kicker{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 10px}
+.masthead h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.08;margin:0;
+  font-weight:700;letter-spacing:-.01em}
+.masthead .dek{max-width:720px;margin:14px auto 0;color:var(--ink-2);font-style:italic;font-size:1.06rem}
+.masthead .meta{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:12px;
+  letter-spacing:.02em}
+.masthead .meta span+span::before{content:"·";margin:0 .55em;color:var(--rule)}
+.rule-double{border:0;border-top:3px double var(--rule-strong);margin:0;opacity:.85}
+/* table of contents */
+.toc{position:sticky;top:0;z-index:10;background:var(--nav-bg);
+  -webkit-backdrop-filter:saturate(1.4) blur(8px);backdrop-filter:saturate(1.4) blur(8px);
+  border-bottom:1px solid var(--rule)}
+.toc .wrap{display:flex;align-items:center;gap:8px;padding-top:10px;padding-bottom:10px;
+  overflow-x:auto;scrollbar-width:none}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc .label{font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--muted);font-weight:700;margin-right:4px;white-space:nowrap}
+.toc a{font-family:var(--sans);font-size:.85rem;text-decoration:none;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+  border:1px solid var(--rule);background:var(--card);color:var(--ink-2);transition:border-color .15s,color .15s}
+.toc a:hover,.toc a:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.toc .count{font-size:.72rem;font-weight:700;min-width:1.5em;text-align:center;padding:1px 6px;
+  border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+@media (min-width:900px){.toc .wrap{flex-wrap:wrap;justify-content:center}}
+/* sections */
+main{padding:26px 0 10px}
+.section{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);
+  padding:22px 22px 24px;margin:0 0 26px;scroll-margin-top:70px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  border-bottom:2px solid var(--rule-strong);padding-bottom:10px;margin-bottom:18px}
+.section-head h2{margin:0;font-size:1.65rem;line-height:1.15;letter-spacing:-.005em;
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.section-head h2::before{content:"";display:inline-block;width:10px;height:10px;
+  background:var(--accent);border-radius:2px;transform:translateY(-2px)}
+.section-head .sub{font-family:var(--sans);font-size:.78rem;color:var(--muted);font-weight:500;letter-spacing:.02em}
+.section-head .top{font-family:var(--sans);font-size:.75rem;color:var(--muted);text-decoration:none;white-space:nowrap}
+.section-head .top:hover{color:var(--accent)}
+.stories{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:860px){
+  .stories{grid-template-columns:1fr 1fr}
+  .story.lead,.story.span{grid-column:1/-1}
+}
+.story{position:relative;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;
+  border:1px solid var(--rule);border-radius:10px;padding:16px 18px 16px 14px;
+  background:var(--card);scroll-margin-top:80px;transition:border-color .15s,box-shadow .15s}
+.story:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.story .num{font-size:2rem;line-height:1;font-weight:700;color:var(--accent);min-width:1.3em;
+  text-align:right;font-variant-numeric:lining-nums tabular-nums;padding-top:2px}
+.story .body{min-width:0}
+.story h3{margin:0 0 6px;font-size:1.16rem;line-height:1.3;font-weight:700}
+.story.lead{background:linear-gradient(180deg,var(--accent-soft),transparent 70%),var(--card)}
+.story.lead .num{font-size:2.8rem}
+.story.lead h3{font-size:1.5rem;line-height:1.22}
+.story p{margin:0 0 8px;color:var(--ink-2)}
+.story.lead p{font-size:1.04rem}
+.story p:last-child{margin-bottom:0}
+.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:0;list-style:none}
+.pill{font-family:var(--sans);font-size:.74rem;font-weight:600;line-height:1.2;text-decoration:none;
+  display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
+  background:var(--pill);color:var(--pill-ink);border:1px solid var(--pill-border);
+  transition:background .15s,color .15s,border-color .15s}
+.pill::after{content:"↗";font-size:.85em;opacity:.55}
+.pill:hover,.pill:focus-visible{background:var(--accent);color:#fff;border-color:var(--accent);outline:none}
+.pill:hover::after{opacity:.9}
+.inline-link{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+a.xref{color:var(--accent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--accent)}
+/* tracked / un-numbered items */
+.items{display:grid;gap:12px}
+.item{border-left:3px solid var(--accent);padding:6px 4px 6px 16px}
+.item h3{margin:0 0 4px;font-size:1.1rem;line-height:1.3}
+.item p{margin:0 0 6px;color:var(--ink-2)}
+.item p:last-child{margin-bottom:0}
+.section .note,.section .para{color:var(--ink-2);margin:0 0 12px}
+.section .note{font-style:italic;color:var(--muted)}
+.section h4.sub-h{font-size:1.05rem;margin:18px 0 10px;font-family:var(--sans);
+  text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.section blockquote{margin:0 0 12px;padding:4px 14px;border-left:3px solid var(--rule);color:var(--ink-2);font-style:italic}
+.section hr{border:0;border-top:1px solid var(--rule);margin:16px 0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.section table{border-collapse:collapse;margin:0 0 12px;font-family:var(--sans);font-size:.85rem;display:block;overflow-x:auto}
+.section th,.section td{border:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}
+.section th{background:var(--pill)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+  background:var(--pill);padding:1px 5px;border-radius:4px}
+/* footer */
+footer{border-top:1px solid var(--rule);margin-top:10px;padding:18px 0 34px;text-align:center;
+  font-family:var(--sans);font-size:.76rem;color:var(--muted);line-height:1.7}
+footer code{font-size:.95em}
+/* small screens */
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 12px}
+  .masthead{padding:24px 0 14px}
+  .section{padding:16px 14px 18px;border-radius:12px;margin-bottom:18px}
+  .section-head h2{font-size:1.4rem}
+  .story{padding:14px 14px 14px 10px;gap:2px 10px}
+  .story .num{font-size:1.6rem}
+  .story.lead .num{font-size:2.1rem}
+  .story.lead h3{font-size:1.28rem}
+}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:10px}
+.foot .sources{margin:0}
+@media print{
+  .toc,.section-head .top{display:none}
+  body{background:#fff;color:#000}
+  .section,.story{box-shadow:none;break-inside:avoid}
+  .pill::after{content:" (" attr(href) ")";opacity:1}
+}/* design-review: review.css applied */
+/* design-review: iPhone readability + tap targets */
+@media (max-width:560px){
+  .story{display:block;padding:14px}
+  .story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+  .story h3{font-size:1.12rem}
+  .story.lead h3{font-size:1.3rem}
+  .story p{font-size:1.02rem;line-height:1.55}
+  .masthead h1{font-size:1.9rem}
+  .masthead .dek{font-size:1rem}
+}
+@media (pointer:coarse){
+  .pill{min-height:44px;padding:10px 14px;font-size:.82rem}
+  .toc a{min-height:44px}
+  .section-head .top{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+  a.xref{padding:6px 0}
+}
+.toc{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+@media (min-width:900px){.toc{-webkit-mask-image:none;mask-image:none}}
+.story{scroll-margin-top:72px}
+
+/* past-news additions */
+.era{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.story .orig-date{display:block;font-family:var(--sans);font-size:.78rem;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
+.story .orig-date time{color:var(--accent)}
+.story h3{overflow-wrap:anywhere}
+.today{margin:12px 0 4px;padding:12px 14px;border-radius:10px;background:var(--accent-soft);border-left:4px solid var(--accent)}
+.today .today-label{display:flex;align-items:center;gap:6px;margin:0 0 4px;font-family:var(--sans);font-size:.72rem;
+  font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.today .today-label::before{content:"↻";font-size:1rem;letter-spacing:0}
+.today p{margin:0;color:var(--ink)}
+.story .today p.today-label{font-size:.72rem;line-height:1.3;margin:0 0 4px;color:var(--accent)}
+.story .orig-date{font-size:.78rem!important}
+.story p.summary-label,.story.lead p.summary-label{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.foot .src-label{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);width:100%}
+.placeholder{outline:2px dashed #c08a00;outline-offset:2px;background:repeating-linear-gradient(135deg,transparent 0 8px,rgba(192,138,0,.08) 8px 16px)}
+.ph-banner{font-family:var(--sans);font-size:.8rem;text-align:center;padding:8px 12px;background:#fff3cd;color:#5c4300;border-bottom:1px solid #e6cf7a}
+@media (prefers-color-scheme:dark){.ph-banner{background:#3a2f0f;color:#f5dd94;border-color:#5c4a18}}
+.empty{font-family:var(--sans);color:var(--muted);font-style:italic;margin:0}
+/* index */
+.days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media (min-width:860px){.days{grid-template-columns:1fr 1fr}}
+.day a{display:block;min-height:44px;text-decoration:none;border:1px solid var(--rule);border-radius:10px;padding:14px;background:var(--card);transition:border-color .15s}
+.day a:hover,.day a:focus-visible{border-color:var(--accent);outline:none}
+.day .d{display:block;font-weight:700;font-size:1.12rem;line-height:1.3}
+.day .lead{display:block;color:var(--ink-2);font-size:.98rem;margin-top:4px}
+.day .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.day .chip{font-family:var(--sans);font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--pill);border:1px solid var(--pill-border);color:var(--pill-ink)}
+.day.latest a{background:linear-gradient(180deg,var(--accent-soft),transparent 80%),var(--card)}
+.day .new{font-family:var(--sans);font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-left:6px}
+</style>
+<style>
+.videos{margin-top:12px;padding-top:10px;border-top:1px dashed var(--rule);font-family:var(--sans)}
+.videos-label{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.7rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.videos-label svg{width:14px;height:14px;flex:none;fill:currentColor}
+.videos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.videos li{min-width:0;max-width:100%}
+.vchip{display:flex;align-items:center;gap:10px;min-height:44pt;max-width:100%;padding:6px 14px 6px 8px;
+  border-radius:12px;text-decoration:none;background:var(--pill);color:var(--pill-ink);
+  border:1px solid var(--pill-border);transition:background .15s,color .15s,border-color .15s}
+.vchip .vplay{flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);
+  display:inline-flex;align-items:center;justify-content:center}
+.vchip .vplay svg{width:12px;height:12px;fill:#fff;margin-left:2px}
+.vchip .vtxt{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.vchip .vtitle{font-size:.86rem;font-weight:600;overflow-wrap:anywhere}
+.vchip .vhost{font-size:.7rem;color:var(--muted)}
+.vchip:hover,.vchip:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+@media (prefers-color-scheme:dark){.vchip .vplay svg{fill:var(--card)}}
+</style>
+<style>
+/* periodico: newspaper look */
+:root{--paper:#f2ebda;--nav-bg:rgba(242,235,218,.94);--np-rule:#c9bda4;--np-name:"Old English Text MT","Goudy Text MT",Didot,"Bodoni 72","Bodoni MT","Big Caslon",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--paper:#131211;--nav-bg:rgba(19,18,17,.94);--np-rule:#3b3732}}
+.masthead{padding:20px 0 0}
+.masthead .wrap{display:flex;flex-direction:column}
+.masthead .kicker{order:0;font:900 clamp(2.1rem,8.6vw,4.4rem)/1.05 var(--np-name);letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:0 0 12px}
+.masthead h1{order:1;font-size:1.05rem;line-height:1.3;font-weight:700;border-top:1px solid var(--ink);padding:8px 0 0}
+.masthead .dek+.meta{order:2;margin:4px 0 0;padding:0 0 8px;border-bottom:3px double var(--ink)}
+.masthead .dek{order:3;margin-top:10px;font-size:1rem}
+.masthead .meta+.meta{order:4;margin-top:4px}
+.rule-double{display:none}
+.toc{border-bottom:1px solid var(--np-rule)}
+.toc a,.pill,.today,.smap,.story,.section,.vchip{border-radius:3px}
+.toc a{background:none}
+main{padding-top:16px}
+.section{background:none;border:0;box-shadow:none;padding:0;margin:0 0 30px}
+.section-head{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin-bottom:14px}
+.section-head h2{text-transform:uppercase;letter-spacing:.06em;font-size:1.35rem}
+.section-head h2::before{display:none}
+.story{display:block;background:none;border:0;border-bottom:1px solid var(--np-rule);padding:0 0 14px}
+.story:last-child{border-bottom:0}
+.story.lead{background:none}
+.story:target{box-shadow:none;outline:2px solid var(--accent);outline-offset:4px}
+.story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+.story h3{font-weight:800;letter-spacing:-.005em}
+.story.lead h3{font-size:clamp(1.35rem,3.4vw,2.1rem);line-height:1.15}
+main>.section:first-child .lead h3+p:not([class])::first-letter,main>.section:first-child .lead .summary-label+p::first-letter{float:left;font-size:3.3em;line-height:.8;margin:.07em .07em 0 0;font-weight:700;color:var(--ink)}
+footer{border-top:3px double var(--ink)}
+@media (min-width:860px){
+.stories{display:block;columns:2;column-gap:34px;column-rule:1px solid var(--np-rule)}
+.story{break-inside:avoid;margin:0 0 14px}
+.story.lead,.story.span{column-span:all;border-bottom:1px solid var(--ink);padding-bottom:18px;margin-bottom:16px}
+.story.lead p:not([class]){columns:2 19em;column-gap:34px;column-rule:1px solid var(--np-rule)}
+}
+@media (min-width:1200px){.wrap{max-width:1240px}.stories{columns:3}.stories:not(:has(>:nth-child(3))){columns:2}}
+</style>
+</head>
+<body id="top">
+<header class="masthead">
+<div class="wrap">
+<p class="kicker">Noticias del pasado</p>
+<h1>Martes 29 de diciembre de 2026</h1>
+<p class="dek">Lo que importaba hace 1 mes, 1 año, 5 y 10 años, y cómo se conecta con hoy.</p>
+<p class="meta"><span>12 noticias</span><span>4 épocas</span><span>0 fuentes enlazadas</span></p>
+<p class="meta"><span><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px">← Volver al inicio</a></span></p>
+</div>
+</header>
+<hr class="rule-double">
+<nav class="toc" id="indice" aria-label="Índice de secciones">
+<div class="wrap"><span class="label">Índice</span><a href="#hace-1-mes">Hace 1 mes<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-1-ano">Hace 1 año<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-5-anos">Hace 5 años<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-10-anos">Hace 10 años<span class="count" aria-label="3 noticias">3</span></a></div>
+</nav>
+<main class="wrap">
+<section class="section" id="hace-1-mes" data-section="Hace 1 mes" aria-labelledby="h-hace-1-mes">
+<header class="section-head">
+<h2 id="h-hace-1-mes">Hace 1 mes<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-mes-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Spain&#x27;s right defeats Pedro Sánchez, putting the far-right Vox in reach of national power</h3>
+<p class="summary-label">Qué pasó</p>
+<p>In Spain&#x27;s snap general election on <strong>29 November 2026</strong>, the conservative People&#x27;s Party (PP), led by Alberto Núñez Feijóo, finished first and defeated Socialist prime minister Pedro Sánchez, who had governed since 2018. With nearly all votes counted, the PP had 132 of the 350 seats in the lower house, the Socialists 116 and Santiago Abascal&#x27;s far-right Vox 52. The PP–Vox bloc, including two seats won by the joint UPN–PP list, had 186 seats, above the 176 needed for a majority. Vox&#x27;s success gave the far right its first prospect of governing Spain since Francisco Franco&#x27;s death in 1975. Anger over housing costs, migration, the cost of living and deadly rail disasters contributed to the Socialists&#x27; defeat. Sánchez called it a sad day for Spain.</p>
+<p>Sources: <a class="inline-link" href="https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates" target="_blank" rel="noopener noreferrer">The Guardian, 29 Nov 2026</a> · <a class="inline-link" href="https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl" target="_blank" rel="noopener noreferrer">CNN, 29 Nov 2026</a> · <a class="inline-link" href="https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat/" target="_blank" rel="noopener noreferrer">POLITICO, 30 Nov 2026</a> · <a class="inline-link" href="https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html" target="_blank" rel="noopener noreferrer">EL PAÍS, 29 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>On 30 November, Sánchez resigned as leader of the Socialist Party. The new parliament held its constitutive session on 23 December. As of 29 December, Abascal had promised that Vox would vote to make Feijóo prime minister, but the two parties still had no agreement on a programme or on whether Vox would join the cabinet. Vox has not ruled out entering the government. Feijóo wants to be sworn in before the European Council meeting on 21–22 January 2027. Until then, Sánchez remains as caretaker prime minister.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=5ugfdeLCJsM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Why Spain turned its back on the left</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=Ut6lUzJxesI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Spanish PM Sánchez concedes defeat as rightwing coalition wins election</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Rodrigo Duterte goes on trial at the International Criminal Court over his drug war</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>30 November 2026</strong>, the International Criminal Court (ICC) in The Hague opened the trial of former Philippine president Rodrigo Duterte, then 81, on charges of crimes against humanity. He was the first former Asian head of state to stand trial before the court. Prosecutors accused him of involvement in more than 80 murders between 2013 and 2018 during anti-drug campaigns in Davao, where he was mayor, and across the Philippines during his presidency. Police reported about 6,200 deaths in anti-drug operations under Duterte; human rights groups estimate that between 20,000 and 30,000 people were killed. Duterte withdrew the Philippines from the ICC in 2019, but the court ruled that it could examine events up to that withdrawal. He was arrested in Manila in 2025 and transferred to The Hague. Duterte pleaded not guilty.</p>
+<p>Sources: <a class="inline-link" href="https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect" target="_blank" rel="noopener noreferrer">Al Jazeera, 30 Nov 2026</a> · <a class="inline-link" href="https://www.reuters.com/world/asia-pacific/ex-philippine-leader-duterte-faces-icc-murder-trial-2026-11-30/" target="_blank" rel="noopener noreferrer">Reuters, 30 Nov 2026</a> · <a class="inline-link" href="https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo" target="_blank" rel="noopener noreferrer">BBC News, 30 Nov 2026</a> · <a class="inline-link" href="https://www.gmanetwork.com/news/topstories/nation/1012268/rodrigo-duterte-s-icc-trial-adjourns-for-2026-to-resume-on-january-12-2027/story/" target="_blank" rel="noopener noreferrer">GMA News, 10 Dec 2026</a> · <a class="inline-link" href="https://www.manilatimes.net/2026/12/24/news/national/icc-shortens-duterte-trial-hearings/2496974" target="_blank" rel="noopener noreferrer">The Manila Times, 24 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The trial is in its early stages, and Duterte remains presumed innocent. After hearing its fifth witness, the court adjourned on 10 December and is due to resume on 12 January 2027. In December, judges shortened the daily hearings and made Wednesdays rest days as a precaution, after his lawyers argued that the schedule was taking a toll on him. The court said its medical officer had reported no change in his condition. Prosecutors and defence lawyers expect a long trial; Reuters reported at the opening that a verdict was unlikely before 2028.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=dF4dJ1zGL54" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Duterte pleads not guilty as landmark ICC trial opens in The Hague</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=PMPrOdSMeyM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">WATCH: Prosecution begins opening statement on first day of Rodrigo Duterte&#x27;s ICC trial</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>India&#x27;s parliament approves the expansion of the Lok Sabha to as many as 850 seats</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>1 and 3 December 2026</strong>, India&#x27;s two houses of parliament passed a constitutional amendment and related laws proposed by Prime Minister Narendra Modi&#x27;s government. The Lok Sabha approved the main bill by 363 votes to 166, and the Rajya Sabha followed by 177 to 65. The laws allow the lower house to grow from 543 to as many as 850 seats, provide for constituency boundaries to be redrawn and speed up the introduction of a quota reserving one-third of seats for women. A similar proposal had failed in April. Congress accused the government of rushing the reform to gain an advantage in the 2029 election and of pressuring opposition lawmakers, allegations the government denied. Southern states had feared losing influence to more populous northern states; the revised plan increases each state&#x27;s seats by 50% and keeps each state&#x27;s share unchanged until 2051.</p>
+<p>Sources: <a class="inline-link" href="https://www.thehindu.com/news/national/delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-vote-margin/article71766537.ece" target="_blank" rel="noopener noreferrer">The Hindu, 1 Dec 2026</a> · <a class="inline-link" href="https://www.bbc.co.uk/news/articles/c6d91e88kv40o" target="_blank" rel="noopener noreferrer">BBC News, 3 Dec 2026</a> · <a class="inline-link" href="https://www.reuters.com/world/india/indias-parliament-approves-landmark-bill-expand-legislatures-2026-12-03/" target="_blank" rel="noopener noreferrer">Reuters, 3 Dec 2026</a> · <a class="inline-link" href="https://indianexpress.com/article/political-pulse/president-murmu-gives-assent-delimitation-bills-linked-womens-quota-11003005/" target="_blank" rel="noopener noreferrer">The Indian Express, 12 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The amendment moved quickly from parliament into law. At least 14 state legislatures ratified it, meeting the required threshold, and President Droupadi Murmu gave her assent on 12 December 2026. The three laws took effect the same day. The next step is to establish a Delimitation Commission, chaired by a current or former Supreme Court judge, to redraw constituency boundaries and decide which seats are reserved. The government aims to finish this work before the 2029 general election.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=vntLpJOWtnU" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">New precedents set as delimitation Bill passes</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=TrN7gTxw3Kg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Delimitation Bill 2026 Explained | 132nd Constitutional Amendment &amp; Women’s Reservation</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=yuudDmLZ2qY" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Breaking: Parliament Clears Delimitation Bill With 177 Rajya Sabha Votes</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-1-ano" data-section="Hace 1 año" aria-labelledby="h-hace-1-ano">
+<header class="section-head">
+<h2 id="h-hace-1-ano">Hace 1 año<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-ano-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Tehran shopkeepers&#x27; protests begin the largest uprising against Iran&#x27;s government in decades</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>28 December 2025</strong>, shopkeepers in central Tehran closed their businesses and protested as the Iranian rial fell to a record low against the dollar and prices kept rising. The next day, the protests spread and some demonstrators chanted against the government. The governor of Iran&#x27;s central bank resigned on 29 December. Students soon joined, and by January 2026 the demonstrations had spread across the country, with many protesters openly demanding an end to clerical rule.</p>
+<p>Sources: <a class="inline-link" href="https://www.cnn.com/2025/12/29/middleeast/iran-protests-currency-low-latam-intl" target="_blank" rel="noopener noreferrer">CNN (AP), 29 Dec 2025</a> · <a class="inline-link" href="https://www.rfi.fr/en/international-news/20251229-tehran-shopkeepers-shut-stores-over-economic-conditions" target="_blank" rel="noopener noreferrer">RFI (AFP), 29 Dec 2025</a> · <a class="inline-link" href="https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560" target="_blank" rel="noopener noreferrer">DW, 26 Dec 2026</a> · <a class="inline-link" href="https://www.rferl.org/a/iran-protests-islamic-republic-crackdown-anniversary/33929512.html" target="_blank" rel="noopener noreferrer">RFE/RL, 28 Dec 2026</a> · <a class="inline-link" href="https://international.astroawani.com/global-news/explainer-who-now-running-iran" target="_blank" rel="noopener noreferrer">Reuters via Awani, 29 Mar 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Security forces crushed the uprising in January 2026, killing thousands of people while severely restricting internet access. The death toll remains uncertain. Human Rights Activists News Agency documented at least 7,007 deaths in the first 50 days, while other groups have estimated far higher numbers; the blackout made verification difficult at the time. On 28 February 2026, the United States and Israel launched attacks on Iran, and Israeli strikes killed Supreme Leader Ali Khamenei. His son Mojtaba Khamenei succeeded him. The Islamic Republic survived the protests and is still at war ten months later. DW reported on 26 December 2026 that victims&#x27; families have had little access to justice and face intimidation, and that economic grievances remain unresolved.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=oWHkGGjCZEw" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">What we know about Iran&#x27;s protests and the crackdown</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=7gypdxRyQlk" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">A Massacre in Iran - Part One: Inside the Kahrizak Morgue</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=sRevVRMHA4c" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Iran anti-government protests spread to majority of provinces, videos show</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>China surrounds Taiwan in the &quot;Justice Mission 2025&quot; military drills</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>29–30 December 2025</strong>, China&#x27;s military held large exercises on all sides of Taiwan, deploying ground, naval, air and rocket forces to rehearse encircling the island and blockading strategic areas. The drills began 11 days after the United States announced a record $11.1 billion arms package for Taiwan, and amid a dispute between Beijing and Tokyo over comments by Japanese prime minister Sanae Takaichi. On the first day, Taiwan detected 89 Chinese warplanes, 14 warships and 14 coastguard vessels. On the second day, China fired live rockets into waters north and south of the island. President Lai Ching-te condemned the exercises as an escalation.</p>
+<p>Sources: <a class="inline-link" href="https://www.aljazeera.com/news/2025/12/29/china-to-stage-drills-around-taiwan-in-stern-warning-to-external-forces" target="_blank" rel="noopener noreferrer">Al Jazeera, 29 Dec 2025</a> · <a class="inline-link" href="https://www.bbc.co.uk/news/articles/c87l7xjp235o" target="_blank" rel="noopener noreferrer">BBC News, 29 Dec 2025</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2025/12/30/china-kicks-off-second-day-of-military-drills-around-taiwan" target="_blank" rel="noopener noreferrer">Al Jazeera, 30 Dec 2025</a> · <a class="inline-link" href="https://www.thinkchina.sg/politics/big-read-seas-power-and-networks-taiwans-next-crisis-may-not-begin-missiles" target="_blank" rel="noopener noreferrer">ThinkChina (Lianhe Zaobao), 29 Dec 2026</a> · <a class="inline-link" href="https://www.bloomberg.com/news/articles/2026-11-28/taiwan-goes-to-polls-in-tight-local-elections-as-china-watches" target="_blank" rel="noopener noreferrer">Bloomberg, 28 Nov 2026</a> · <a class="inline-link" href="https://www.reuters.com/world/china/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-2026-12-29/" target="_blank" rel="noopener noreferrer">Reuters, 29 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The drills ended without direct armed conflict, but China&#x27;s pressure on Taiwan has continued in a different form. An analysis by Lianhe Zaobao published on 29 December 2026 found that reported Chinese military aircraft sorties fell by 43.3% over the past year. At the same time, Taiwan reported 857 sightings of Chinese government vessels, such as coastguard ships, between March and November 2026, 3.6 times the number for the same period in 2025. In Taiwan&#x27;s local elections on 28 November 2026, Lai&#x27;s Democratic Progressive Party gained ground, while the opposition Kuomintang retained Taipei. Questions about US support have also grown: on 28 December, Donald Trump described Taiwan as part of China, alarming Taipei.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=BrUmVRP3Ls0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Chinese drills around Taiwan after US and Japan show support towards the island</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=SGeGsNZG3GI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">China holds second day of live-fire drills around Taiwan</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=cZqzDjkD8ic" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">PLA Eastern Theater Command releases drill footage: Drive off, strike, and reach far</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Israel moves to suspend 37 international aid organisations working in Gaza and the West Bank</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>30 December 2025</strong>, Israel announced that it would revoke the licences of 37 international non-governmental organisations working in Gaza and the occupied West Bank, including Médecins Sans Frontières (MSF), the International Rescue Committee and the Norwegian Refugee Council. The suspensions were to begin on 1 January 2026, with operations ending within 60 days. Israel said the groups had refused to provide complete information about their staff, which it considered necessary to prevent militants from infiltrating aid organisations. The organisations said handing over those details would put their staff at risk. Ten countries, including the UK, France and Canada, condemned the decision, as did the EU and the UN human rights chief. Israel said aid would continue through other channels and put the affected groups&#x27; share of past aid at about 1%.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.co.uk/news/articles/c1evp7weyv2o" target="_blank" rel="noopener noreferrer">BBC News, 30 Dec 2025</a> · <a class="inline-link" href="https://www.theguardian.com/world/2025/dec/30/israel-to-ban-dozens-of-aid-agencies-from-gaza-as-10-nations-warn-about-suffering" target="_blank" rel="noopener noreferrer">The Guardian, 30 Dec 2025</a> · <a class="inline-link" href="https://apnews.com/article/gaza-israel-hamas-palestinians-ceasefire-war-news-286106d7a5a911704cdcf1c93248e502" target="_blank" rel="noopener noreferrer">AP News, 30 Dec 2025</a> · <a class="inline-link" href="https://www.ecoi.net/en/document/2138023.html" target="_blank" rel="noopener noreferrer">MSF via ecoi.net, 13 Mar 2026</a> · <a class="inline-link" href="https://researchbriefings.files.parliament.uk/documents/CBP-9900/CBP-9900.pdf" target="_blank" rel="noopener noreferrer">UK House of Commons Library, 10 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The warnings about disruption proved substantial. MSF said all its international staff had been forced to leave Gaza by the end of February 2026. Nineteen organisations challenged the measures in Israel&#x27;s High Court, which briefly paused them but ruled in May 2026 that the government had the authority to impose security checks. According to a UK House of Commons Library briefing from December 2026, MSF said in November that Israel still refused entry to its international staff and supplies, forcing it to sharply reduce its work. Other groups, including Oxfam, have continued some operations through local partners. MSF denies Israeli allegations that some of its staff have links to Hamas or Islamic Jihad.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=OIxpoMmBL_U" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Israel says will bar several NGOs from Gaza, FRANCE 24 speaks to MSF</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=ATV8GxKUhUk" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Israel to suspend 37 aid groups working in Gaza for failing to meet new vetting rules</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=qMdeaF7h9m4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Israel suspends dozens of aid groups in Gaza</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-5-anos" data-section="Hace 5 años" aria-labelledby="h-hace-5-anos">
+<header class="section-head">
+<h2 id="h-hace-5-anos">Hace 5 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-5-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Desmond Tutu, the anti-apartheid archbishop who led South Africa&#x27;s truth commission, dies at 90</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>26 December 2021</strong>, South African president Cyril Ramaphosa announced the death of Archbishop Emeritus Desmond Tutu at the age of 90. Tutu was one of the leading opponents of apartheid, South Africa&#x27;s system of racial segregation. He won the Nobel Peace Prize in 1984 and later became the first Black Anglican archbishop of Cape Town. After apartheid ended, Nelson Mandela appointed him to chair the Truth and Reconciliation Commission, which heard testimony from victims and perpetrators and could grant amnesty to perpetrators who fully confessed. Ramaphosa called him &quot;a patriot without equal&quot;.</p>
+<p>Sources: <a class="inline-link" href="https://www.cnn.com/2021/12/26/africa/desmond-tutu-death-intl-hnk" target="_blank" rel="noopener noreferrer">CNN, 26 Dec 2021</a> · <a class="inline-link" href="https://www.reuters.com/world/africa/south-africas-archbishop-desmond-tutu-dies-aged-90-2021-12-26/" target="_blank" rel="noopener noreferrer">Reuters, 26 Dec 2021</a> · <a class="inline-link" href="https://www.theguardian.com/world/2022/jan/01/funeral-of-desmond-tutu-takes-place-in-cape-town" target="_blank" rel="noopener noreferrer">The Guardian, 1 Jan 2022</a> · <a class="inline-link" href="https://www.dailymaverick.co.za/article/2026-12-06-khampepe-commission-connects-old-political-interference-to-todays-criminal-justice-crisis/" target="_blank" rel="noopener noreferrer">Daily Maverick, 6 Dec 2026</a> · <a class="inline-link" href="https://tutu.org.za/" target="_blank" rel="noopener noreferrer">The Desmond &amp; Leah Tutu Legacy Foundation</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Tutu was honoured at a state funeral in Cape Town on 1 January 2022. His legacy remains closely tied to unfinished efforts to account for apartheid-era crimes. The Khampepe Commission, established by Ramaphosa, is investigating allegations that political interference stopped the prosecution of cases referred by the Truth and Reconciliation Commission. As of December 2026, that inquiry was still examining such cases. Tutu&#x27;s family foundation continues to promote his work.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=YY-ee1hhghQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Desmond Tutu and the Truth and Reconciliation Commission</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=IUVIIQ3UOU0" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Archbishop Desmond Tutu dies aged 90</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Hong Kong police raid Stand News, forcing one of the city&#x27;s last independent outlets to close</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>29 December 2021</strong>, more than 200 Hong Kong national security police officers raided the newsroom of Stand News, a pro-democracy online outlet that had reported extensively on the 2019 protests. Police arrested seven current and former staff members and board members on suspicion of conspiracy to publish seditious publications, and froze the company&#x27;s assets. Among those arrested was the singer and activist Denise Ho, a former board member. Stand News dismissed its staff and shut down that day. It was the second major independent Hong Kong news organisation to close in 2021, after Apple Daily in June.</p>
+<p>Sources: <a class="inline-link" href="https://apnews.com/article/business-media-crime-arrests-hong-kong-2315777ace6e85c58eeb876c6c66feba" target="_blank" rel="noopener noreferrer">AP News, 29 Dec 2021</a> · <a class="inline-link" href="https://www.reuters.com/business/media-telecom/hong-kong-police-arrest-6-current-or-former-staff-online-media-outlet-2021-12-28/" target="_blank" rel="noopener noreferrer">Reuters, 29 Dec 2021</a> · <a class="inline-link" href="https://hongkongfp.com/2021/12/29/breaking-hong-kong-national-security-police-arrest-stand-news-senior-staff-as-200-officers-raid-newsroom/" target="_blank" rel="noopener noreferrer">Hong Kong Free Press, 29 Dec 2021</a> · <a class="inline-link" href="https://www.theguardian.com/world/2024/sep/26/hong-kong-stand-news-journalists-given-jail-terms-for-sedition" target="_blank" rel="noopener noreferrer">The Guardian, 26 Sep 2024</a> · <a class="inline-link" href="https://www.hongkongwatch.org/political-prisoner/2024/10/30/chung-pui-kuen/" target="_blank" rel="noopener noreferrer">Hong Kong Watch, Jul 2025</a> · <a class="inline-link" href="https://hongkongfp.com/2026/09/23/hong-kong-court-to-rule-on-ex-stand-news-editors-appeal-bid-against-sedition-conviction-in-6-months/" target="_blank" rel="noopener noreferrer">Hong Kong Free Press, 23 Sep 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Stand News never reopened. In August 2024, a court found its former chief editor, Chung Pui-kuen, and former acting chief editor, Patrick Lam, guilty of sedition, ruling that 11 of the 17 articles examined in the case were seditious. Chung was sentenced to 21 months in prison and Lam to 14 months. Chung was released on 10 July 2025. Lam sought to overturn his conviction; in September 2026, the Court of Appeal said it would rule within six months on his bid. The closure accelerated the decline of independent journalism in Hong Kong, with many journalists leaving the profession or the city.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=7kS09cdYnUA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Hong Kong’s Stand News outlet shuts down after police raid</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=DGU2v7xq0GI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">China&#x27;s Crackdown Put 1,500+ Hong Kong Journalists Out of Work</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>The Marshall Fire burns through Colorado suburbs in the middle of winter</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>30 December 2021</strong>, a grass fire started in Boulder County, Colorado, and, driven by wind gusts of up to about 115 mph, swept into the suburbs of Superior and Louisville. Months of dry weather, a lack of snow and abundant dry grass left over from a wet spring helped it spread. Within hours, the fire destroyed entire neighbourhoods, forcing about 37,500 people to evacuate. Early reports said no one had died, and the governor called the absence of deaths a possible &quot;New Year&#x27;s miracle&quot;. Two people were later confirmed dead. The fire destroyed 1,084 homes, making it the most destructive wildfire in Colorado history in terms of homes lost.</p>
+<p>Sources: <a class="inline-link" href="https://www.cnn.com/2021/12/31/us/colorado-wildfires-friday" target="_blank" rel="noopener noreferrer">CNN, 31 Dec 2021</a> · <a class="inline-link" href="https://www.cbsnews.com/news/colorado-wildfires-boulder-area-tens-of-thousands-evacuated-hundreds-homes-destroyed/" target="_blank" rel="noopener noreferrer">CBS News, 31 Dec 2021</a> · <a class="inline-link" href="https://research.noaa.gov/looking-back-at-colorados-marshall-fire/" target="_blank" rel="noopener noreferrer">NOAA Research, 8 Jan 2024</a> · <a class="inline-link" href="https://www.denvergazette.com/2023/06/08/marshall-fire-had-2-causes-boulder-county-sheriffs-office-says/" target="_blank" rel="noopener noreferrer">Denver Gazette, 8 Jun 2023</a> · <a class="inline-link" href="https://coloradosun.com/2025/09/24/xcel-energy-settling-marshall-fire-lawsuit-for-640-million-while-admitting-no-fault/" target="_blank" rel="noopener noreferrer">The Colorado Sun, 24 Sep 2025</a> · <a class="inline-link" href="https://www.axios.com/local/boulder/2026/12/23/marshall-fire-five-year-anniversary" target="_blank" rel="noopener noreferrer">Axios, 23 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>In June 2023, the Boulder County Sheriff&#x27;s Office concluded that the fire had started at two separate points: embers left from a fire on property owned by the Twelve Tribes group, and sparks from an Xcel Energy power line. Investigators found no criminal negligence or arson. Xcel denied responsibility but agreed in September 2025 to a $640 million settlement to resolve the litigation. As of 1 December 2026, about 83% of the destroyed homes had been rebuilt. The new homes are larger and more expensive: rebuilt single-family homes in Louisville and Superior have sold for a median of $1.5 million, compared with $870,000 for homes sold in the same neighbourhoods in 2021. The fire changed assumptions about wildfire risk, showing that suburbs far from forests could burn.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=2d-NnuM2vFQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">In-Depth coverage of the Marshall Fire that destroyed more than 500 homes in Colorado</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=8hR1P2JYMrs" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Marshall Fire report details conditions that contributed to massive fire in Dec. 2021</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=CliwK8J8ysE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Building better to weather the future</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-10-anos" data-section="Hace 10 años" aria-labelledby="h-hace-10-anos">
+<header class="section-head">
+<h2 id="h-hace-10-anos">Hace 10 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-10-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Obama expels 35 Russian diplomats and sanctions Russian intelligence agencies over election interference</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>29 December 2016</strong>, President Barack Obama ordered the expulsion of 35 Russian diplomats, whom the US described as intelligence officers, and closed two Russian government compounds in Maryland and New York. The administration also sanctioned Russia&#x27;s military and domestic intelligence agencies, the GRU and the FSB, four GRU officers and three supporting companies. The White House said Russia had tried to influence the 2016 presidential election and undermine confidence in US democracy. The next day, Vladimir Putin declined to expel American diplomats in return, overruling his foreign ministry. President-elect Donald Trump praised Putin&#x27;s decision.</p>
+<p>Sources: <a class="inline-link" href="https://www.cnn.com/2016/12/29/politics/russia-sanctions-announced-by-white-house" target="_blank" rel="noopener noreferrer">CNN, 29 Dec 2016</a> · <a class="inline-link" href="https://www.reuters.com/article/world/us-evicts-russians-for-spying-imposes-sanctions-after-election-hacks-idUSKBN14I1TT/" target="_blank" rel="noopener noreferrer">Reuters, 29 Dec 2016</a> · <a class="inline-link" href="https://www.bbc.com/news/world-us-canada-38464612" target="_blank" rel="noopener noreferrer">BBC News, 30 Dec 2016</a> · <a class="inline-link" href="https://edition.cnn.com/2020/05/29/politics/flynn-kislyak-transcripts-sent-to-congress/index.html" target="_blank" rel="noopener noreferrer">CNN, 29 May 2020</a> · <a class="inline-link" href="https://www.reuters.com/world/trump-pardons-former-adviser-flynn-who-pleaded-guilty-russia-probe-2020-11-26/" target="_blank" rel="noopener noreferrer">Reuters, 25 Nov 2020</a> · <a class="inline-link" href="https://www.theguardian.com/world/2017/jul/28/russia-cuts-us-diplomatic-presence-retaliation-sanctions" target="_blank" rel="noopener noreferrer">The Guardian, 28 Jul 2017</a> · <a class="inline-link" href="https://www.reuters.com/world/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17/" target="_blank" rel="noopener noreferrer">Reuters, 17 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The sanctions had an immediate political consequence. Trump&#x27;s incoming national security adviser, Michael Flynn, had spoken to Russian ambassador Sergey Kislyak on the day of the announcement and urged Russia not to escalate the dispute. Flynn resigned in February 2017, later pleaded guilty to lying to the FBI about those conversations and was pardoned by Trump in November 2020. In July 2017, Russia ordered the US to cut its diplomatic staff in Russia. Later investigations, including the Mueller investigation and the Senate Intelligence Committee&#x27;s inquiry, supported the conclusion that Russia had interfered in the election, although Moscow denied it. The retaliation did not prevent deeper confrontation. After Russia&#x27;s full-scale invasion of Ukraine in 2022, Western sanctions became far broader: on 17 December 2026, the EU adopted its 22nd sanctions package against Russia. Putin remains Russia&#x27;s president.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=5mBY5ZJjLfo" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Obama expels 35 Russian diplomats, accuses Russia of meddling in election</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=fUXdLuwQCQs" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">New Sanctions From President Obama Expels 35 Russian Diplomats</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Russia and Turkey broker a nationwide ceasefire in Syria</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>29 December 2016</strong>, Russian president Vladimir Putin announced that the Syrian government and a number of rebel groups had agreed to a nationwide ceasefire, to begin at midnight Syrian time. Russia and Turkey, which supported opposing sides, would guarantee the truce. The agreement came shortly after government forces took eastern Aleppo. It excluded Islamic State and other jihadist groups, and disagreement over which factions were covered emerged immediately. The deal also set the stage for peace talks in Astana, Kazakhstan.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/world-middle-east-38460127" target="_blank" rel="noopener noreferrer">BBC News, 29 Dec 2016</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2016/12/29/putin-russia-turkey-guarantee-ceasefire-in-syria" target="_blank" rel="noopener noreferrer">Al Jazeera, 29 Dec 2016</a> · <a class="inline-link" href="https://www.cnn.com/2017/01/23/middleeast/syria-peace-talks-astana" target="_blank" rel="noopener noreferrer">CNN, 23 Jan 2017</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2017/9/15/syria-diplomatic-talks-a-timeline" target="_blank" rel="noopener noreferrer">Al Jazeera, 15 Sep 2017</a> · <a class="inline-link" href="https://www.cnn.com/2026/12/28/middleeast/bashar-al-assad-syria-two-years-on-intl" target="_blank" rel="noopener noreferrer">CNN, 28 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The ceasefire did not end the war. When talks opened in Astana on 23 January 2017, both sides were already accusing each other of violating it, and the opposition and government did not hold direct talks. The Astana talks nevertheless gave Russia, Turkey and Iran, the three guarantor states, a central role in negotiations. The war continued for years, and Assad&#x27;s government recovered much of the country with Russian and Iranian help. In December 2024, an offensive led by Hayat Tahrir al-Sham toppled Assad, who fled to Russia. Two years later, Syria is led by Ahmed al-Sharaa. CNN reported on 28 December 2026 that initial optimism had faded as living costs rose; the World Bank estimates Syria&#x27;s reconstruction will cost $216 billion.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=7QO1JUFGPoQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Syria ceasefire agreed, backed by Russia and Turkey</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=StUQ39sZAWY" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Russia and Turkey agree to monitor cease-fire in Syria</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Obama creates Bears Ears National Monument in Utah at the request of Native American tribes</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>28 December 2016</strong>, President Barack Obama used the Antiquities Act to establish Bears Ears National Monument, protecting about 1.35 million acres of public land in southeastern Utah. A coalition of five Native American tribes, the Navajo Nation, the Hopi Tribe, the Ute Mountain Ute Tribe, the Ute Indian Tribe and the Pueblo of Zuni, had campaigned for the designation to protect sacred sites and archaeological remains. The designation provided for the tribes to help manage the area with federal agencies. Obama created the smaller Gold Butte monument in Nevada on the same day. Many of Utah&#x27;s Republican politicians opposed the decision and objected to federal control of the land.</p>
+<p>Sources: <a class="inline-link" href="https://www.politico.com/story/2016/12/obama-national-monuments-utah-nevada-233016" target="_blank" rel="noopener noreferrer">POLITICO, 28 Dec 2016</a> · <a class="inline-link" href="https://apnews.com/general-news-2a3471fff10b40bb81bb69350b40f9f7" target="_blank" rel="noopener noreferrer">AP News, 29 Dec 2016</a> · <a class="inline-link" href="https://apnews.com/article/trump-bears-ears-grand-staircase-escalante-69f14749f13a7ac6fb6ee07ce4cd84bf" target="_blank" rel="noopener noreferrer">AP News, 13 Jul 2026</a> · <a class="inline-link" href="https://www.ksl.com/article/51637381/judge-reopens-lawsuits-challenging-cuts-of-bears-ears-grand-staircase-escalante" target="_blank" rel="noopener noreferrer">KSL (Utah News Dispatch), 16 Oct 2026</a> · <a class="inline-link" href="https://www.sltrib.com/news/environment/2026/12/23/blm-create-new-plans-shrunken/" target="_blank" rel="noopener noreferrer">The Salt Lake Tribune, 23 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The monument&#x27;s size has changed with each presidency. Donald Trump reduced Bears Ears by 85% in December 2017, and Joe Biden restored it in October 2021. On 13 July 2026, Trump reduced it again, to about 121,000 acres, a cut of more than 90%, on the same day he shrank the nearby Grand Staircase-Escalante monument. Trump said the reductions would allow more use of the land, which Utah Republican leaders had wanted to reopen to mining. In October 2026, a federal judge allowed lawsuits challenging the cuts to proceed and required the administration to give 48 hours&#x27; notice before ground-disturbing activities on the removed land. In December 2026, the Bureau of Land Management began drafting new management plans for the reduced monuments.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.pbs.org/newshour/show/why-the-fate-of-bears-ears-cultural-treasures-is-uncertain" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Why the fate of Bears Ears&#x27; cultural treasures is uncertain</span><span class="vhost">pbs.org</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=QcYX059WK7E" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Fight for Bear’s Ears National Monument</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+Fuente: <code>2026-12-29.md</code><br>
+Investigado por Past Minerva&#x27;s owl · Generado el 29 de diciembre de 2026, 09:21 (hora de Bogotá, UTC−5)
+</div>
+</footer>
+<script>
+(function(){
+  // Back-to-top: smooth scroll without leaving #top in the URL.
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a.top');
+    if(!a)return;
+    e.preventDefault();
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+    if(history.replaceState)history.replaceState(null,'',location.pathname+location.search);
+  });
+})();
+</script>
+</body>
+</html>
