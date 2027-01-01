@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)">
+<title>Noticias del pasado — Viernes 1 de enero de 2027</title>
+<style>
+:root{
+  --paper:#f6f3ec; --card:#ffffff; --ink:#1c1a17; --ink-2:#3b3731; --muted:#6f695f;
+  --rule:#e3ddd1; --rule-strong:#1c1a17; --accent:#a3161b; --accent-soft:#f7e4e1;
+  --pill:#f3efe6; --pill-ink:#36322b; --pill-border:#e1dacb; --nav-bg:rgba(246,243,236,.92);
+  --shadow:0 1px 2px rgba(28,26,23,.05),0 6px 20px rgba(28,26,23,.05);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Georgia","Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#131211; --card:#1c1b19; --ink:#efebe3; --ink-2:#d6d0c5; --muted:#a39c90;
+    --rule:#2f2c28; --rule-strong:#efebe3; --accent:#ff7a6b; --accent-soft:#3a201d;
+    --pill:#262421; --pill-ink:#e6e0d5; --pill-border:#38342f; --nav-bg:rgba(19,18,17,.9);
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+  font-size:17px;line-height:1.6;text-rendering:optimizeLegibility}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+/* masthead */
+.masthead{padding:34px 0 18px;text-align:center}
+.masthead .kicker{font-family:var(--sans);font-size:.72rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 10px}
+.masthead h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.08;margin:0;
+  font-weight:700;letter-spacing:-.01em}
+.masthead .dek{max-width:720px;margin:14px auto 0;color:var(--ink-2);font-style:italic;font-size:1.06rem}
+.masthead .meta{font-family:var(--sans);font-size:.78rem;color:var(--muted);margin-top:12px;
+  letter-spacing:.02em}
+.masthead .meta span+span::before{content:"·";margin:0 .55em;color:var(--rule)}
+.rule-double{border:0;border-top:3px double var(--rule-strong);margin:0;opacity:.85}
+/* table of contents */
+.toc{position:sticky;top:0;z-index:10;background:var(--nav-bg);
+  -webkit-backdrop-filter:saturate(1.4) blur(8px);backdrop-filter:saturate(1.4) blur(8px);
+  border-bottom:1px solid var(--rule)}
+.toc .wrap{display:flex;align-items:center;gap:8px;padding-top:10px;padding-bottom:10px;
+  overflow-x:auto;scrollbar-width:none}
+.toc .wrap::-webkit-scrollbar{display:none}
+.toc .label{font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--muted);font-weight:700;margin-right:4px;white-space:nowrap}
+.toc a{font-family:var(--sans);font-size:.85rem;text-decoration:none;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+  border:1px solid var(--rule);background:var(--card);color:var(--ink-2);transition:border-color .15s,color .15s}
+.toc a:hover,.toc a:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.toc .count{font-size:.72rem;font-weight:700;min-width:1.5em;text-align:center;padding:1px 6px;
+  border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+@media (min-width:900px){.toc .wrap{flex-wrap:wrap;justify-content:center}}
+/* sections */
+main{padding:26px 0 10px}
+.section{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);
+  padding:22px 22px 24px;margin:0 0 26px;scroll-margin-top:70px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  border-bottom:2px solid var(--rule-strong);padding-bottom:10px;margin-bottom:18px}
+.section-head h2{margin:0;font-size:1.65rem;line-height:1.15;letter-spacing:-.005em;
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.section-head h2::before{content:"";display:inline-block;width:10px;height:10px;
+  background:var(--accent);border-radius:2px;transform:translateY(-2px)}
+.section-head .sub{font-family:var(--sans);font-size:.78rem;color:var(--muted);font-weight:500;letter-spacing:.02em}
+.section-head .top{font-family:var(--sans);font-size:.75rem;color:var(--muted);text-decoration:none;white-space:nowrap}
+.section-head .top:hover{color:var(--accent)}
+.stories{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:860px){
+  .stories{grid-template-columns:1fr 1fr}
+  .story.lead,.story.span{grid-column:1/-1}
+}
+.story{position:relative;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;
+  border:1px solid var(--rule);border-radius:10px;padding:16px 18px 16px 14px;
+  background:var(--card);scroll-margin-top:80px;transition:border-color .15s,box-shadow .15s}
+.story:target{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.story .num{font-size:2rem;line-height:1;font-weight:700;color:var(--accent);min-width:1.3em;
+  text-align:right;font-variant-numeric:lining-nums tabular-nums;padding-top:2px}
+.story .body{min-width:0}
+.story h3{margin:0 0 6px;font-size:1.16rem;line-height:1.3;font-weight:700}
+.story.lead{background:linear-gradient(180deg,var(--accent-soft),transparent 70%),var(--card)}
+.story.lead .num{font-size:2.8rem}
+.story.lead h3{font-size:1.5rem;line-height:1.22}
+.story p{margin:0 0 8px;color:var(--ink-2)}
+.story.lead p{font-size:1.04rem}
+.story p:last-child{margin-bottom:0}
+.sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:0;list-style:none}
+.pill{font-family:var(--sans);font-size:.74rem;font-weight:600;line-height:1.2;text-decoration:none;
+  display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
+  background:var(--pill);color:var(--pill-ink);border:1px solid var(--pill-border);
+  transition:background .15s,color .15s,border-color .15s}
+.pill::after{content:"↗";font-size:.85em;opacity:.55}
+.pill:hover,.pill:focus-visible{background:var(--accent);color:#fff;border-color:var(--accent);outline:none}
+.pill:hover::after{opacity:.9}
+.inline-link{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+a.xref{color:var(--accent);font-weight:700;text-decoration:none;border-bottom:1px dotted var(--accent)}
+/* tracked / un-numbered items */
+.items{display:grid;gap:12px}
+.item{border-left:3px solid var(--accent);padding:6px 4px 6px 16px}
+.item h3{margin:0 0 4px;font-size:1.1rem;line-height:1.3}
+.item p{margin:0 0 6px;color:var(--ink-2)}
+.item p:last-child{margin-bottom:0}
+.section .note,.section .para{color:var(--ink-2);margin:0 0 12px}
+.section .note{font-style:italic;color:var(--muted)}
+.section h4.sub-h{font-size:1.05rem;margin:18px 0 10px;font-family:var(--sans);
+  text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.section blockquote{margin:0 0 12px;padding:4px 14px;border-left:3px solid var(--rule);color:var(--ink-2);font-style:italic}
+.section hr{border:0;border-top:1px solid var(--rule);margin:16px 0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.section table{border-collapse:collapse;margin:0 0 12px;font-family:var(--sans);font-size:.85rem;display:block;overflow-x:auto}
+.section th,.section td{border:1px solid var(--rule);padding:6px 10px;text-align:left;vertical-align:top}
+.section th{background:var(--pill)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+  background:var(--pill);padding:1px 5px;border-radius:4px}
+/* footer */
+footer{border-top:1px solid var(--rule);margin-top:10px;padding:18px 0 34px;text-align:center;
+  font-family:var(--sans);font-size:.76rem;color:var(--muted);line-height:1.7}
+footer code{font-size:.95em}
+/* small screens */
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 12px}
+  .masthead{padding:24px 0 14px}
+  .section{padding:16px 14px 18px;border-radius:12px;margin-bottom:18px}
+  .section-head h2{font-size:1.4rem}
+  .story{padding:14px 14px 14px 10px;gap:2px 10px}
+  .story .num{font-size:1.6rem}
+  .story.lead .num{font-size:2.1rem}
+  .story.lead h3{font-size:1.28rem}
+}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:10px}
+.foot .sources{margin:0}
+@media print{
+  .toc,.section-head .top{display:none}
+  body{background:#fff;color:#000}
+  .section,.story{box-shadow:none;break-inside:avoid}
+  .pill::after{content:" (" attr(href) ")";opacity:1}
+}/* design-review: review.css applied */
+/* design-review: iPhone readability + tap targets */
+@media (max-width:560px){
+  .story{display:block;padding:14px}
+  .story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+  .story h3{font-size:1.12rem}
+  .story.lead h3{font-size:1.3rem}
+  .story p{font-size:1.02rem;line-height:1.55}
+  .masthead h1{font-size:1.9rem}
+  .masthead .dek{font-size:1rem}
+}
+@media (pointer:coarse){
+  .pill{min-height:44px;padding:10px 14px;font-size:.82rem}
+  .toc a{min-height:44px}
+  .section-head .top{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+  a.xref{padding:6px 0}
+}
+.toc{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+@media (min-width:900px){.toc{-webkit-mask-image:none;mask-image:none}}
+.story{scroll-margin-top:72px}
+
+/* past-news additions */
+.era{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.story .orig-date{display:block;font-family:var(--sans);font-size:.78rem;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
+.story .orig-date time{color:var(--accent)}
+.story h3{overflow-wrap:anywhere}
+.today{margin:12px 0 4px;padding:12px 14px;border-radius:10px;background:var(--accent-soft);border-left:4px solid var(--accent)}
+.today .today-label{display:flex;align-items:center;gap:6px;margin:0 0 4px;font-family:var(--sans);font-size:.72rem;
+  font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.today .today-label::before{content:"↻";font-size:1rem;letter-spacing:0}
+.today p{margin:0;color:var(--ink)}
+.story .today p.today-label{font-size:.72rem;line-height:1.3;margin:0 0 4px;color:var(--accent)}
+.story .orig-date{font-size:.78rem!important}
+.story p.summary-label,.story.lead p.summary-label{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.foot .src-label{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);width:100%}
+.placeholder{outline:2px dashed #c08a00;outline-offset:2px;background:repeating-linear-gradient(135deg,transparent 0 8px,rgba(192,138,0,.08) 8px 16px)}
+.ph-banner{font-family:var(--sans);font-size:.8rem;text-align:center;padding:8px 12px;background:#fff3cd;color:#5c4300;border-bottom:1px solid #e6cf7a}
+@media (prefers-color-scheme:dark){.ph-banner{background:#3a2f0f;color:#f5dd94;border-color:#5c4a18}}
+.empty{font-family:var(--sans);color:var(--muted);font-style:italic;margin:0}
+/* index */
+.days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media (min-width:860px){.days{grid-template-columns:1fr 1fr}}
+.day a{display:block;min-height:44px;text-decoration:none;border:1px solid var(--rule);border-radius:10px;padding:14px;background:var(--card);transition:border-color .15s}
+.day a:hover,.day a:focus-visible{border-color:var(--accent);outline:none}
+.day .d{display:block;font-weight:700;font-size:1.12rem;line-height:1.3}
+.day .lead{display:block;color:var(--ink-2);font-size:.98rem;margin-top:4px}
+.day .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.day .chip{font-family:var(--sans);font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--pill);border:1px solid var(--pill-border);color:var(--pill-ink)}
+.day.latest a{background:linear-gradient(180deg,var(--accent-soft),transparent 80%),var(--card)}
+.day .new{font-family:var(--sans);font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-left:6px}
+</style>
+<style>
+.videos{margin-top:12px;padding-top:10px;border-top:1px dashed var(--rule);font-family:var(--sans)}
+.videos-label{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:.7rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.videos-label svg{width:14px;height:14px;flex:none;fill:currentColor}
+.videos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.videos li{min-width:0;max-width:100%}
+.vchip{display:flex;align-items:center;gap:10px;min-height:44pt;max-width:100%;padding:6px 14px 6px 8px;
+  border-radius:12px;text-decoration:none;background:var(--pill);color:var(--pill-ink);
+  border:1px solid var(--pill-border);transition:background .15s,color .15s,border-color .15s}
+.vchip .vplay{flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent);
+  display:inline-flex;align-items:center;justify-content:center}
+.vchip .vplay svg{width:12px;height:12px;fill:#fff;margin-left:2px}
+.vchip .vtxt{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.vchip .vtitle{font-size:.86rem;font-weight:600;overflow-wrap:anywhere}
+.vchip .vhost{font-size:.7rem;color:var(--muted)}
+.vchip:hover,.vchip:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+@media (prefers-color-scheme:dark){.vchip .vplay svg{fill:var(--card)}}
+</style>
+<style>
+/* periodico: newspaper look */
+:root{--paper:#f2ebda;--nav-bg:rgba(242,235,218,.94);--np-rule:#c9bda4;--np-name:"Old English Text MT","Goudy Text MT",Didot,"Bodoni 72","Bodoni MT","Big Caslon",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--paper:#131211;--nav-bg:rgba(19,18,17,.94);--np-rule:#3b3732}}
+.masthead{padding:20px 0 0}
+.masthead .wrap{display:flex;flex-direction:column}
+.masthead .kicker{order:0;font:900 clamp(2.1rem,8.6vw,4.4rem)/1.05 var(--np-name);letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:0 0 12px}
+.masthead h1{order:1;font-size:1.05rem;line-height:1.3;font-weight:700;border-top:1px solid var(--ink);padding:8px 0 0}
+.masthead .dek+.meta{order:2;margin:4px 0 0;padding:0 0 8px;border-bottom:3px double var(--ink)}
+.masthead .dek{order:3;margin-top:10px;font-size:1rem}
+.masthead .meta+.meta{order:4;margin-top:4px}
+.rule-double{display:none}
+.toc{border-bottom:1px solid var(--np-rule)}
+.toc a,.pill,.today,.smap,.story,.section,.vchip{border-radius:3px}
+.toc a{background:none}
+main{padding-top:16px}
+.section{background:none;border:0;box-shadow:none;padding:0;margin:0 0 30px}
+.section-head{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin-bottom:14px}
+.section-head h2{text-transform:uppercase;letter-spacing:.06em;font-size:1.35rem}
+.section-head h2::before{display:none}
+.story{display:block;background:none;border:0;border-bottom:1px solid var(--np-rule);padding:0 0 14px}
+.story:last-child{border-bottom:0}
+.story.lead{background:none}
+.story:target{box-shadow:none;outline:2px solid var(--accent);outline-offset:4px}
+.story .num,.story.lead .num{float:left;font-size:1.25rem;min-width:0;margin:3px 8px 0 0;text-align:left}
+.story h3{font-weight:800;letter-spacing:-.005em}
+.story.lead h3{font-size:clamp(1.35rem,3.4vw,2.1rem);line-height:1.15}
+main>.section:first-child .lead h3+p:not([class])::first-letter,main>.section:first-child .lead .summary-label+p::first-letter{float:left;font-size:3.3em;line-height:.8;margin:.07em .07em 0 0;font-weight:700;color:var(--ink)}
+footer{border-top:3px double var(--ink)}
+@media (min-width:860px){
+.stories{display:block;columns:2;column-gap:34px;column-rule:1px solid var(--np-rule)}
+.story{break-inside:avoid;margin:0 0 14px}
+.story.lead,.story.span{column-span:all;border-bottom:1px solid var(--ink);padding-bottom:18px;margin-bottom:16px}
+.story.lead p:not([class]){columns:2 19em;column-gap:34px;column-rule:1px solid var(--np-rule)}
+}
+@media (min-width:1200px){.wrap{max-width:1240px}.stories{columns:3}.stories:not(:has(>:nth-child(3))){columns:2}}
+</style>
+</head>
+<body id="top">
+<header class="masthead">
+<div class="wrap">
+<p class="kicker">Noticias del pasado</p>
+<h1>Viernes 1 de enero de 2027</h1>
+<p class="dek">Lo que importaba hace 1 mes, 1 año, 5 y 10 años, y cómo se conecta con hoy.</p>
+<p class="meta"><span>12 noticias</span><span>4 épocas</span><span>0 fuentes enlazadas</span></p>
+<p class="meta"><span><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px">← Volver al inicio</a></span></p>
+</div>
+</header>
+<hr class="rule-double">
+<nav class="toc" id="indice" aria-label="Índice de secciones">
+<div class="wrap"><span class="label">Índice</span><a href="#hace-1-mes">Hace 1 mes<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-1-ano">Hace 1 año<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-5-anos">Hace 5 años<span class="count" aria-label="3 noticias">3</span></a><a href="#hace-10-anos">Hace 10 años<span class="count" aria-label="3 noticias">3</span></a></div>
+</nav>
+<main class="wrap">
+<section class="section" id="hace-1-mes" data-section="Hace 1 mes" aria-labelledby="h-hace-1-mes">
+<header class="section-head">
+<h2 id="h-hace-1-mes">Hace 1 mes<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-mes-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Kim Jong Un makes the first state visit by a North Korean leader to China since 1982</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>1 December 2026</strong>, North Korean leader Kim Jong Un and his wife, Ri Sol-ju, arrived in Beijing by armoured train for a three-day state visit. Chinese president Xi Jinping received him with an honour guard and a 21-gun salute. It was Kim&#x27;s seventh trip to China as leader, but the first classified as a state visit, and the first such visit by a North Korean leader since his grandfather Kim Il Sung&#x27;s in 1982. The two leaders pledged closer party ties and cooperation in trade, infrastructure and tourism. Kim also had lunch with Xi at Zhongnanhai, the Chinese leadership compound, and toured Tianjin before returning home on 3 December. The visit reciprocated Xi&#x27;s trip to Pyongyang in June and followed North Korea&#x27;s growing military ties with Russia.</p>
+<p>Sources: <a class="inline-link" href="https://en.yna.co.kr/view/AEN20261201000357315" target="_blank" rel="noopener noreferrer">Yonhap, 1 Dec 2026</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/2026_state_visit_by_Kim_Jong_Un_to_China" target="_blank" rel="noopener noreferrer">Wikipedia: 2026 state visit by Kim Jong Un to China</a> · <a class="inline-link" href="https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/key-points-from-north-korean-leader-kim-jong-un-s-year-end-policy-speech" target="_blank" rel="noopener noreferrer">Reuters via Internazionale, 30 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Kim is still in power, and the visit appears to have strengthened China&#x27;s position with its neighbour. In a year-end speech to North Korea&#x27;s parliament on 29 December, he called the relationship with Beijing the country&#x27;s top diplomatic priority, while also promising continued support for Russia&#x27;s war in Ukraine. In the same speech he claimed that North Korea had deployed intercontinental ballistic missiles in three locations, a claim that had not been independently verified. He condemned the U.S. strikes on Cuba but said he still had a good personal relationship with Donald Trump and could cooperate with Washington if it respected North Korea&#x27;s status as a nuclear state.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=jROTJby8R6c" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Kim Jong Un meets Xi Jinping on his first state visit to China (Al Jazeera English, original footage, 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=GmzRPJ9Ua5k" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Kim-Xi Meeting a Sign of Shifting China Relations and Nuclear Boldness (WSJ News, analysis, 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>The UN weather agency declares the current El Niño the strongest on record</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>3 December 2026</strong>, the World Meteorological Organization (WMO) declared that the current El Niño was the strongest since modern records began in 1950. Temperatures in the central and eastern tropical Pacific had risen more than 3°C above the long-term average, bringing severe flooding to Peru and drought to Central America. Combined with human-caused warming, El Niño pushed November&#x27;s global average temperature more than 2°C above pre-industrial levels, according to provisional data cited by the BBC. WMO secretary-general Celeste Saulo said scientists were &quot;running out of superlatives.&quot; The agency said there was a nearly 100% chance the event would last through March 2027.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.co.uk/news/articles/cklyexwdev96o" target="_blank" rel="noopener noreferrer">BBC News, 3 Dec 2026</a> · <a class="inline-link" href="https://english.elpais.com/climate/2026-12-03/the-strongest-el-nino-on-record-will-last-until-may-extending-its-devastating-path.html" target="_blank" rel="noopener noreferrer">EL PAÍS English, 3 Dec 2026</a> · <a class="inline-link" href="https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households" target="_blank" rel="noopener noreferrer">Al Jazeera, 25 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The extreme weather has continued. In late December, floods in Kinshasa, in the Democratic Republic of the Congo, killed at least 115 people and affected at least 5,600 households; Congolese meteorologists warned that heavy rain could continue until at least February. The WMO had forecast that the warming in the Pacific would peak in December or January, but warned that its effects on temperatures, rainfall and marine ecosystems would continue after it began to weaken.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=k5mJU-UCBYs" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">How this El Niño is different from all the others (ABC News In-depth, explainer, 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=asYB9seQVvA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">&#x27;This El Niño is off our charts&#x27;, says world meteorologist (Guardian News, news report, 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-mes-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Germany&#x27;s far-right AfD takes control of a state government for the first time</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>8 December 2026</strong>, the parliament of Saxony-Anhalt elected Ulrich Siegmund of the far-right Alternative for Germany (AfD) as the state&#x27;s minister-president. He became the first AfD politician to lead a German state and the first far-right head of a German state government since the end of the Second World War. The AfD had won nearly 44% of the vote in September and held 39 of 83 seats. After falling one vote short in the first round, Siegmund won 44 votes in a second, secret ballot, with 42 needed. Every other party had publicly ruled out supporting him, so it remains unclear who gave him the extra votes. Protesters gathered outside parliament in Magdeburg.</p>
+<p>Sources: <a class="inline-link" href="https://www.osw.waw.pl/en/publikacje/analyses/2026-12-09/germany-first-afd-state-premier" target="_blank" rel="noopener noreferrer">OSW Centre for Eastern Studies, 9 Dec 2026</a> · <a class="inline-link" href="https://www.jta.org/2026/12/08/global/far-right-afd-leader-sworn-in-as-premier-of-germanys-saxony-anhalt" target="_blank" rel="noopener noreferrer">JTA, 8 Dec 2026</a> · <a class="inline-link" href="https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261231-930-224059" target="_blank" rel="noopener noreferrer">dpa, 31 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Siegmund, 36, now heads an all-male minority cabinet with no formal coalition partner, which means he needs votes from other parties to pass laws. His government has drawn criticism for appointing people with past links to neo-Nazi groups; Siegmund rejects those allegations. His interior minister is reviewing the state domestic intelligence agency&#x27;s classification of the regional AfD as right-wing extremist. In his New Year&#x27;s address, reported on 31 December, Siegmund called for other parties to tear down the &quot;firewall&quot; that has kept the AfD out of power and asked voters to give his government &quot;a fair chance.&quot; The AfD&#x27;s breakthrough has also increased pressure on Chancellor Friedrich Merz&#x27;s coalition in Berlin, amid suspicions that some Christian Democratic lawmakers voted for Siegmund.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=x7hnqi-56t4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Far-right AfD&#x27;s Ulrich Siegmund wins election as premier in German state of Saxony-Anhalt (euronews, news report, 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=WEfu8d1UBq8" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">tagesschau-Sondersendung zu Sachsen-Anhalt: Siegmund erster AfD-Ministerpräsident (tagesschau, special broadcast in German, 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-1-ano" data-section="Hace 1 año" aria-labelledby="h-hace-1-ano">
+<header class="section-head">
+<h2 id="h-hace-1-ano">Hace 1 año<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-1-ano-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>U.S. forces capture Venezuelan president Nicolás Maduro in a raid on Caracas</h3>
+<p class="summary-label">Qué pasó</p>
+<p>In the early hours of <strong>3 January 2026</strong>, the United States launched Operation Absolute Resolve, using about 150 aircraft in strikes and support operations across northern Venezuela while Delta Force soldiers seized President Nicolás Maduro and his wife, Cilia Flores. They were flown out of the country, and President Donald Trump said the U.S. would &quot;run&quot; Venezuela. Cuban authorities said 32 members of their military and intelligence services were killed. Officials at the United Nations and legal experts said the raid violated the UN Charter; many Venezuelans abroad celebrated. Vice president Delcy Rodríguez took over as acting president.</p>
+<p>Sources: <a class="inline-link" href="https://apnews.com/article/venezuela-us-explosions-caracas-ca712a67aaefc30b1831f5bf0b50665e" target="_blank" rel="noopener noreferrer">AP, 3 Jan 2026</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela" target="_blank" rel="noopener noreferrer">Wikipedia: 2026 United States intervention in Venezuela</a> · <a class="inline-link" href="https://english.elpais.com/international/2026-12-17/nicolas-maduro-and-cilia-flores-to-defend-their-sovereign-immunity-in-new-york-federal-court.html" target="_blank" rel="noopener noreferrer">EL PAÍS English, 17 Dec 2026</a> · <a class="inline-link" href="https://www.riotimesonline.com/venezuela-leader-hails-us-ties-skips-vote-new-year-address/" target="_blank" rel="noopener noreferrer">The Rio Times, 31 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Maduro and Flores pleaded not guilty in Manhattan on 5 January 2026 to charges including narco-terrorism and drug trafficking, and their trial is scheduled for 1 June 2027. A hearing was scheduled for 17 December 2026 on their request to dismiss the case on the grounds of sovereign immunity. Maduro has maintained that he is a prisoner of war. Rather than transferring power to the opposition, Washington recognised Rodríguez, Maduro&#x27;s former deputy, as Venezuela&#x27;s leader in March 2026 and lifted sanctions in April. In her New Year&#x27;s Eve address on 31 December, Rodríguez praised restored relations with the U.S. and higher oil output but gave no date for an election.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=_mmmdQG0NUA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">How did the US get Maduro? Inside Operation Absolute Resolve (BBC News, in-depth explainer, 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=3LMnT7emogc" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">What we know about Venezuela&#x27;s President Nicolás Maduro capture (BBC News, news report, 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>A New Year&#x27;s fire at a crowded bar in Crans-Montana, Switzerland, kills 41 people</h3>
+<p class="summary-label">Qué pasó</p>
+<p>Shortly after 1 a.m. on <strong>1 January 2026</strong>, a fire broke out in the basement of Le Constellation bar in the Swiss ski resort of Crans-Montana during New Year celebrations. Footage showed sparklers attached to champagne bottles reaching the ceiling, which was lined with acoustic foam. The fire spread within seconds, and people trying to escape crowded toward a narrow staircase. Most of those present were young people. Many of the injured had severe burns and were transferred to hospitals elsewhere in Switzerland and in neighbouring countries.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.co.uk/news/articles/c3vel0xvlvgo" target="_blank" rel="noopener noreferrer">BBC News, 4 Jan 2026</a> · <a class="inline-link" href="https://www.letemps.ch/en/explorations/news/video-one-year-after-the-crans-montana-tragedy-what-the-investigation-reveals" target="_blank" rel="noopener noreferrer">Le Temps, 19 Dec 2026</a> · <a class="inline-link" href="https://newseu.cgtn.com/news/2026-12-31/A-year-after-41-died-Switzerland-bar-fire-probe-still-going-slowly-1TkhHWUzjLG/p.html" target="_blank" rel="noopener noreferrer">CGTN, 31 Dec 2026</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/Crans-Montana_bar_fire" target="_blank" rel="noopener noreferrer">Wikipedia: 2026 Crans-Montana bar fire</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The final toll reported a year later was 41 dead and 115 injured. The early explanation of the fire has been supported by investigators, who also uncovered serious safety failures. The municipality had not inspected the bar for fire safety since 2019, although annual inspections were required. As of 31 December 2026, 17 people were under investigation for negligence, including the bar&#x27;s owners, Jacques and Jessica Moretti, and the mayor, Nicolas Féraud. Prosecutors expect the investigation could take years, and no one has yet been convicted. The municipality banned indoor pyrotechnics, and Swiss authorities paused a planned relaxation of national fire safety standards.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.letemps.ch/en/explorations/news/video-one-year-after-the-crans-montana-tragedy-what-the-investigation-reveals" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">One year after the Crans-Montana tragedy, what the investigation reveals (Le Temps, investigative video, 2026)</span><span class="vhost">letemps.ch</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=DplQf8sDg4Q" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Swiss investigate bar Le Constellation managers (FRANCE 24 English, news report, 2026)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-1-ano-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>An ICE agent shoots and kills Renée Good in Minneapolis, setting off national protests</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>7 January 2026</strong>, U.S. Immigration and Customs Enforcement (ICE) agent Jonathan Ross shot and killed Renée Nicole Good, a 37-year-old American citizen and mother, in south Minneapolis during the federal immigration operation known as Operation Metro Surge. Good&#x27;s car had stopped across the street. After agents approached and one ordered her out, she reversed and then drove forward; Ross, standing near the front driver&#x27;s side, fired three shots. President Donald Trump and other administration officials said Ross acted in self-defence because Good had run him over. Eyewitnesses disputed that account, and news organisations&#x27; reconstructions of the available videos also contradicted key parts of the official version. Protests spread across the United States.</p>
+<p>Sources: <a class="inline-link" href="https://www.cnn.com/2026/01/10/us/ice-shooting-minneapolis-renee-good" target="_blank" rel="noopener noreferrer">CNN, 10 Jan 2026</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/Killing_of_Ren%C3%A9e_Good" target="_blank" rel="noopener noreferrer">Wikipedia: Killing of Renée Good</a> · <a class="inline-link" href="https://www.startribune.com/renee-good-case/601946981" target="_blank" rel="noopener noreferrer">Minnesota Star Tribune, 16 Dec 2026</a> · <a class="inline-link" href="https://www.mprnews.org/story/2026/12/24/ice-agent-jonathan-ross-renee-good-court-papers-wrongful-death-lawsuit" target="_blank" rel="noopener noreferrer">MPR News, 24 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The Justice Department declined to open a criminal investigation into Ross, and more than a dozen federal prosecutors resigned over the department&#x27;s handling of the case. On 24 January, another federal agent killed Alex Pretti in Minneapolis. Minnesota prosecutors obtained federal evidence in July after a prolonged dispute, and as of 16 December 2026 they were still investigating Good&#x27;s death without having decided whether to charge anyone. They said federal authorities continued to obstruct the investigation. Good&#x27;s relatives filed two federal civil lawsuits on 1 October seeking damages and alleging civil rights violations; Ross received notice of one of those suits in December and has until late February to respond.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=bcOfsg749Wk" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Video filmed by ICE agent who shot Minneapolis woman emerges (BBC News, original footage, 2026)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.washingtonpost.com/investigations/2026/01/09/moments-before-ice-shooting-minneapolis/" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">The ICE agent&#x27;s cellphone video: Five key moments (The Washington Post, visual investigation, 2026)</span><span class="vhost">washingtonpost.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-5-anos" data-section="Hace 5 años" aria-labelledby="h-hace-5-anos">
+<header class="section-head">
+<h2 id="h-hace-5-anos">Hace 5 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-5-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>Kazakhstan&#x27;s protests over fuel prices turn into a deadly nationwide uprising</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>2 January 2022</strong>, residents of Zhanaozen in western Kazakhstan began protesting after the government lifted a price cap on liquefied petroleum gas, a widely used vehicle fuel. The demonstrations quickly spread and became broader protests against poverty, inequality and the continuing influence of former president Nursultan Nazarbayev. In Almaty, protesters stormed and burned government buildings. President Kassym-Jomart Tokayev declared a state of emergency, removed Nazarbayev as head of the Security Council and, amid a nationwide internet blackout, requested troops from the Russian-led Collective Security Treaty Organization. On 7 January, he said he had ordered security forces to shoot to kill without warning.</p>
+<p>Sources: <a class="inline-link" href="https://www.aljazeera.com/news/2022/1/7/kazakh-president-gives-shoot-to-kill-order-to-quell-protests" target="_blank" rel="noopener noreferrer">Al Jazeera, 7 Jan 2022</a> · <a class="inline-link" href="https://www.bbc.co.uk/news/world-asia-60058972" target="_blank" rel="noopener noreferrer">BBC News, 21 Jan 2022</a> · <a class="inline-link" href="https://www.hrw.org/world-report/2026/country-chapters/kazakhstan" target="_blank" rel="noopener noreferrer">Human Rights Watch, World Report 2026</a> · <a class="inline-link" href="https://astanatimes.com/2026/12/from-constitution-to-kurultai-kazakhstans-2026-month-by-month/" target="_blank" rel="noopener noreferrer">The Astana Times, 28 Dec 2026</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/2022_Kazakh_protests" target="_blank" rel="noopener noreferrer">Wikipedia: 2022 Kazakh unrest</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The government restored fuel price controls and suppressed the unrest within about a week, and the foreign troops withdrew. Official figures later put the death toll at 227, with more than 9,900 arrests; Human Rights Watch has cited 238 dead. The government&#x27;s claim that foreign-backed terrorists had organised the violence was never conclusively demonstrated. The crisis ended Nazarbayev&#x27;s formal political influence and cemented Tokayev&#x27;s control. Tokayev remains president, and Kazakhstan adopted a new constitution in a March 2026 referendum. Human Rights Watch reported that several dozen police officers had been convicted of torturing detainees, but that the authorities had still not conducted a comprehensive investigation into the deaths and other abuses.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=1cEU2-XFxJM" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Kazakh president gives shoot-to-kill order to quell protests (Al Jazeera English, news report, 2022)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=yy4BPOSO4jA" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">A Year Since Kazakhstan&#x27;s &#x27;Bloody January,&#x27; No Justice For 4-Year-Old Victim (Radio Free Europe/Radio Liberty, follow-up report, 2023)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>The world&#x27;s largest trade deal, the RCEP, takes effect across Asia and the Pacific</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>1 January 2022</strong>, the Regional Comprehensive Economic Partnership (RCEP) entered into force for ten countries, including China, Japan and Australia, after being signed in November 2020. Its 15 signatories are the ten members of the Association of Southeast Asian Nations plus Australia, China, Japan, New Zealand and South Korea. Together they accounted for roughly 30% of the world&#x27;s population and economic output. The agreement created the first free trade arrangement linking China, Japan and South Korea. India had taken part in the negotiations but opted out, and the United States was not part of it. Unlike some other trade deals, the RCEP put little emphasis on labour or environmental standards.</p>
+<p>Sources: <a class="inline-link" href="https://www.dfat.gov.au/trade/agreements/in-force/rcep" target="_blank" rel="noopener noreferrer">Australian Department of Foreign Affairs and Trade</a> · <a class="inline-link" href="https://seads.adb.org/news/regional-comprehensive-economic-partnership-takes-effect-1-january" target="_blank" rel="noopener noreferrer">Asian Development Bank, SEADS, 4 Jan 2022</a> · <a class="inline-link" href="https://borderlex.net/2026/09/23/rcep-moves-on-four-membership-bids-plans-upgrade/" target="_blank" rel="noopener noreferrer">Borderlex, 23 Sep 2026</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/Regional_Comprehensive_Economic_Partnership" target="_blank" rel="noopener noreferrer">Wikipedia: Regional Comprehensive Economic Partnership</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The remaining signatories have since joined, with Malaysia entering in March 2022, Indonesia in January 2023 and the Philippines in June 2023, so all 15 are now covered. The RCEP remains in force today, five years after it began. Its commitments are relatively modest: tariffs are being reduced gradually, over periods of up to 25 years for some goods, and the pact standardises rules for determining where products originate. In September 2026, its trade ministers agreed to set up a working group on membership bids from Bangladesh, Chile, Hong Kong and Sri Lanka, which could expand the bloc to as many as 20 if Uruguay, which has also expressed interest, joins as well. They also agreed to begin work in 2027 on upgrading the agreement.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=weyA6-aqqfo" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">What is the RCEP? (CNBC International, explainer, 2020)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=8wFzkJlv_1g" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Who will benefit from the world&#x27;s largest free trade deal? (Al Jazeera English, panel discussion, 2021)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-5-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>As Omicron surges, the CDC cuts the recommended COVID-19 isolation period in half</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>27 December 2021</strong>, the U.S. Centers for Disease Control and Prevention (CDC) reduced its recommended isolation period for people with COVID-19 from ten days to five, followed by five days of wearing a mask around others. It also shortened quarantine for some people exposed to the virus and did not require a negative test to end isolation early. The change came as the Omicron variant pushed the U.S. average above 243,000 new cases a day and caused staff shortages that cancelled thousands of flights. The CDC said most transmission occurred in the days just before and after symptoms began. Airlines and other businesses welcomed the decision, while some public health experts called it reckless.</p>
+<p>Sources: <a class="inline-link" href="https://arstechnica.com/science/2021/12/cdc-cuts-isolation-period-for-asymptomatic-covid-no-negative-test-needed/" target="_blank" rel="noopener noreferrer">Ars Technica, 28 Dec 2021</a> · <a class="inline-link" href="https://www.pbs.org/newshour/show/why-the-cdc-reduced-covid-quarantine-time-despite-omicrons-spread" target="_blank" rel="noopener noreferrer">PBS NewsHour, 27 Dec 2021</a> · <a class="inline-link" href="https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html" target="_blank" rel="noopener noreferrer">CDC, guidance updated 18 Aug 2025</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>CDC Director Rochelle Walensky described the change as a balance between fighting the virus and keeping the country running. It was an early sign of a broader relaxation of U.S. pandemic rules. The CDC&#x27;s current guidance no longer sets a separate fixed isolation period for COVID-19. Instead, for respiratory viruses generally, it says people should stay home while sick and can resume normal activities once their symptoms have been improving overall and they have been free of fever without medication for at least 24 hours. They should then take additional precautions for five days.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.pbs.org/newshour/show/why-the-cdc-reduced-covid-quarantine-time-despite-omicrons-spread" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Why the CDC reduced COVID quarantine time despite omicron&#x27;s spread (PBS NewsHour, in-depth report, 2021)</span><span class="vhost">pbs.org</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=5xIKUSGMfiY" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">CDC Director Explains Why They Cut COVID Isolation Period In Half (TODAY, interview, 2021)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+<section class="section" id="hace-10-anos" data-section="Hace 10 años" aria-labelledby="h-hace-10-anos">
+<header class="section-head">
+<h2 id="h-hace-10-anos">Hace 10 años<span class="sub">— · 3 noticias</span></h2>
+<a class="top" href="#top">↑ Índice</a>
+</header>
+<div class="stories">
+<article class="story lead" id="hace-10-anos-1" data-number="1"><div class="num" aria-hidden="true">1</div><div class="body">
+<h3><span class="vh">1. </span>An Islamic State gunman kills 39 people at an Istanbul nightclub on New Year&#x27;s Day</h3>
+<p class="summary-label">Qué pasó</p>
+<p>Early on <strong>1 January 2017</strong>, a gunman opened fire inside the Reina nightclub on the Bosphorus in Istanbul, where hundreds of people were celebrating the New Year. He killed 39 people, many of them foreign visitors, and wounded 79, according to the later official toll, before escaping. The Islamic State claimed responsibility, saying the attack was revenge for Turkey&#x27;s military involvement in Syria. It was the latest in a series of deadly attacks in Turkey during 2016 and early 2017. The Turkish government imposed a temporary media blackout while police searched for the gunman.</p>
+<p>Sources: <a class="inline-link" href="https://www.bbc.com/news/world-europe-38481521" target="_blank" rel="noopener noreferrer">BBC News, 1 Jan 2017</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/2017_Istanbul_nightclub_shooting" target="_blank" rel="noopener noreferrer">Wikipedia: 2017 Istanbul nightclub shooting</a> · <a class="inline-link" href="https://www.duvarenglish.com/top-turkish-court-upholds-jail-sentences-of-32-defendants-for-2017-new-year-nightclub-shooting-in-istanbul-news-65561" target="_blank" rel="noopener noreferrer">Duvar English, 21 Jan 2025</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Police captured the gunman, Abdulkadir Masharipov, an Uzbek national, in Istanbul in mid-January 2017. In September 2020, a court sentenced him to multiple life sentences plus 1,368 additional years in prison. He had denied responsibility and claimed his earlier statements were made under torture. On 21 January 2025, Turkey&#x27;s highest appeals court upheld his sentence and those of 31 other defendants, while overturning the verdicts against 13 others.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=Z9WVzOcjaDc" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Istanbul attack: Inside Reina nightclub (BBC News, in-depth report, 2017)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=qGRWi_pvIdI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Reina&#x27;nın ortağı saldırı anını anlattı (BBC News Türkçe, eyewitness testimony in Turkish, 2017)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-2" data-number="2"><div class="num" aria-hidden="true">2</div><div class="body">
+<h3><span class="vh">2. </span>Mexico&#x27;s New Year fuel price increase sparks nationwide protests against Peña Nieto</h3>
+<p class="summary-label">Qué pasó</p>
+<p>On <strong>1 January 2017</strong>, the Mexican government of President Enrique Peña Nieto raised gasoline prices, by up to 20% depending on the fuel, as part of a plan to phase out price controls. The government had announced the increase on 26 December. Protests began immediately, with demonstrators blocking highways, shutting gas stations and temporarily closing border crossings in Tijuana and Nogales. Some protests turned into looting: more than 250 stores were looted, at least four people died, and about 1,500 were arrested. Known as the <em>gasolinazo</em>, the increase added to public anger over inflation, a weak peso, violence and corruption.</p>
+<p>Sources: <a class="inline-link" href="https://www.latimes.com/world/mexico-americas/la-fg-mexico-gasoline-protests-20170103-story.html" target="_blank" rel="noopener noreferrer">Los Angeles Times, 3 Jan 2017</a> · <a class="inline-link" href="https://en.wikipedia.org/wiki/2017_Mexican_protests" target="_blank" rel="noopener noreferrer">Wikipedia: 2017 Mexican protests</a> · <a class="inline-link" href="https://www.elfinanciero.com.mx/estados/2026/12/26/gusto-verte-pena-nieto-reaparece-junto-daniel-guillen-el-tigre-militante-del-pvem-en-slp/" target="_blank" rel="noopener noreferrer">El Financiero, 26 Dec 2026</a> · <a class="inline-link" href="https://www.eleconomista.com.mx/economia/vuelve-estimulo-gasolina-magna-sube-diesel-ultima-semana-20261224-850676.html" target="_blank" rel="noopener noreferrer">El Economista, 24 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>The episode deepened Peña Nieto&#x27;s unpopularity. In the July 2018 presidential election, voters overwhelmingly rejected his party and elected Andrés Manuel López Obrador, whose left-wing movement has held the presidency ever since, now under Claudia Sheinbaum. Peña Nieto has lived mostly out of public view in Spain since leaving office in 2018; a photograph of him circulated on social media in December 2026. Fuel prices remain politically sensitive, and the government still adjusts fuel taxes to cushion increases: in the last week of December 2026, the finance ministry restored a small tax discount on regular gasoline and increased the subsidy for diesel.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=N5P3ecGj-WI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Mexico: Protests rage as petrol prices shoot up 20% (Al Jazeera English, news report, 2017)</span><span class="vhost">youtube.com</span></span></a></li><li><a class="vchip" href="https://www.youtube.com/watch?v=ZOFiT9sda_g" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">LA 90: Protests erupt across Mexico over a sudden spike in gasoline prices (Los Angeles Times, video report, 2017)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+<article class="story" id="hace-10-anos-3" data-number="3"><div class="num" aria-hidden="true">3</div><div class="body">
+<h3><span class="vh">3. </span>Kim Jong Un announces that North Korea is close to testing an intercontinental ballistic missile</h3>
+<p class="summary-label">Qué pasó</p>
+<p>In his New Year&#x27;s Day address on <strong>1 January 2017</strong>, North Korean leader Kim Jong Un said preparations for testing an intercontinental ballistic missile (ICBM) had entered their final stage. The announcement came less than three weeks before Donald Trump&#x27;s first inauguration as U.S. president and after North Korea had carried out two nuclear tests in 2016. Kim said he would strengthen the country&#x27;s nuclear forces unless South Korea stopped conducting military exercises with the United States. He also said he hoped the two Koreas could move toward unification, and he described the mass protests seeking the removal of South Korean president Park Geun-hye as an expression of public anger.</p>
+<p>Sources: <a class="inline-link" href="https://www.koreatimes.co.kr/foreignaffairs/northkorea/20170101/breaking-n-korea-in-final-stage-of-developing-icbm-kim-jong-un" target="_blank" rel="noopener noreferrer">The Korea Times, 1 Jan 2017</a> · <a class="inline-link" href="https://www.bbc.co.uk/news/world-asia-40491138" target="_blank" rel="noopener noreferrer">BBC News, 4 July 2017</a> · <a class="inline-link" href="https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/key-points-from-north-korean-leader-kim-jong-un-s-year-end-policy-speech" target="_blank" rel="noopener noreferrer">Reuters via Internazionale, 30 Dec 2026</a></p>
+<aside class="today" aria-label="Conexión con hoy"><p class="today-label">Conexión con hoy</p><p>Kim carried out the program he had announced. On 4 July 2017, North Korea launched what it called its first ICBM, the Hwasong-14, triggering a year of escalating threats between Pyongyang and Washington. Kim remains in power a decade later and has abandoned his former commitment to peaceful reunification with South Korea. At the end of December 2026, he claimed that North Korea had deployed mobile and underground ICBM systems in three locations and that two new strategic missile units would begin combat alert duty in January 2027. Analysts described this as his first public announcement that such missiles had been deployed; the claim could not be independently verified.</p></aside>
+<div class="foot"><span class="src-label">Fuentes</span><ul class="sources" aria-label="Fuentes"></ul></div>
+<div class="videos"><div class="videos-label"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg>Videos</div><ul aria-label="Videos"><li><a class="vchip" href="https://www.youtube.com/watch?v=DwDETPP2C6Y" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 1l9 5-9 5z"/></svg></span><span class="vtxt"><span class="vtitle">Kim Jong-un says regime in final stages of testing ICBM (Arirang News, news report, 2017)</span><span class="vhost">youtube.com</span></span></a></li></ul></div>
+</div></article>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+Fuente: <code>2027-01-01.md</code><br>
+Investigado por Past Minerva&#x27;s owl · Generado el 1 de enero de 2027, 09:24 (hora de Bogotá, UTC−5)
+</div>
+</footer>
+<script>
+(function(){
+  // Back-to-top: smooth scroll without leaving #top in the URL.
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a.top');
+    if(!a)return;
+    e.preventDefault();
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+    if(history.replaceState)history.replaceState(null,'',location.pathname+location.search);
+  });
+})();
+</script>
+</body>
+</html>
